@@ -17,7 +17,7 @@ const PROYECTOS = [
   "motor": "Otros",
   "fecha": "2026-12-23",
   "ejemplo": false,
-  "descripcion": "Necesitas tu propia copia original del juego de PC. El adaptador utiliza los archivos directamente. Hasta 60 FPS mediante interpolación según Dani. La lógica conserva 30 pasos por segundo. El contador mide los cuadros presentados y puede variar según la escena.",
+  "descripcion": "Probado por Dani en dArkOSRE, dArkOSClone, dArkOSEN y ArkOSClone. Necesitas tu propia copia original del juego de PC. El adaptador utiliza los archivos directamente. Hasta 60 FPS mediante interpolación según Dani. La lógica conserva 30 pasos por segundo. El contador mide los cuadros presentados y puede variar según la escena.",
   "detalles": [
     {
       "titulo": "Versión requerida",
@@ -77,7 +77,7 @@ const PROYECTOS = [
   "motor": "Otros",
   "fecha": "2026-12-23",
   "ejemplo": false,
-  "descripcion": "Necesitas tu propia copia original del juego de PC. El adaptador utiliza los archivos directamente. 60 FPS estables en combate según Dani, con mediciones entre 58 y 61 FPS.",
+  "descripcion": "Probado por Dani en dArkOSRE, dArkOSClone, dArkOSEN y ArkOSClone. Necesitas tu propia copia original del juego de PC. El adaptador utiliza los archivos directamente. 60 FPS estables en combate según Dani, con mediciones entre 58 y 61 FPS.",
   "detalles": [
     {
       "titulo": "Versión requerida",
@@ -137,7 +137,7 @@ const PROYECTOS = [
   "motor": "RPG Maker XP",
   "fecha": "2026-12-23",
   "ejemplo": false,
-  "descripcion": "Guarda una copia del fangame en tu PC. Tras verificar la preparación, la consola elimina los archivos de instalación usados en gamedata. Conserva userdata para mantener tus partidas. Buen rendimiento según las pruebas de Dani. Mantén R1 para acelerar el juego.",
+  "descripcion": "Probado por Dani en dArkOSRE, dArkOSClone, dArkOSEN y ArkOSClone. Guarda una copia del fangame en tu PC. Tras verificar la preparación, la consola elimina los archivos de instalación usados en gamedata. Conserva userdata para mantener tus partidas. Buen rendimiento según las pruebas de Dani. Mantén R1 para acelerar el juego.",
   "detalles": [
     {
       "titulo": "Versión requerida",
@@ -194,7 +194,7 @@ const PROYECTOS = [
   "motor": "RPG Maker XP",
   "fecha": "2026-12-23",
   "ejemplo": false,
-  "descripcion": "Guarda una copia del fangame en tu PC. Tras verificar la preparación, la consola elimina los archivos de instalación usados en gamedata. Conserva userdata para mantener tus partidas. Buen rendimiento según las pruebas de Dani. Mantén R1 para acelerar el juego.",
+  "descripcion": "Probado por Dani en dArkOSRE, dArkOSClone, dArkOSEN y ArkOSClone. Guarda una copia del fangame en tu PC. Tras verificar la preparación, la consola elimina los archivos de instalación usados en gamedata. Conserva userdata para mantener tus partidas. Buen rendimiento según las pruebas de Dani. Mantén R1 para acelerar el juego.",
   "detalles": [
     {
       "titulo": "Versión requerida",
