@@ -1,6 +1,88 @@
 // Cada proyecto es una ficha. Copia una entrada y cambia sus datos.
 const PROYECTOS = [
 {
+  "id": "contra-shattered-soldier-r36s",
+  "titulo": "Contra Shattered Soldier",
+  "tituloDetalle": "Contra Shattered Soldier · PS2 por Dani",
+  "tipo": "adaptador",
+  "estado": "Disponible",
+  "lanzamiento": true,
+  "resumen": "Europa PAL · SLES_512.84",
+  "color": "cyan",
+  "imagen": "assets/contra.webp",
+  "creditoImagen": "Dani · R36S Port",
+  "consolas": [
+    "R36S"
+  ],
+  "motor": "Otros",
+  "fecha": "2026-12-23",
+  "ejemplo": false,
+  "descripcion": "Adaptador de PS2 para Linux ARM64. Requiere tu propia ISO de la edición Europa PAL · SLES_512.84. Esta revisión corrige el arranque y la música PAL.",
+  "detalles": [
+    {
+      "titulo": "Instalación",
+      "numerado": true,
+      "puntos": [
+        "Extrae Contra Shattered Soldier.sh y la carpeta contrashatteredsoldier juntos en ports.",
+        "Coloca una sola ISO de 4 698 669 056 bytes en contrashatteredsoldier/gamedata/.",
+        "La ISO supera el límite de FAT32. Si existe disc.pal, el lanzador le da prioridad. No renombres la ISO a disc.pal.",
+        "Abre el juego desde Ports y espera a que termine la verificación automática."
+      ]
+    },
+    {
+      "titulo": "Controles y partidas",
+      "puntos": [
+        "Cruceta o stick izquierdo para moverte. R3 muestra los FPS. Select + Start para salir.",
+        "Conserva la carpeta state al actualizar. Consulta logs/ports.log si el juego no arranca."
+      ]
+    }
+  ],
+  "nota": "El ZIP no incluye la ISO ni un conversor.",
+  "repositorio": "https://github.com/Riosporteador124/contra-shattered-soldier-r36s",
+  "descarga": "https://github.com/Riosporteador124/contra-shattered-soldier-r36s/raw/refs/heads/main/contra-shattered-soldier-r36s.zip"
+},
+{
+  "id": "bloody-roar-3-r36s",
+  "titulo": "Bloody Roar 3",
+  "tituloDetalle": "Bloody Roar 3 · PS2 por Dani",
+  "tipo": "adaptador",
+  "estado": "En pruebas",
+  "lanzamiento": true,
+  "resumen": "Español Latino v1.0 NTSC · SLUS_202.12",
+  "color": "gold",
+  "imagen": "assets/bloody-roar-3.webp",
+  "creditoImagen": "Dani · R36S Port",
+  "consolas": [
+    "R36S"
+  ],
+  "motor": "Otros",
+  "fecha": "2026-12-23",
+  "ejemplo": false,
+  "descripcion": "Adaptador de PS2 para Linux ARM64. Requiere tu propia ISO de la edición Español Latino v1.0 NTSC · SLUS_202.12. Versión experimental. Puede haber ralentizaciones, cortes de audio o errores gráficos.",
+  "detalles": [
+    {
+      "titulo": "Instalación",
+      "numerado": true,
+      "puntos": [
+        "Extrae Bloody Roar 3.sh y la carpeta bloodyroar3 juntos en ports.",
+        "Coloca una sola ISO de 585 076 736 bytes en bloodyroar3/gamedata/.",
+        "No hace falta el BIN/CUE.",
+        "Abre el juego desde Ports y espera a que termine la verificación automática."
+      ]
+    },
+    {
+      "titulo": "Controles y partidas",
+      "puntos": [
+        "Cruceta o stick izquierdo para moverte. R3 muestra los FPS. Select + Start para salir.",
+        "Conserva la carpeta state al actualizar. Consulta logs/ports.log si el juego no arranca."
+      ]
+    }
+  ],
+  "nota": "El ZIP no incluye la ISO ni un conversor.",
+  "repositorio": "https://github.com/Riosporteador124/bloody-roar-3-r36s",
+  "descarga": "https://github.com/Riosporteador124/bloody-roar-3-r36s/raw/refs/heads/main/bloody-roar-3-r36s.zip"
+},
+{
   "id": "20xx",
   "titulo": "20XX",
   "tituloDetalle": "20XX — Port por Dani",
