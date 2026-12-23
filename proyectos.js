@@ -17,7 +17,7 @@ const PROYECTOS = [
   "motor": "Otros",
   "fecha": "2026-12-23",
   "ejemplo": false,
-  "descripcion": "50 FPS estables en R36S según las pruebas de Dani en dArkOSClone, dArkOSEN, dArkOSRE y ArkOSClone. Adaptador de PS2 para Linux ARM64. Requiere tu propia ISO de la edición Europa PAL · SLES_512.84. Esta revisión corrige el arranque y la música PAL.",
+  "descripcion": "50 FPS estables en R36S según las pruebas de Dani en dArkOSClone, dArkOSEN, dArkOSRE y ArkOSClone. Adaptador de PS2 para Linux ARM64. Usa una ISO de tu propia copia original de la edición Europa PAL · SLES_512.84. Esta revisión corrige el arranque y la música PAL.",
   "detalles": [
     {
       "titulo": "Instalación",
@@ -50,9 +50,9 @@ const PROYECTOS = [
       ]
     }
   ],
-  "nota": "El ZIP no incluye la ISO ni un conversor.",
+  "nota": "Descarga el adaptador desde GitHub Releases. Coloca la ISO de tu copia original en ports/contrashatteredsoldier/gamedata/. No se incluyen el juego, la ISO ni un conversor.",
   "repositorio": "https://github.com/Riosporteador124/contra-shattered-soldier-r36s",
-  "descarga": "https://github.com/Riosporteador124/contra-shattered-soldier-r36s/raw/refs/heads/main/contra-shattered-soldier-r36s.zip",
+  "descarga": "https://github.com/Riosporteador124/contra-shattered-soldier-r36s/releases/download/r36s-2026-12-23/contra-shattered-soldier-r36s.zip",
   "fps": {
     "rango": "50",
     "estable": true,
@@ -76,7 +76,7 @@ const PROYECTOS = [
   "motor": "Otros",
   "fecha": "2026-12-23",
   "ejemplo": false,
-  "descripcion": "El combate corre fluido a 45–50 FPS, según las pruebas de Dani en R36S. El rendimiento puede variar según la escena. Adaptador de PS2 para Linux ARM64. Requiere tu propia ISO de la edición Español Latino v1.0 NTSC · SLUS_202.12. Versión experimental. Puede haber ralentizaciones, cortes de audio o errores gráficos.",
+  "descripcion": "El combate corre fluido a 45–50 FPS, según las pruebas de Dani en R36S. El rendimiento puede variar según la escena. Adaptador de PS2 para Linux ARM64. Usa una ISO de tu propia copia original de la edición Español Latino v1.0 NTSC · SLUS_202.12. Versión experimental. Puede haber ralentizaciones, cortes de audio o errores gráficos.",
   "detalles": [
     {
       "titulo": "Instalación",
@@ -107,9 +107,9 @@ const PROYECTOS = [
       ]
     }
   ],
-  "nota": "El ZIP no incluye la ISO ni un conversor.",
+  "nota": "Descarga el adaptador desde GitHub Releases. Coloca la ISO de tu copia original en ports/bloodyroar3/gamedata/. No se incluyen el juego, la ISO ni un conversor.",
   "repositorio": "https://github.com/Riosporteador124/bloody-roar-3-r36s",
-  "descarga": "https://github.com/Riosporteador124/bloody-roar-3-r36s/raw/refs/heads/main/bloody-roar-3-r36s.zip",
+  "descarga": "https://github.com/Riosporteador124/bloody-roar-3-r36s/releases/download/r36s-2026-12-23/bloody-roar-3-r36s.zip",
   "fps": {
     "rango": "45–50",
     "estable": false,
