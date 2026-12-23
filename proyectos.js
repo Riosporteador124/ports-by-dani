@@ -90,13 +90,13 @@ const PROYECTOS = [
     {
       "titulo": "Rendimiento en el juego",
       "puntos": [
-        "Arcade con ataques especiales, 19–39 FPS y mediana de 29 FPS. Se midieron 60 actualizaciones de lógica por segundo."
+        "25–40 FPS en combate según las pruebas de Dani. Pulsa R3 para ver el contador."
       ]
     }
   ],
   "fps": {
-    "rango": "19–39",
-    "contexto": "Arcade con ataques especiales"
+    "rango": "25–40",
+    "contexto": "Combate según las pruebas de Dani"
   },
   "nota": "Compatible con dArkOSRE, dArkOSClone, dArkOSEN y ArkOSClone. El ZIP no incluye los datos originales del juego.",
   "descarga": "https://github.com/Riosporteador124/skullgirls-r36s/releases/download/r36s-2026-12-23/skullgirls-r36s.zip",
