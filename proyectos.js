@@ -1,6 +1,240 @@
 // Cada proyecto es una ficha. Copia una entrada y cambia sus datos.
 const PROYECTOS = [
 {
+  "id": "alien-hominid-hd",
+  "titulo": "Alien Hominid HD",
+  "tituloDetalle": "Alien Hominid HD · R36S",
+  "tipo": "adaptador",
+  "estado": "Disponible",
+  "lanzamiento": true,
+  "resumen": "PC · Pantalla completa",
+  "color": "gold",
+  "imagen": "assets/alien-hominid-hd.webp",
+  "creditoImagen": "Dani · R36S Port",
+  "consolas": [
+    "R36S"
+  ],
+  "motor": "Otros",
+  "fecha": "2026-12-23",
+  "ejemplo": false,
+  "descripcion": "Necesitas tu propia copia original del juego de PC. El adaptador utiliza los archivos directamente. Hasta 60 FPS mediante interpolación según Dani. La lógica conserva 30 pasos por segundo. El contador mide los cuadros presentados y puede variar según la escena.",
+  "detalles": [
+    {
+      "titulo": "Versión requerida",
+      "puntos": [
+        "Windows de 32 bits · The Behemoth",
+        "Conserva la carpeta state al actualizar."
+      ]
+    },
+    {
+      "titulo": "Instalación",
+      "numerado": true,
+      "puntos": [
+        "Extrae alien-hominid-hd-r36s.zip en ports/ de la microSD. Deja Alien Hominid HD.sh junto a la carpeta alienhominidhd/.",
+        "Copia la carpeta data completa en ports/alienhominidhd/gamedata/. Comprueba que exista data/game/alien.pak y conserva game, levels, fonts, loc, sounds y music dentro de data.",
+        "Abre Alien Hominid HD desde Ports. El lanzador reconoce los paquetes automáticamente. Mantén los .pak sin extraer."
+      ]
+    },
+    {
+      "titulo": "Controles",
+      "puntos": [
+        "Cruceta o stick izquierdo · movimiento",
+        "A · saltar o aceptar / B · granada o volver",
+        "X · disparar / Y · interactuar o usar vehículos",
+        "Abajo + Y · cavar / L1 y R1 · rodar",
+        "Start · pausar o saltar la introducción / Select · continuar con una moneda",
+        "R3 · mostrar u ocultar los FPS",
+        "Select + Start · salir"
+      ]
+    }
+  ],
+  "fps": {
+    "etiqueta": "Hasta 60 FPS interpolados",
+    "contexto": "Hasta 60 FPS mediante interpolación según Dani. La lógica conserva 30 pasos por segundo. El contador mide los cuadros presentados y puede variar según la escena."
+  },
+  "nota": "El adaptador no incluye el juego.",
+  "descarga": "https://github.com/Riosporteador124/alien-hominid-hd-r36s/releases/download/r36s-2026-12-23/alien-hominid-hd-r36s.zip",
+  "repositorio": "https://github.com/Riosporteador124/alien-hominid-hd-r36s",
+  "tienda": "https://store.steampowered.com/app/1285360/Alien_Hominid_HD/?l=spanish",
+  "nombreTienda": "Steam",
+  "fangame": false,
+  "esAdaptador": true
+},
+{
+  "id": "guilty-gear-x2-reload",
+  "titulo": "Guilty Gear X2 #Reload",
+  "tituloDetalle": "Guilty Gear X2 #Reload · R36S",
+  "tipo": "adaptador",
+  "estado": "Disponible",
+  "lanzamiento": true,
+  "resumen": "PC · ZOO Digital Publishing",
+  "color": "cyan",
+  "imagen": "assets/guilty-gear-x2-reload.webp",
+  "creditoImagen": "Dani · R36S Port",
+  "consolas": [
+    "R36S"
+  ],
+  "motor": "Otros",
+  "fecha": "2026-12-23",
+  "ejemplo": false,
+  "descripcion": "Necesitas tu propia copia original del juego de PC. El adaptador utiliza los archivos directamente. 60 FPS estables en combate según Dani, con mediciones entre 58 y 61 FPS.",
+  "detalles": [
+    {
+      "titulo": "Versión requerida",
+      "puntos": [
+        "Windows de 32 bits · ZOO Digital Publishing",
+        "Conserva la carpeta state al actualizar."
+      ]
+    },
+    {
+      "titulo": "Instalación",
+      "numerado": true,
+      "puntos": [
+        "Extrae guilty-gear-x2-reload-r36s.zip en ports/ de la microSD. Deja Guilty Gear X2 Reload.sh junto a la carpeta ggx2reload/.",
+        "Copia la instalación de PC en ports/ggx2reload/gamedata/. Incluye ggx2.exe (1 818 624 bytes), los siete archivos cddata00.bin a cddata06.bin y music/22k/ con 01.ogg a 42.ogg.",
+        "Abre Guilty Gear X2 Reload desde Ports. El lanzador comprueba el ejecutable y los tamaños. Pulsa Start y luego A para entrar en Arcade."
+      ]
+    },
+    {
+      "titulo": "Controles",
+      "puntos": [
+        "Cruceta o stick izquierdo · movimiento",
+        "A · patada (K) / B · Slash (S)",
+        "X · Heavy Slash (HS) / Y · puñetazo (P)",
+        "L1 · provocación / R1 · Dust (D)",
+        "L2 y R2 · teclas 9 y 7 respectivamente",
+        "R3 · mostrar u ocultar los FPS",
+        "Select + Start · salir"
+      ]
+    }
+  ],
+  "fps": {
+    "etiqueta": "60 FPS estables",
+    "contexto": "60 FPS estables en combate según Dani, con mediciones entre 58 y 61 FPS."
+  },
+  "nota": "El adaptador no incluye el juego.",
+  "descarga": "https://github.com/Riosporteador124/guilty-gear-x2-reload-r36s/releases/download/r36s-2026-12-23/guilty-gear-x2-reload-r36s.zip",
+  "repositorio": "https://github.com/Riosporteador124/guilty-gear-x2-reload-r36s",
+  "tienda": "https://store.steampowered.com/app/314030/Guilty_Gear_X2_Reload/?l=spanish",
+  "nombreTienda": "Steam",
+  "fangame": false,
+  "esAdaptador": true
+},
+{
+  "id": "pokemon-anil",
+  "titulo": "Pokémon Añil",
+  "tituloDetalle": "Pokémon Añil · R36S",
+  "tipo": "port",
+  "estado": "En pruebas",
+  "lanzamiento": true,
+  "resumen": "v4.14 para Windows",
+  "color": "violet",
+  "imagen": "assets/pokemon-anil.webp",
+  "creditoImagen": "Dani · R36S Port",
+  "consolas": [
+    "R36S"
+  ],
+  "motor": "RPG Maker XP",
+  "fecha": "2026-12-23",
+  "ejemplo": false,
+  "descripcion": "Guarda una copia del fangame en tu PC. Tras verificar la preparación, la consola elimina los archivos de instalación usados en gamedata. Conserva userdata para mantener tus partidas. Buen rendimiento según las pruebas de Dani. Mantén R1 para acelerar el juego.",
+  "detalles": [
+    {
+      "titulo": "Versión requerida",
+      "puntos": [
+        "v4.14 para Windows",
+        "Motor mkxp-z ARM32 y preparador ARM64. El firmware debe admitir ejecución y gráficos ARM32."
+      ]
+    },
+    {
+      "titulo": "Instalación",
+      "numerado": true,
+      "puntos": [
+        "Extrae pokemon-anil-r36s.zip en ports/ de la microSD. Deja Pokémon Añil.sh junto a la carpeta anil/.",
+        "Copia el ZIP, RAR, 7Z o la carpeta original del fangame en ports/anil/gamedata/. No coloques ahí el ZIP del adaptador.",
+        "Abre Ports → Pokémon Añil. Espera a que termine la preparación de gráficos, sonido y archivos. Select + Start cancela la preparación. Abre el port de nuevo para continuar.",
+        "Los siguientes arranques reutilizan los recursos preparados. Respalda anil/userdata/ antes de actualizar."
+      ]
+    },
+    {
+      "titulo": "Controles",
+      "puntos": [
+        "R1 mantenido · acelerar",
+        "R3 · mostrar u ocultar los FPS",
+        "Select + Start durante la preparación · cancelar y poder reanudar"
+      ]
+    }
+  ],
+  "fps": {
+    "etiqueta": "Buen rendimiento",
+    "contexto": "Buen rendimiento según las pruebas de Dani. Mantén R1 para acelerar el juego."
+  },
+  "nota": "El adaptador no incluye el juego.",
+  "descarga": "https://github.com/Riosporteador124/pokemon-anil-r36s/releases/download/r36s-2026-12-23/pokemon-anil-r36s.zip",
+  "repositorio": "https://github.com/Riosporteador124/pokemon-anil-r36s",
+  "tienda": "https://lostiefangames.com/juegos/pokemon-anil/",
+  "nombreTienda": "Lostie Fangames",
+  "fangame": true,
+  "esAdaptador": true
+},
+{
+  "id": "pokemon-awakening",
+  "titulo": "Pokémon Awakening",
+  "tituloDetalle": "Pokémon Awakening · R36S",
+  "tipo": "port",
+  "estado": "En pruebas",
+  "lanzamiento": true,
+  "resumen": "v1.1 SPA para Windows",
+  "color": "pink",
+  "imagen": "assets/pokemon-awakening.webp",
+  "creditoImagen": "Dani · R36S Port",
+  "consolas": [
+    "R36S"
+  ],
+  "motor": "RPG Maker XP",
+  "fecha": "2026-12-23",
+  "ejemplo": false,
+  "descripcion": "Guarda una copia del fangame en tu PC. Tras verificar la preparación, la consola elimina los archivos de instalación usados en gamedata. Conserva userdata para mantener tus partidas. Buen rendimiento según las pruebas de Dani. Mantén R1 para acelerar el juego.",
+  "detalles": [
+    {
+      "titulo": "Versión requerida",
+      "puntos": [
+        "v1.1 SPA para Windows",
+        "Motor mkxp-z ARM32 y preparador ARM64. El firmware debe admitir ejecución y gráficos ARM32."
+      ]
+    },
+    {
+      "titulo": "Instalación",
+      "numerado": true,
+      "puntos": [
+        "Extrae pokemon-awakening-r36s.zip en ports/ de la microSD. Deja Pokémon Awakening.sh junto a la carpeta awakening/.",
+        "Copia el ZIP, RAR, 7Z o la carpeta original del fangame en ports/awakening/gamedata/. No coloques ahí el ZIP del adaptador.",
+        "Abre Ports → Pokémon Awakening. Espera a que termine la preparación de gráficos, sonido y archivos. Select + Start cancela la preparación. Abre el port de nuevo para continuar.",
+        "Los siguientes arranques reutilizan los recursos preparados. Respalda awakening/userdata/ antes de actualizar."
+      ]
+    },
+    {
+      "titulo": "Controles",
+      "puntos": [
+        "R1 mantenido · acelerar",
+        "R3 · mostrar u ocultar los FPS",
+        "Select + Start durante la preparación · cancelar y poder reanudar"
+      ]
+    }
+  ],
+  "fps": {
+    "etiqueta": "Buen rendimiento",
+    "contexto": "Buen rendimiento según las pruebas de Dani. Mantén R1 para acelerar el juego."
+  },
+  "nota": "El adaptador no incluye el juego.",
+  "descarga": "https://github.com/Riosporteador124/pokemon-awakening-r36s/releases/download/r36s-2026-12-23/pokemon-awakening-r36s.zip",
+  "repositorio": "https://github.com/Riosporteador124/pokemon-awakening-r36s",
+  "tienda": "https://pokemonawakening.blogspot.com/p/descarga-del-juego.html",
+  "nombreTienda": "página del proyecto",
+  "fangame": true,
+  "esAdaptador": true
+},
+{
   "id": "warcraft-iii-r36s",
   "titulo": "Warcraft III",
   "tituloDetalle": "Warcraft III · PC a R36S",
@@ -798,47 +1032,6 @@ const PROYECTOS = [
     ],
     "nota": "El ZIP contiene el adaptador. Aporta tu APK compatible.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-11-10/AFTERPLACE_ADAPTADOR_DANI.zip",
-    "repositorio": ""
-  },
-  {
-    "id": "pokemon-anil",
-    fps: {"rango":"25–40","contexto":"Rendimiento reportado por Dani."},
-    "titulo": "Pokémon Añil",
-    "tituloDetalle": "Pokémon Añil — Port por Dani",
-    "tipo": "port",
-    "imagen": "assets/proximamente-pokemon-anil.webp",
-    "creditoImagen": "Carátula · Whack a Hack",
-    "consolas": [
-      "R36S",
-      "R36 Max"
-    ],
-    "motor": "RPG Maker XP",
-    "estado": "Jugable",
-    "fecha": "2026-11-07",
-    "color": "cyan",
-    "ejemplo": false,
-    "descripcion": "Port de la edición de Windows con preparación automática.",
-    "detalles": [
-      {
-        "titulo": "Instalación",
-        "numerado": true,
-        "puntos": [
-          "Extrae Pokémon Añil.sh y la carpeta anil juntos en ports de la microSD.",
-          "Coloca Pokémon Añil v4.14 para Windows, como carpeta o archivo ZIP, RAR o 7z, en anil/gamedata/. También puedes copiar Game.ini y las carpetas Data, Graphics, Audio y Fonts. Si los recursos vienen en Game.rgssad, el port lo lee automáticamente.",
-          "Abre Pokémon Añil desde Ports. La primera apertura verifica y prepara los datos con una barra de progreso. Las siguientes reutilizan lo preparado."
-        ]
-      },
-      {
-        "titulo": "Controles adicionales",
-        "puntos": [
-          "Mantén R1 para acelerar el juego.",
-          "R3 muestra u oculta el contador de FPS. Empieza oculto.",
-          "SELECT + START cancela la preparación. Vuelve a abrir el port para continuar."
-        ]
-      }
-    ],
-    "nota": "El ZIP contiene el port. Aporta los datos originales del juego y conserva userdata al actualizar. El motor requiere soporte ARM32 y el preparador usa ARM64.",
-    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-11-07/ANIL_ADAPTADOR_DANI.zip",
     "repositorio": ""
   },
   {

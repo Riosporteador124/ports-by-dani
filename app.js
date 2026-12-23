@@ -66,9 +66,9 @@ function projectUrl(value) {
 function tags(project) {
   const state = states[project.estado] || {style: 'dev', icon: 'info'};
   const fps = project.fps;
-  const fpsLabel = fps
+  const fpsLabel = fps?.etiqueta || (fps
     ? (fps.estable ? fps.rango + ' FPS estables' : '≈' + fps.rango + ' FPS')
-    : 'FPS sin medición';
+    : 'FPS sin medición');
   const fpsContext = fps?.contexto || 'Todavía no hay una medición publicada para este port.';
   return {
     console: project.consolas.length ? '<span class="tag">' + icon('console') + escape(project.consolas.join(' / ')) + '</span>' : '',
@@ -218,9 +218,9 @@ function detail(project) {
   const repo = projectUrl(project.repositorio);
   const storeUrl = projectUrl(project.tienda);
   el('detail-actions').innerHTML =
-    (download ? '<a class="button" href="' + escape(download) + '">' + icon('download') + 'Descargar</a>' : '') +
+    (download ? '<a class="button" href="' + escape(download) + '">' + icon('download') + (project.esAdaptador ? 'Descargar adaptador' : 'Descargar') + '</a>' : '') +
     (repo ? '<a class="button secondary" href="' + escape(repo) + '">Ver repositorio ' + icon('arrow') + '</a>' : '') +
-    (storeUrl ? '<a class="button secondary" href="' + escape(storeUrl) + '">Tienda · ' + escape(project.nombreTienda) + '</a>' : '') +
+    (storeUrl ? '<a class="button secondary" href="' + escape(storeUrl) + '">' + (project.fangame ? 'Descargar fangame' : 'Tienda · ' + escape(project.nombreTienda)) + '</a>' : '') +
     (!download && !repo ? '<p>' + (project.ejemplo ? 'Esta ficha de ejemplo no tiene descarga.' : 'Los enlaces de este proyecto aún están pendientes.') + '</p>' : '');
   el('details').showModal();
 }
