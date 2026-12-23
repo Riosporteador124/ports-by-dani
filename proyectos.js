@@ -7,7 +7,7 @@ const PROYECTOS = [
   "tipo": "adaptador",
   "estado": "Disponible",
   "lanzamiento": true,
-  "resumen": "Europa PAL · SLES_512.84",
+  "resumen": "PAL · 50 FPS estables",
   "color": "cyan",
   "imagen": "assets/contra.webp",
   "creditoImagen": "Dani · R36S Port",
@@ -17,7 +17,7 @@ const PROYECTOS = [
   "motor": "Otros",
   "fecha": "2026-12-23",
   "ejemplo": false,
-  "descripcion": "Adaptador de PS2 para Linux ARM64. Requiere tu propia ISO de la edición Europa PAL · SLES_512.84. Esta revisión corrige el arranque y la música PAL.",
+  "descripcion": "50 FPS estables en R36S según las pruebas de Dani en dArkOSClone, dArkOSEN, dArkOSRE y ArkOSClone. Adaptador de PS2 para Linux ARM64. Requiere tu propia ISO de la edición Europa PAL · SLES_512.84. Esta revisión corrige el arranque y la música PAL.",
   "detalles": [
     {
       "titulo": "Instalación",
@@ -35,11 +35,29 @@ const PROYECTOS = [
         "Cruceta o stick izquierdo para moverte. R3 muestra los FPS. Select + Start para salir.",
         "Conserva la carpeta state al actualizar. Consulta logs/ports.log si el juego no arranca."
       ]
+    },
+    {
+      "titulo": "Acciones del juego · botones de PS2",
+      "puntos": [
+        "□ · Disparar",
+        "× · Saltar",
+        "○ · Cargar el disparo",
+        "L1 / R1 · Cambiar de arma",
+        "L2 · Fijar la dirección de disparo mientras te mueves",
+        "R2 · Apuntar sin desplazarte",
+        "Start · Pausar",
+        "La asignación física en R36S depende del perfil de controles."
+      ]
     }
   ],
   "nota": "El ZIP no incluye la ISO ni un conversor.",
   "repositorio": "https://github.com/Riosporteador124/contra-shattered-soldier-r36s",
-  "descarga": "https://github.com/Riosporteador124/contra-shattered-soldier-r36s/raw/refs/heads/main/contra-shattered-soldier-r36s.zip"
+  "descarga": "https://github.com/Riosporteador124/contra-shattered-soldier-r36s/raw/refs/heads/main/contra-shattered-soldier-r36s.zip",
+  "fps": {
+    "rango": "50",
+    "estable": true,
+    "contexto": "50 FPS estables en R36S según las pruebas de Dani en dArkOSClone, dArkOSEN, dArkOSRE y ArkOSClone."
+  }
 },
 {
   "id": "bloody-roar-3-r36s",
@@ -48,7 +66,7 @@ const PROYECTOS = [
   "tipo": "adaptador",
   "estado": "En pruebas",
   "lanzamiento": true,
-  "resumen": "Español Latino v1.0 NTSC · SLUS_202.12",
+  "resumen": "Combate fluido · 45–50 FPS",
   "color": "gold",
   "imagen": "assets/bloody-roar-3.webp",
   "creditoImagen": "Dani · R36S Port",
@@ -58,7 +76,7 @@ const PROYECTOS = [
   "motor": "Otros",
   "fecha": "2026-12-23",
   "ejemplo": false,
-  "descripcion": "Adaptador de PS2 para Linux ARM64. Requiere tu propia ISO de la edición Español Latino v1.0 NTSC · SLUS_202.12. Versión experimental. Puede haber ralentizaciones, cortes de audio o errores gráficos.",
+  "descripcion": "El combate corre fluido a 45–50 FPS, según las pruebas de Dani en R36S. El rendimiento puede variar según la escena. Adaptador de PS2 para Linux ARM64. Requiere tu propia ISO de la edición Español Latino v1.0 NTSC · SLUS_202.12. Versión experimental. Puede haber ralentizaciones, cortes de audio o errores gráficos.",
   "detalles": [
     {
       "titulo": "Instalación",
@@ -76,11 +94,27 @@ const PROYECTOS = [
         "Cruceta o stick izquierdo para moverte. R3 muestra los FPS. Select + Start para salir.",
         "Conserva la carpeta state al actualizar. Consulta logs/ports.log si el juego no arranca."
       ]
+    },
+    {
+      "titulo": "Acciones del juego · botones de PS2",
+      "puntos": [
+        "□ · Puñetazo",
+        "× · Patada",
+        "○ · Transformación o ataque de bestia",
+        "R1 · Guardia fuerte",
+        "Start · Iniciar o pausar",
+        "La asignación física en R36S depende del perfil de controles."
+      ]
     }
   ],
   "nota": "El ZIP no incluye la ISO ni un conversor.",
   "repositorio": "https://github.com/Riosporteador124/bloody-roar-3-r36s",
-  "descarga": "https://github.com/Riosporteador124/bloody-roar-3-r36s/raw/refs/heads/main/bloody-roar-3-r36s.zip"
+  "descarga": "https://github.com/Riosporteador124/bloody-roar-3-r36s/raw/refs/heads/main/bloody-roar-3-r36s.zip",
+  "fps": {
+    "rango": "45–50",
+    "estable": false,
+    "contexto": "El combate corre fluido a 45–50 FPS, según las pruebas de Dani en R36S. El rendimiento puede variar según la escena."
+  }
 },
 {
   "id": "20xx",
