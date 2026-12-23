@@ -1,6 +1,274 @@
 // Cada proyecto es una ficha. Copia una entrada y cambia sus datos.
 const PROYECTOS = [
 {
+  "id": "super-alloy-crush",
+  "titulo": "Super Alloy Crush",
+  "tituloDetalle": "Super Alloy Crush · R36S",
+  "tipo": "adaptador",
+  "estado": "Disponible",
+  "lanzamiento": true,
+  "resumen": "Windows b25114833 · Unity 2022.3.12f1 Mono",
+  "color": "cyan",
+  "imagen": "assets/super-alloy-crush.webp",
+  "creditoImagen": "Dani · R36S Port",
+  "consolas": [
+    "R36S"
+  ],
+  "motor": "Unity",
+  "fecha": "2026-12-23",
+  "ejemplo": false,
+  "descripcion": "Probado por Dani en dArkOSRE, dArkOSClone, dArkOSEN y ArkOSClone. Necesitas tu copia original de PC. Guarda los originales en tu PC. Tras verificar la instalación, la consola elimina los archivos usados de gamedata. Conserva superalloy-pc/saves/ para proteger tus partidas.",
+  "detalles": [
+    {
+      "titulo": "Versión requerida",
+      "puntos": [
+        "Windows b25114833 · Unity 2022.3.12f1 Mono"
+      ]
+    },
+    {
+      "titulo": "Instalación",
+      "numerado": true,
+      "puntos": [
+        "Extrae super-alloy-crush-r36s.zip en ports/ de la microSD. Deja Super Alloy Crush PC.sh junto a superalloy-pc/.",
+        "En ports/superalloy-pc/gamedata/ coloca los datos de tu copia original. Copia Super Alloy Crush_Data y MonoBleedingEdge/etc. También puedes copiar MonoBleedingEdge completa.",
+        "Reserva 3,5 GiB adicionales. Conecta la consola a Internet para obtener los módulos oficiales de Unity durante el primer inicio.",
+        "Abre Ports → Super Alloy Crush PC y espera a que termine la preparación. Si la cancelas, abre el port de nuevo para continuar."
+      ]
+    },
+    {
+      "titulo": "Controles",
+      "puntos": [
+        "R3 muestra u oculta los FPS.",
+        "Select + Start cancela la preparación o sale del juego."
+      ]
+    },
+    {
+      "titulo": "Cómo se adaptó",
+      "puntos": [
+        "El adaptador convierte los shaders a OpenGL ES 3 y prepara los componentes de Unity y Mono. Ajusta el renderizado al panel y utiliza FMOD para el audio."
+      ]
+    },
+    {
+      "titulo": "Rendimiento",
+      "puntos": [
+        "Prólogo con Kelly, 59,6–60,6 FPS. Nave S.A.R. y primera fase, 55,1–61 FPS."
+      ]
+    }
+  ],
+  "fps": {
+    "etiqueta": "55–61 FPS · primeras fases",
+    "contexto": "Prólogo con Kelly, 59,6–60,6 FPS. Nave S.A.R. y primera fase, 55,1–61 FPS."
+  },
+  "nota": "El ZIP del adaptador no incluye el juego.",
+  "descarga": "https://github.com/Riosporteador124/super-alloy-crush-r36s/releases/download/r36s-2026-12-23/super-alloy-crush-r36s.zip",
+  "repositorio": "https://github.com/Riosporteador124/super-alloy-crush-r36s",
+  "tienda": "https://store.steampowered.com/app/3092360/Super_Alloy_Crush/",
+  "nombreTienda": "Steam",
+  "esAdaptador": true
+},
+{
+  "id": "wild-guns-reloaded",
+  "titulo": "Wild Guns Reloaded",
+  "tituloDetalle": "Wild Guns Reloaded · R36S",
+  "tipo": "adaptador",
+  "estado": "Disponible",
+  "lanzamiento": true,
+  "resumen": "Windows x86 · Unity 5.5.0f3 Mono",
+  "color": "gold",
+  "imagen": "assets/wild-guns-reloaded.webp",
+  "creditoImagen": "Dani · R36S Port",
+  "consolas": [
+    "R36S"
+  ],
+  "motor": "Unity",
+  "fecha": "2026-12-23",
+  "ejemplo": false,
+  "descripcion": "Probado por Dani en dArkOSRE, dArkOSClone, dArkOSEN y ArkOSClone. Necesitas tu copia original de PC. Guarda los originales en tu PC. Tras verificar la instalación, la consola elimina los archivos usados de gamedata. Conserva wildgunsreload/game/data/ para proteger tus partidas.",
+  "detalles": [
+    {
+      "titulo": "Versión requerida",
+      "puntos": [
+        "Windows x86 · Unity 5.5.0f3 Mono"
+      ]
+    },
+    {
+      "titulo": "Instalación",
+      "numerado": true,
+      "puntos": [
+        "Extrae wild-guns-reloaded-r36s.zip en ports/ de la microSD. Deja Wild Guns Reloaded.sh junto a wildgunsreload/.",
+        "En ports/wildgunsreload/gamedata/ coloca los datos de tu copia original. Copia una sola carpeta WildGunsReloaded_Data o un ZIP, RAR o 7Z que la contenga.",
+        "Reserva 1,2 GB adicionales. Conecta la consola a Internet para obtener los módulos oficiales de Unity durante el primer inicio.",
+        "Abre Ports → Wild Guns Reloaded y espera a que termine la preparación. Si la cancelas, abre el port de nuevo para continuar."
+      ]
+    },
+    {
+      "titulo": "Controles",
+      "puntos": [
+        "Cruceta o stick izquierdo para navegar y moverte en ocho direcciones.",
+        "R3 muestra u oculta los FPS.",
+        "Select + Start cancela la preparación o sale del juego."
+      ]
+    },
+    {
+      "titulo": "Cómo se adaptó",
+      "puntos": [
+        "El adaptador prepara los recursos de Unity para Linux ARM64 con cargador ARMv7, SDL2 y OpenGL ES 3. La imagen ocupa todo el panel y conserva el encuadre. El modo local guarda partidas y clasificaciones en game/data."
+      ]
+    },
+    {
+      "titulo": "Rendimiento",
+      "puntos": [
+        "En las pruebas de la revisión v4 previas al ajuste de pantalla completa, Carson City 1-1 registró 55,2 FPS y el primer jefe 56,8 FPS."
+      ]
+    }
+  ],
+  "fps": {
+    "etiqueta": "55 FPS · Carson City 1-1",
+    "contexto": "En las pruebas de la revisión v4 previas al ajuste de pantalla completa, Carson City 1-1 registró 55,2 FPS y el primer jefe 56,8 FPS."
+  },
+  "nota": "El ZIP del adaptador no incluye el juego.",
+  "descarga": "https://github.com/Riosporteador124/wild-guns-reloaded-r36s/releases/download/r36s-2026-12-23/wild-guns-reloaded-r36s.zip",
+  "repositorio": "https://github.com/Riosporteador124/wild-guns-reloaded-r36s",
+  "tienda": "https://store.steampowered.com/app/585910/Wild_Guns_Reloaded/",
+  "nombreTienda": "Steam",
+  "esAdaptador": true
+},
+{
+  "id": "iron-meat",
+  "titulo": "Iron Meat",
+  "tituloDetalle": "Iron Meat · R36S",
+  "tipo": "adaptador",
+  "estado": "Disponible",
+  "lanzamiento": true,
+  "resumen": "GOG para Windows · Unity 6000.0.49f1 · IronMeat.dll",
+  "color": "pink",
+  "imagen": "assets/iron-meat.png",
+  "creditoImagen": "Dani · R36S Port",
+  "consolas": [
+    "R36S"
+  ],
+  "motor": "Unity",
+  "fecha": "2026-12-23",
+  "ejemplo": false,
+  "descripcion": "Probado por Dani en dArkOSRE, dArkOSClone, dArkOSEN y ArkOSClone. Necesitas tu copia original de PC. Guarda los originales en tu PC. Tras verificar la instalación, la consola elimina los archivos usados de gamedata. Conserva ironmeat-pc/saves/ para proteger tus partidas.",
+  "detalles": [
+    {
+      "titulo": "Versión requerida",
+      "puntos": [
+        "GOG para Windows · Unity 6000.0.49f1 · IronMeat.dll"
+      ]
+    },
+    {
+      "titulo": "Instalación",
+      "numerado": true,
+      "puntos": [
+        "Extrae iron-meat-r36s.zip en ports/ de la microSD. Deja Iron Meat.sh junto a ironmeat-pc/.",
+        "En ports/ironmeat-pc/gamedata/ coloca los datos de tu copia original. Copia una carpeta con Iron Meat_Data y MonoBleedingEdge/etc. Verifica que Iron Meat_Data/Managed contenga IronMeat.dll.",
+        "Reserva 5,5 GiB adicionales. Conecta la consola a Internet para obtener los módulos oficiales de Unity durante el primer inicio.",
+        "Abre Ports → Iron Meat y espera a que termine la preparación. Si la cancelas, abre el port de nuevo para continuar."
+      ]
+    },
+    {
+      "titulo": "Controles",
+      "puntos": [
+        "R3 muestra u oculta los FPS.",
+        "Select + Start cancela la preparación o sale del juego."
+      ]
+    },
+    {
+      "titulo": "Cómo se adaptó",
+      "puntos": [
+        "El adaptador convierte los datos y los shaders de Unity. El programa de inicio usa ARMv7 sobre Linux ARM64 con SDL2 de 32 bits, EGL, OpenGL ES y ALSA. Ajusta la resolución interna a las proporciones de la pantalla."
+      ]
+    },
+    {
+      "titulo": "Rendimiento",
+      "puntos": [
+        "Promedios por escena de 58,4 FPS en Moon, 53,2 en Forest, 46,8 en el jefe Tanque y 32,9 en combate denso en City."
+      ]
+    }
+  ],
+  "fps": {
+    "etiqueta": "33–58 FPS · según escena",
+    "contexto": "Promedios por escena de 58,4 FPS en Moon, 53,2 en Forest, 46,8 en el jefe Tanque y 32,9 en combate denso en City."
+  },
+  "nota": "El ZIP del adaptador no incluye el juego.",
+  "descarga": "https://github.com/Riosporteador124/iron-meat-r36s/releases/download/r36s-2026-12-23/iron-meat-r36s.zip",
+  "repositorio": "https://github.com/Riosporteador124/iron-meat-r36s",
+  "tienda": "https://www.gog.com/es/game/iron_meat",
+  "nombreTienda": "GOG",
+  "esAdaptador": true
+},
+{
+  "id": "critadel",
+  "titulo": "Critadel",
+  "tituloDetalle": "Critadel · R36S",
+  "tipo": "adaptador",
+  "estado": "Disponible",
+  "lanzamiento": true,
+  "resumen": "Windows v1.1.007b · GameMaker Studio 2.3.7 VM",
+  "color": "violet",
+  "imagen": "assets/critadel.webp",
+  "creditoImagen": "Dani · R36S Port",
+  "consolas": [
+    "R36S"
+  ],
+  "motor": "GameMaker",
+  "fecha": "2026-12-23",
+  "ejemplo": false,
+  "descripcion": "Probado por Dani en dArkOSRE, dArkOSClone, dArkOSEN y ArkOSClone. Necesitas tu copia original de PC. Guarda los originales en tu PC. Tras verificar la instalación, la consola elimina los archivos usados de gamedata. Conserva critadel-pc/userdata/ para proteger tus partidas.",
+  "detalles": [
+    {
+      "titulo": "Versión requerida",
+      "puntos": [
+        "Windows v1.1.007b · GameMaker Studio 2.3.7 VM"
+      ]
+    },
+    {
+      "titulo": "Instalación",
+      "numerado": true,
+      "puntos": [
+        "Extrae critadel-r36s.zip en ports/ de la microSD. Deja Critadel PC.sh junto a critadel-pc/.",
+        "En ports/critadel-pc/gamedata/ coloca los datos de tu copia original. Copia juntos data.win, options.ini, text_test_0.txt y los 47 archivos audiogroup*.dat. La lista exacta está en tools/inputs.json.",
+        "Reserva 500 MiB adicionales. La preparación se realiza sin Internet.",
+        "Abre Ports → Critadel PC y espera a que termine la preparación. Si la cancelas, abre el port de nuevo para reintentar."
+      ]
+    },
+    {
+      "titulo": "Controles",
+      "puntos": [
+        "Cruceta o stick izquierdo para moverte y stick derecho para apuntar.",
+        "X o R1 para disparar, A para saltar, B para esquivar e Y para interactuar.",
+        "L3 recarga, L1 usa el objeto especial y L2/R2 cambian de arma.",
+        "R3 fija el objetivo. Select + R3 muestra los FPS. Select abre el mapa y Start pausa.",
+        "Select + Start cancela la preparación o sale del juego."
+      ]
+    },
+    {
+      "titulo": "Cómo se adaptó",
+      "puntos": [
+        "El preparador verifica los datos de GameMaker con bytecode 17 y aplica la receta v5 sin conexión en Linux ARM64. El mando se detecta al iniciar y los botones se pueden reasignar en Opciones → Controles."
+      ]
+    },
+    {
+      "titulo": "Rendimiento",
+      "puntos": [
+        "El contador muestra los cuadros reales frente al límite de 60 FPS. No se ha publicado un promedio de partida."
+      ]
+    }
+  ],
+  "fps": {
+    "etiqueta": "FPS · Select + R3",
+    "contexto": "El contador muestra los cuadros reales frente al límite de 60 FPS. No se ha publicado un promedio de partida."
+  },
+  "nota": "El ZIP del adaptador no incluye el juego.",
+  "descarga": "https://github.com/Riosporteador124/critadel-r36s/releases/download/r36s-2026-12-23/critadel-r36s.zip",
+  "repositorio": "https://github.com/Riosporteador124/critadel-r36s",
+  "tienda": "https://store.steampowered.com/app/808010/Critadel/",
+  "nombreTienda": "Steam",
+  "esAdaptador": true
+},
+{
   "id": "alien-hominid-hd",
   "titulo": "Alien Hominid HD",
   "tituloDetalle": "Alien Hominid HD · R36S",
