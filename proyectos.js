@@ -3,7 +3,7 @@ const PROYECTOS = [
 {
   "id": "warcraft-iii-r36s",
   "titulo": "Warcraft III",
-  "tituloDetalle": "Warcraft III · PC a R36S Max",
+  "tituloDetalle": "Warcraft III · PC a R36S",
   "tipo": "adaptador",
   "estado": "Disponible",
   "lanzamiento": true,
@@ -12,12 +12,12 @@ const PROYECTOS = [
   "imagen": "assets/warcraft-iii.webp",
   "creditoImagen": "Dani · R36S Port",
   "consolas": [
-    "R36 Max"
+    "R36S"
   ],
   "motor": "OpenRealm",
   "fecha": "2026-12-23",
   "ejemplo": false,
-  "descripcion": "Adaptación de OpenRealm para ARM64 con SDL2, OpenGL ES 3 y FFmpeg. Requiere tu copia original de Warcraft III clásico 1.27b. Battle.net vende Reforged y no está confirmado que incluya los archivos clásicos compatibles.",
+  "descripcion": "Adaptación de OpenRealm para ARM64 con SDL2, OpenGL ES 3 y FFmpeg. Requiere tu copia original de Warcraft III clásico 1.27b. Adquiere el juego en Battle.net.",
   "detalles": [
     {
       "titulo": "Instalación",
@@ -36,7 +36,7 @@ const PROYECTOS = [
       ]
     },
     {
-      "titulo": "Rendimiento en R36S Max · dArkOS4Clone",
+      "titulo": "Rendimiento en el juego",
       "puntos": [
         "Islas del Eco, 29,2–49 FPS y mediana de 44. Human01, 25,6–45,5 FPS. Durotar, 33,7–50,5 FPS."
       ]
@@ -44,9 +44,9 @@ const PROYECTOS = [
   ],
   "fps": {
     "rango": "29–49",
-    "contexto": "Exploración en Islas del Eco en R36S Max"
+    "contexto": "Exploración en Islas del Eco"
   },
-  "nota": "El ZIP no incluye los datos originales del juego. Consulta los requisitos antes de comprar.",
+  "nota": "Compatible con dArkOSRE, dArkOSClone, dArkOSEN y ArkOSClone. El ZIP no incluye los datos originales del juego.",
   "descarga": "https://github.com/Riosporteador124/warcraft-iii-r36s/releases/download/r36s-2026-12-23/warcraft-iii-r36s.zip",
   "repositorio": "https://github.com/Riosporteador124/warcraft-iii-r36s",
   "tienda": "https://shop.battle.net/product/warcraft-3-reforged",
@@ -55,7 +55,7 @@ const PROYECTOS = [
 {
   "id": "skullgirls-r36s",
   "titulo": "Skullgirls",
-  "tituloDetalle": "Skullgirls · PC a R36S Max",
+  "tituloDetalle": "Skullgirls · PC a R36S",
   "tipo": "adaptador",
   "estado": "Disponible",
   "lanzamiento": true,
@@ -64,12 +64,12 @@ const PROYECTOS = [
   "imagen": "assets/skullgirls.webp",
   "creditoImagen": "Dani · R36S Port",
   "consolas": [
-    "R36 Max"
+    "R36S"
   ],
   "motor": "Otros",
   "fecha": "2026-12-23",
   "ejemplo": false,
-  "descripcion": "Recompilación estática de x86 a ARM64 con SDL2, OpenGL ES 3 y FAudio. Usa tu copia original de Windows. Antes de comprar, comprueba la revisión. La versión actual de Steam podría tener un ejecutable diferente.",
+  "descripcion": "Recompilación estática de x86 a ARM64 con SDL2, OpenGL ES 3 y FAudio. Usa tu copia original de Windows. Adquiere Skullgirls 2nd Encore en Steam. Versión requerida para Windows x86 con SkullGirls.exe de 4 711 936 bytes.",
   "detalles": [
     {
       "titulo": "Instalación",
@@ -88,7 +88,7 @@ const PROYECTOS = [
       ]
     },
     {
-      "titulo": "Rendimiento en R36S Max · dArkOS4Clone",
+      "titulo": "Rendimiento en el juego",
       "puntos": [
         "Arcade con ataques especiales, 19–39 FPS y mediana de 29 FPS. Se midieron 60 actualizaciones de lógica por segundo."
       ]
@@ -96,9 +96,9 @@ const PROYECTOS = [
   ],
   "fps": {
     "rango": "19–39",
-    "contexto": "Arcade con ataques especiales en R36S Max"
+    "contexto": "Arcade con ataques especiales"
   },
-  "nota": "El ZIP no incluye los datos originales del juego. Consulta los requisitos antes de comprar.",
+  "nota": "Compatible con dArkOSRE, dArkOSClone, dArkOSEN y ArkOSClone. El ZIP no incluye los datos originales del juego.",
   "descarga": "https://github.com/Riosporteador124/skullgirls-r36s/releases/download/r36s-2026-12-23/skullgirls-r36s.zip",
   "repositorio": "https://github.com/Riosporteador124/skullgirls-r36s",
   "tienda": "https://store.steampowered.com/app/245170/Skullgirls_2nd_Encore/?l=spanish",
