@@ -216,9 +216,11 @@ function detail(project) {
   credit.textContent = project.creditoImagen || '';
   const download = projectUrl(project.descarga);
   const repo = projectUrl(project.repositorio);
+  const storeUrl = projectUrl(project.tienda);
   el('detail-actions').innerHTML =
     (download ? '<a class="button" href="' + escape(download) + '">' + icon('download') + 'Descargar</a>' : '') +
     (repo ? '<a class="button secondary" href="' + escape(repo) + '">Ver repositorio ' + icon('arrow') + '</a>' : '') +
+    (storeUrl ? '<a class="button secondary" href="' + escape(storeUrl) + '">Tienda · ' + escape(project.nombreTienda) + '</a>' : '') +
     (!download && !repo ? '<p>' + (project.ejemplo ? 'Esta ficha de ejemplo no tiene descarga.' : 'Los enlaces de este proyecto aún están pendientes.') + '</p>' : '');
   el('details').showModal();
 }

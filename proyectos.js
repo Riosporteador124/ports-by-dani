@@ -1,6 +1,110 @@
 // Cada proyecto es una ficha. Copia una entrada y cambia sus datos.
 const PROYECTOS = [
 {
+  "id": "warcraft-iii-r36s",
+  "titulo": "Warcraft III",
+  "tituloDetalle": "Warcraft III · PC a R36S Max",
+  "tipo": "adaptador",
+  "estado": "Disponible",
+  "lanzamiento": true,
+  "resumen": "PC clásico · 1.27b",
+  "color": "gold",
+  "imagen": "assets/warcraft-iii.webp",
+  "creditoImagen": "Dani · R36S Port",
+  "consolas": [
+    "R36 Max"
+  ],
+  "motor": "OpenRealm",
+  "fecha": "2026-12-23",
+  "ejemplo": false,
+  "descripcion": "Adaptación de OpenRealm para ARM64 con SDL2, OpenGL ES 3 y FFmpeg. Requiere tu copia original de Warcraft III clásico 1.27b. Battle.net vende Reforged y no está confirmado que incluya los archivos clásicos compatibles.",
+  "detalles": [
+    {
+      "titulo": "Instalación",
+      "numerado": true,
+      "puntos": [
+        "Extrae el ZIP en ports/ y deja Warcraft III.sh junto a la carpeta warcraft3/.",
+        "Copia war3.mpq y War3Patch.mpq en ports/warcraft3/gamedata/. Añade War3x.mpq y War3xlocal.mpq para The Frozen Throne.",
+        "Copia Maps/ para partidas personalizadas y Movies/ para cinemáticas. Abre Ports → Warcraft III. La lupa junto a Un jugador cambia de edición."
+      ]
+    },
+    {
+      "titulo": "Controles",
+      "puntos": [
+        "Cruceta o stick izquierdo para mover la cámara. A selecciona, X da órdenes, Y abre el menú radial y B vuelve. L3 muestra los FPS.",
+        "Select + Start para salir. Conserva state/ al actualizar."
+      ]
+    },
+    {
+      "titulo": "Rendimiento en R36S Max · dArkOS4Clone",
+      "puntos": [
+        "Islas del Eco, 29,2–49 FPS y mediana de 44. Human01, 25,6–45,5 FPS. Durotar, 33,7–50,5 FPS."
+      ]
+    }
+  ],
+  "fps": {
+    "rango": "29–49",
+    "contexto": "Exploración en Islas del Eco en R36S Max"
+  },
+  "nota": "El ZIP no incluye los datos originales del juego. Consulta los requisitos antes de comprar.",
+  "descarga": "https://github.com/Riosporteador124/warcraft-iii-r36s/releases/download/r36s-2026-12-23/warcraft-iii-r36s.zip",
+  "repositorio": "https://github.com/Riosporteador124/warcraft-iii-r36s",
+  "tienda": "https://shop.battle.net/product/warcraft-3-reforged",
+  "nombreTienda": "Battle.net"
+},
+{
+  "id": "skullgirls-r36s",
+  "titulo": "Skullgirls",
+  "tituloDetalle": "Skullgirls · PC a R36S Max",
+  "tipo": "adaptador",
+  "estado": "Disponible",
+  "lanzamiento": true,
+  "resumen": "PC · Recompilación ARM64",
+  "color": "pink",
+  "imagen": "assets/skullgirls.webp",
+  "creditoImagen": "Dani · R36S Port",
+  "consolas": [
+    "R36 Max"
+  ],
+  "motor": "Otros",
+  "fecha": "2026-12-23",
+  "ejemplo": false,
+  "descripcion": "Recompilación estática de x86 a ARM64 con SDL2, OpenGL ES 3 y FAudio. Usa tu copia original de Windows. Antes de comprar, comprueba la revisión. La versión actual de Steam podría tener un ejecutable diferente.",
+  "detalles": [
+    {
+      "titulo": "Instalación",
+      "numerado": true,
+      "puntos": [
+        "Extrae el ZIP en ports/ y deja Skullgirls.sh junto a la carpeta skullgirls/.",
+        "Copia SkullGirls.exe (4 711 936 bytes), LOCALE.txt y ProgressionInit.txt en ports/skullgirls/gamedata/. Comprueba el SHA-256 del ejecutable en el README.",
+        "Copia data01/ con sus 17 .gfs y Salmon/ con los 12 .sal. Abre Ports → Skullgirls y espera la preparación automática de shaders. Se necesita Python 3."
+      ]
+    },
+    {
+      "titulo": "Controles",
+      "puntos": [
+        "Cruceta o stick izquierdo para moverte. A/B/X/Y/L1/R1 para ataques y L2/R2 para asistencias. R3 muestra los FPS.",
+        "Select + Start para salir. Conserva state/ al actualizar."
+      ]
+    },
+    {
+      "titulo": "Rendimiento en R36S Max · dArkOS4Clone",
+      "puntos": [
+        "Arcade con ataques especiales, 19–39 FPS y mediana de 29 FPS. Se midieron 60 actualizaciones de lógica por segundo."
+      ]
+    }
+  ],
+  "fps": {
+    "rango": "19–39",
+    "contexto": "Arcade con ataques especiales en R36S Max"
+  },
+  "nota": "El ZIP no incluye los datos originales del juego. Consulta los requisitos antes de comprar.",
+  "descarga": "https://github.com/Riosporteador124/skullgirls-r36s/releases/download/r36s-2026-12-23/skullgirls-r36s.zip",
+  "repositorio": "https://github.com/Riosporteador124/skullgirls-r36s",
+  "tienda": "https://store.steampowered.com/app/245170/Skullgirls_2nd_Encore/?l=spanish",
+  "nombreTienda": "Steam"
+},
+{
   "id": "contra-shattered-soldier-r36s",
   "titulo": "Contra Shattered Soldier",
   "tituloDetalle": "Contra Shattered Soldier · PS2 por Dani",
