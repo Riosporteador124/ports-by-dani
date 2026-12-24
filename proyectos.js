@@ -36,22 +36,72 @@ const PROYECTOS = [
       ]
     },
     {
-      "titulo": "Controles",
+      "titulo": "Comprobación de archivos",
       "puntos": [
-        "R3 muestra u oculta los FPS.",
-        "Select + Start cancela la preparación o sale del juego."
+        "Copia las carpetas completas. Estas rutas sirven para comprobar que quedaron en el lugar correcto.",
+        "ports/superalloy-pc/gamedata/Super Alloy Crush_Data/Managed/Assembly-CSharp.dll",
+        "ports/superalloy-pc/gamedata/MonoBleedingEdge/etc/mono/config"
       ]
     },
     {
-      "titulo": "Cómo se adaptó",
+      "titulo": "Preparación sin conexión",
       "puntos": [
-        "El adaptador convierte los shaders a OpenGL ES 3 y prepara los componentes de Unity y Mono. Ajusta el renderizado al panel y utiliza FMOD para el audio."
+        "Coloca en gamedata/ los dos instaladores oficiales de Unity de esta versión antes de abrir el port.",
+        "UnitySetup-Android-Support-for-Editor-2022.3.12f1.exe",
+        "UnitySetup64-2022.3.12f1.exe"
+      ]
+    },
+    {
+      "titulo": "Controles",
+      "puntos": [
+        "El port presenta un mando de Xbox a Unity. Las posiciones de la tabla sirven para leer los iconos de pantalla. El juego decide qué acción corresponde a cada botón.",
+        "Cruceta o stick izquierdo · Mover al personaje y marcar direcciones para los ataques.",
+        "A / B de Xbox · Botón inferior / derecho del grupo frontal.",
+        "X / Y de Xbox · Botón izquierdo / superior del grupo frontal.",
+        "L1 / R1 · Equivalen a LB / RB.",
+        "L2 / R2 · Equivalen a LT / RT.",
+        "L3 · Pulsa el stick izquierdo para enviar la pulsación del mando.",
+        "R3 · pulsa el stick derecho · Mostrar u ocultar los FPS. El contador empieza oculto.",
+        "Select + Start · Cancelar la preparación o salir del juego."
+      ]
+    },
+    {
+      "titulo": "Primeros movimientos con Kelly",
+      "puntos": [
+        "En el prólogo, prueba dos pulsaciones rápidas en la misma dirección para hacer una carrera corta.",
+        "Pulsa salto una vez y vuelve a pulsarlo en el aire para practicar el doble salto.",
+        "Encadena disparos y cambia de dirección antes del siguiente ataque. Practica primero en el entrenamiento para reconocer los iconos de cada acción."
       ]
     },
     {
       "titulo": "Rendimiento",
       "puntos": [
-        "Prólogo con Kelly, 59,6–60,6 FPS. Nave S.A.R. y primera fase, 55,1–61 FPS."
+        "Una vez preparado el juego, el arranque medido tardó unos 44 segundos en frío y 40 en caliente. La preparación inicial lleva tiempo adicional.",
+        "Pantalla de título · 53,6–60,6 FPS",
+        "Entrenamiento de Kelly · 48 s · 59,6–60,6 FPS",
+        "Nave S.A.R. y primera fase · 55,1–60,96 FPS"
+      ]
+    },
+    {
+      "titulo": "Cómo se adaptó",
+      "puntos": [
+        "El adaptador convierte los shaders a OpenGL ES 3 y prepara los componentes de Unity y Mono. Ajusta el renderizado al panel y utiliza FMOD para el audio.",
+        "El adaptador usa texturas ASTC 6×6. Unity Input System recibe un mando virtual para evitar que la misma consola aparezca como un segundo jugador."
+      ]
+    },
+    {
+      "titulo": "Partidas y solución de problemas",
+      "puntos": [
+        "Antes de actualizar, copia ports/superalloy-pc/saves/ al PC. Conserva esa carpeta al instalar una versión nueva.",
+        "Si gamedata queda vacía después de una preparación correcta, abre el juego desde Ports. Solo necesitas volver a copiar los originales para reinstalar.",
+        "Si se queda en el arranque, espera a que termine la carga. Si vuelve a Ports, comprueba que copiaste el directorio Managed y la configuración de Mono de la misma compilación b25114833.",
+        "Si regresa al menú, revisa ports/superalloy-pc/log.txt antes de volver a abrirlo. Compara la versión con superalloy-pc/VERSION REQUERIDA.txt. Al informar de un error, indica tu sistema, en qué paso ocurrió y el último mensaje del registro."
+      ]
+    },
+    {
+      "titulo": "Licencia MIT",
+      "puntos": [
+        "La licencia MIT cubre el código original y la documentación de Dani. El juego, sus recursos, las marcas y los componentes de terceros conservan sus propias condiciones."
       ]
     }
   ],
@@ -102,23 +152,74 @@ const PROYECTOS = [
       ]
     },
     {
-      "titulo": "Controles",
+      "titulo": "Comprobación de archivos",
       "puntos": [
-        "Cruceta o stick izquierdo para navegar y moverte en ocho direcciones.",
-        "R3 muestra u oculta los FPS.",
-        "Select + Start cancela la preparación o sale del juego."
+        "Si elegiste la carpeta sin comprimir, comprueba que existe esta ruta.",
+        "ports/wildgunsreload/gamedata/WildGunsReloaded_Data/Managed/Assembly-CSharp.dll"
       ]
     },
     {
-      "titulo": "Cómo se adaptó",
+      "titulo": "Preparación sin conexión",
       "puntos": [
-        "El adaptador prepara los recursos de Unity para Linux ARM64 con cargador ARMv7, SDL2 y OpenGL ES 3. La imagen ocupa todo el panel y conserva el encuadre. El modo local guarda partidas y clasificaciones en game/data."
+        "Coloca en gamedata/ el módulo oficial de Unity de esta versión antes de abrir el port.",
+        "UnitySetup-Android-Support-for-Editor-5.5.0f3.exe"
+      ]
+    },
+    {
+      "titulo": "Controles",
+      "puntos": [
+        "Las letras corresponden al mando Xbox del manual de PC. Guíate por la posición del botón si la serigrafía de tu consola es distinta.",
+        "Cruceta o stick izquierdo · Mover al personaje y apuntar en ocho direcciones.",
+        "X · izquierda · Mantén para disparar. A corta distancia puedes golpear al enemigo.",
+        "X varias veces · Pulsa rápidamente para lanzar el lazo.",
+        "A · abajo · Saltar. Pulsa otra vez en el aire para hacer un doble salto.",
+        "A mientras disparas · Rodar para esquivar.",
+        "Y · arriba · Usar el ataque especial.",
+        "R3 · pulsa el stick derecho · Mostrar u ocultar los FPS. El contador empieza oculto.",
+        "Select + Start · Cancelar la preparación o salir del juego."
+      ]
+    },
+    {
+      "titulo": "Práctica en Carson City",
+      "puntos": [
+        "Mantén el disparo y mueve la mira en diagonal. Suelta el disparo para volver a desplazarte.",
+        "Prueba el lazo con pulsaciones cortas y dispara mientras el enemigo está inmovilizado.",
+        "Para esquivar sin saltar, empieza a disparar antes de pulsar el botón inferior."
       ]
     },
     {
       "titulo": "Rendimiento",
       "puntos": [
-        "En las pruebas de la revisión v4 previas al ajuste de pantalla completa, Carson City 1-1 registró 55,2 FPS y el primer jefe 56,8 FPS."
+        "Mediciones de la revisión v4 anteriores al ajuste de pantalla completa. Durante las cargas se observaron caídas breves de 1,1 a 1,4 segundos.",
+        "Carson City 1-1 · 55,2 · entre 44,8 y 56,9 con explosiones FPS",
+        "Primer jefe · 56,8 FPS",
+        "Fase 2 · 58,5–59,7 FPS",
+        "Fase 3 · 59,1 FPS",
+        "Fase 6-2 · 37,3 FPS",
+        "Jefe de la fase 6 · 39 FPS",
+        "Jefe final · 60,2 FPS"
+      ]
+    },
+    {
+      "titulo": "Cómo se adaptó",
+      "puntos": [
+        "El adaptador prepara los recursos de Unity para Linux ARM64 con cargador ARMv7, SDL2 y OpenGL ES 3. La imagen ocupa todo el panel y conserva el encuadre. El modo local guarda partidas y clasificaciones en game/data.",
+        "El adaptador traduce las entradas del mando a las acciones del juego. El progreso y las clasificaciones se guardan en la microSD."
+      ]
+    },
+    {
+      "titulo": "Partidas y solución de problemas",
+      "puntos": [
+        "Antes de actualizar, copia ports/wildgunsreload/game/data/ al PC. Conserva esa carpeta al instalar una versión nueva.",
+        "Si gamedata queda vacía después de una preparación correcta, abre el juego desde Ports. Solo necesitas volver a copiar los originales para reinstalar.",
+        "Si no reconoce los datos, deja una sola copia de WildGunsReloaded_Data. Si usas un archivo comprimido, comprueba que contiene esa carpeta y retira la copia extraída de gamedata.",
+        "Si regresa al menú, revisa ports/wildgunsreload/log.txt antes de volver a abrirlo. Compara la versión con wildgunsreload/VERSION REQUERIDA.txt. Al informar de un error, indica tu sistema, en qué paso ocurrió y el último mensaje del registro."
+      ]
+    },
+    {
+      "titulo": "Licencia MIT",
+      "puntos": [
+        "La licencia MIT cubre el código original y la documentación de Dani. El juego, sus recursos, las marcas y los componentes de terceros conservan sus propias condiciones."
       ]
     }
   ],
@@ -169,22 +270,76 @@ const PROYECTOS = [
       ]
     },
     {
-      "titulo": "Controles",
+      "titulo": "Comprobación de archivos",
       "puntos": [
-        "R3 muestra u oculta los FPS.",
-        "Select + Start cancela la preparación o sale del juego."
+        "Ejemplo con una carpeta llamada Iron Meat. Copia el contenido completo de las carpetas indicadas en la instalación.",
+        "ports/ironmeat-pc/gamedata/Iron Meat/Iron Meat_Data/Managed/IronMeat.dll",
+        "ports/ironmeat-pc/gamedata/Iron Meat/MonoBleedingEdge/etc/mono/config"
       ]
     },
     {
-      "titulo": "Cómo se adaptó",
+      "titulo": "Preparación sin conexión",
       "puntos": [
-        "El adaptador convierte los datos y los shaders de Unity. El programa de inicio usa ARMv7 sobre Linux ARM64 con SDL2 de 32 bits, EGL, OpenGL ES y ALSA. Ajusta la resolución interna a las proporciones de la pantalla."
+        "Coloca en gamedata/ los dos instaladores oficiales de Unity de esta versión antes de abrir el port.",
+        "UnitySetup-Android-Support-for-Editor-6000.0.49f1.exe",
+        "UnitySetup64-6000.0.49f1.exe",
+        "Alternativa en Windows x64",
+        "Extrae el paquete, coloca los datos de GOG en ironmeat-pc/gamedata/ y abre Preparar Iron Meat en Windows.cmd. Cuando termine, copia el lanzador y la carpeta ironmeat-pc/ con game/ a la consola. Esta preparación conserva los originales en Windows."
+      ]
+    },
+    {
+      "titulo": "Controles",
+      "puntos": [
+        "Usa la configuración de mando del juego para consultar los botones asignados a salto, disparo y cambio de arma. La tabla describe las acciones según su función.",
+        "Cruceta o stick izquierdo · Correr y dirigir el disparo. Combina dos direcciones para apuntar en diagonal.",
+        "Disparo + dirección · Mantén el fuego mientras avanzas o apuntas hacia arriba.",
+        "Botón de apuntado fijo + dirección · Mantén pulsado el botón de hombro asignado para apuntar sin desplazarte.",
+        "Salto + disparo · Mantén el ataque en el aire para alcanzar blancos elevados.",
+        "Cambio de arma · Alterna entre las dos armas que llevas equipadas.",
+        "R3 · pulsa el stick derecho · Mostrar u ocultar los FPS. El contador empieza oculto.",
+        "Select + Start · Cancelar la preparación o salir del juego."
+      ]
+    },
+    {
+      "titulo": "Práctica de tiro",
+      "puntos": [
+        "Prueba primero el apuntado fijo en terreno llano. Mantén pulsado el botón de hombro y apunta en diagonal sin avanzar.",
+        "Suelta el apuntado fijo antes de correr. Practica el salto mientras mantienes el disparo.",
+        "Cuando tengas dos armas, alterna entre ellas para comprobar cuál te conviene contra grupos y cuál contra un objetivo único."
       ]
     },
     {
       "titulo": "Rendimiento",
       "puntos": [
-        "Promedios por escena de 58,4 FPS en Moon, 53,2 en Forest, 46,8 en el jefe Tanque y 32,9 en combate denso en City."
+        "Los promedios cambian con la cantidad de enemigos en pantalla. Para comparar ajustes, repite el mismo tramo de City con el contador activado.",
+        "Menús y cinemáticas · 60–60,8 FPS",
+        "Moon · 58,4 FPS",
+        "Forest · 53,2 FPS",
+        "Boss Rush · Tanque · 46,8 FPS",
+        "City · en movimiento · 35–40 FPS",
+        "City · combate intenso · 32,9 FPS"
+      ]
+    },
+    {
+      "titulo": "Cómo se adaptó",
+      "puntos": [
+        "El adaptador convierte los datos y los shaders de Unity. El programa de inicio usa ARMv7 sobre Linux ARM64 con SDL2 de 32 bits, EGL, OpenGL ES y ALSA. Ajusta la resolución interna a las proporciones de la pantalla.",
+        "El port prioriza el mando que detecta Unity y activa un mando virtual si no encuentra uno. En una pantalla 4:3 usa una resolución interna de 320 × 240 y duplica la imagen a 640 × 480."
+      ]
+    },
+    {
+      "titulo": "Partidas y solución de problemas",
+      "puntos": [
+        "Antes de actualizar, copia ports/ironmeat-pc/saves/ al PC. Conserva esa carpeta al instalar una versión nueva.",
+        "Si gamedata queda vacía después de una preparación correcta, abre el juego desde Ports. Solo necesitas volver a copiar los originales para reinstalar.",
+        "Si falla la detección de IronMeat.dll, abre la carpeta de instalación de GOG y comprueba que Iron Meat_Data y MonoBleedingEdge estén juntas dentro de la misma carpeta.",
+        "Si regresa al menú, revisa ports/ironmeat-pc/log.txt antes de volver a abrirlo. Compara la versión con ironmeat-pc/VERSION REQUERIDA.txt. Al informar de un error, indica tu sistema, en qué paso ocurrió y el último mensaje del registro."
+      ]
+    },
+    {
+      "titulo": "Licencia MIT",
+      "puntos": [
+        "La licencia MIT cubre el código original y la documentación de Dani. El juego, sus recursos, las marcas y los componentes de terceros conservan sus propias condiciones."
       ]
     }
   ],
@@ -235,25 +390,69 @@ const PROYECTOS = [
       ]
     },
     {
-      "titulo": "Controles",
+      "titulo": "Comprobación de archivos",
       "puntos": [
-        "Cruceta o stick izquierdo para moverte y stick derecho para apuntar.",
-        "X o R1 para disparar, A para saltar, B para esquivar e Y para interactuar.",
-        "L3 recarga, L1 usa el objeto especial y L2/R2 cambian de arma.",
-        "R3 fija el objetivo. Select + R3 muestra los FPS. Select abre el mapa y Start pausa.",
-        "Select + Start cancela la preparación o sale del juego."
+        "Coloca estos tres archivos junto a los 47 archivos de audio directamente en gamedata.",
+        "ports/critadel-pc/gamedata/data.win",
+        "ports/critadel-pc/gamedata/options.ini",
+        "ports/critadel-pc/gamedata/text_test_0.txt"
       ]
     },
     {
-      "titulo": "Cómo se adaptó",
+      "titulo": "Controles",
       "puntos": [
-        "El preparador verifica los datos de GameMaker con bytecode 17 y aplica la receta v5 sin conexión en Linux ARM64. El mando se detecta al iniciar y los botones se pueden reasignar en Opciones → Controles."
+        "Esquema predeterminado del port. Puedes reasignar los botones en Opciones → Controles. L3 y R3 se pulsan presionando el stick correspondiente hacia dentro.",
+        "Cruceta o stick izquierdo · Moverte y apuntar en ocho direcciones.",
+        "Stick derecho · Apuntar en 360°. Tiene prioridad sobre la cruceta y el stick izquierdo.",
+        "A / Abajo + A · Saltar o confirmar en menús. Abajo + A permite bajar de una plataforma.",
+        "B · Esquivar o volver atrás en los menús.",
+        "X o R1 · Disparar. Mantén para ráfagas o armas de carga.",
+        "Y · Interactuar con cofres, puertas, personajes, tiendas y armas. Si no hay interacción cerca y falta munición en el cargador, recarga.",
+        "L3 · Recargar manualmente incluso junto a objetos interactivos.",
+        "L1 · Lanzar una granada o usar el objeto especial.",
+        "L2 · Pulsa para el arma anterior o mantén para abrir la rueda de armas.",
+        "R2 · Pulsa para el arma siguiente o mantén para cambiar al arma rápida.",
+        "R3 · Fijar el objetivo.",
+        "Select · toque corto · Abrir el mapa de la Torre.",
+        "Start · Pausar y abrir la PDA.",
+        "Select + R3 · Mostrar u ocultar los FPS. El contador empieza oculto.",
+        "Select + Start · Cancelar la preparación o salir del juego."
+      ]
+    },
+    {
+      "titulo": "Cómo moverte y disparar a la vez",
+      "puntos": [
+        "Muévete con el stick izquierdo, apunta con el derecho y dispara con R1. Así puedes mantener ambos pulgares en los sticks.",
+        "Si estás junto a un cofre y quieres recargar sin abrirlo, pulsa L3 en lugar de Y.",
+        "Para ver los FPS sin fijar un objetivo, mantén Select antes de pulsar R3."
       ]
     },
     {
       "titulo": "Rendimiento",
       "puntos": [
-        "El contador muestra los cuadros reales frente al límite de 60 FPS. No se ha publicado un promedio de partida."
+        "El indicador FPS XX.X/60 muestra los cuadros por segundo frente al límite de 60. Se inicia oculto en cada sesión. No hay un promedio de combate registrado."
+      ]
+    },
+    {
+      "titulo": "Cómo se adaptó",
+      "puntos": [
+        "El preparador verifica los datos de GameMaker con bytecode 17 y aplica la receta v5 sin conexión en Linux ARM64. El mando se detecta al iniciar y los botones se pueden reasignar en Opciones → Controles.",
+        "El port ajusta el encuadre a la pantalla y conserva las proporciones de la interfaz. Al importar una partida con los controles predeterminados de PC, adapta el esquema y conserva las asignaciones personalizadas."
+      ]
+    },
+    {
+      "titulo": "Partidas y solución de problemas",
+      "puntos": [
+        "Antes de actualizar, copia ports/critadel-pc/userdata/ al PC. Conserva esa carpeta al instalar una versión nueva.",
+        "Si gamedata queda vacía después de una preparación correcta, abre el juego desde Ports. Solo necesitas volver a copiar los originales para reinstalar.",
+        "Si falla la validación, cuenta los 50 archivos. Compara los nombres de los 47 audiogroup*.dat con tools/inputs.json y comprueba que data.win pertenece a la versión 1.1.007b.",
+        "Si regresa al menú, revisa ports/critadel-pc/log.txt antes de volver a abrirlo. Compara la versión con critadel-pc/VERSION REQUERIDA.txt. Al informar de un error, indica tu sistema, en qué paso ocurrió y el último mensaje del registro."
+      ]
+    },
+    {
+      "titulo": "Licencia MIT",
+      "puntos": [
+        "La licencia MIT cubre el código original y la documentación de Dani. El juego, sus recursos, las marcas y los componentes de terceros conservan sus propias condiciones."
       ]
     }
   ],
