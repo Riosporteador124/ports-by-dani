@@ -871,7 +871,7 @@ const PROYECTOS = [
   "tipo": "adaptador",
   "estado": "En pruebas",
   "lanzamiento": true,
-  "resumen": "Combate fluido · 45–50 FPS",
+  "resumen": "R9 · Dibujo adaptativo y modo de dibujo completo",
   "color": "gold",
   "imagen": "assets/bloody-roar-3.webp",
   "creditoImagen": "Dani · R36S Port",
@@ -879,10 +879,29 @@ const PROYECTOS = [
     "R36S"
   ],
   "motor": "Otros",
-  "fecha": "2026-12-23",
+  "fecha": "2026-12-24",
   "ejemplo": false,
-  "descripcion": "El combate corre fluido a 45–50 FPS, según las pruebas de Dani en R36S. El rendimiento puede variar según la escena. Adaptador de PS2 para Linux ARM64. Usa una ISO de tu propia copia original de la edición Español Latino v1.0 NTSC · SLUS_202.12. Versión experimental. Puede haber ralentizaciones, cortes de audio o errores gráficos.",
+  "descripcion": "Port probado por Dani en dArkOSRE, dArkOSClone, dArkOSEN y ArkOSClone. Necesitas una ISO de tu copia original de PS2 en Español Latino v1.0 NTSC · SLUS_202.12.",
   "detalles": [
+    {
+      "titulo": "Novedades de R9",
+      "puntos": [
+        "Dibujo adaptativo activado de serie. En escenas exigentes, el motor reduce el trabajo de los cuadros intermedios que no llegan a la pantalla para mantener el ritmo del combate.",
+        "Puedes elegir que se dibujen todos los cuadros. Cierra el juego, crea un archivo vacío llamado dibujar_todo.txt en ports/bloodyroar3/ y vuelve a abrirlo. Para recuperar el modo adaptativo, borra ese archivo y reinicia el juego.",
+        "El lanzador conserva los perfiles de energía de la consola. El contador de FPS empieza oculto en cada sesión. Pulsa R3 para verlo.",
+        "La revisión R9 (a041fdab) usa SDL2 y OpenGL ES 3 en Linux ARM64. Incluye la recompilación estática del ejecutable y de 68 programas vectoriales de PS2, 60 de VU1 y 8 de VU0.",
+        "El ZIP ocupa 7,5 MiB, frente a los 21,3 MiB de la versión anterior."
+      ]
+    },
+    {
+      "titulo": "Actualizar sin perder partidas",
+      "puntos": [
+        "Sal con Select + Start y guarda una copia de bloodyroar3/gamedata/ y bloodyroar3/state/ en tu PC. La tarjeta de memoria está en state/br3.ps2.",
+        "Extrae el nuevo ZIP dentro de ports/. Combina las carpetas y reemplaza los archivos del adaptador. Conserva tu ISO y tus partidas.",
+        "Abre Bloody Roar 3 desde Ports. Si la ISO sigue intacta, el lanzador reutiliza la verificación anterior."
+      ],
+      "numerado": true
+    },
     {
       "titulo": "Instalación",
       "numerado": true,
@@ -914,11 +933,10 @@ const PROYECTOS = [
   ],
   "nota": "Descarga el adaptador desde GitHub Releases. Coloca la ISO de tu copia original en ports/bloodyroar3/gamedata/. No se incluyen el juego, la ISO ni un conversor.",
   "repositorio": "https://github.com/Riosporteador124/bloody-roar-3-r36s",
-  "descarga": "https://github.com/Riosporteador124/bloody-roar-3-r36s/releases/download/r36s-2026-12-23/bloody-roar-3-r36s.zip",
+  "descarga": "https://github.com/Riosporteador124/bloody-roar-3-r36s/releases/download/r36s-2026-12-24/bloody-roar-3-r36s.zip",
   "fps": {
-    "rango": "45–50",
-    "estable": false,
-    "contexto": "El combate corre fluido a 45–50 FPS, según las pruebas de Dani en R36S. El rendimiento puede variar según la escena."
+    "etiqueta": "45–50 FPS · pruebas anteriores",
+    "contexto": "El objetivo NTSC es mantener la simulación a 59,94 pasos por segundo. R3 muestra los fotogramas que llegan a la pantalla. En las pruebas anteriores de Dani se registraron 45–50 FPS en combate. El rendimiento puede variar y puede haber cortes de audio."
   }
 },
 {
