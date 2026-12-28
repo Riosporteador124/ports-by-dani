@@ -27,6 +27,7 @@ Sistemas compatibles según Dani · dArkOSClone, ArkOSClone, dArkOSRE, dArkOSEN 
 
 | Juego | Versión | Archivos de tu copia |
 |---|---|---|
+| [Astalon: Tears of the Earth](https://github.com/Riosporteador124/ports-by-dani/releases/tag/astalon-2026-12-28) | Switch · Ola 13 | Base v0 (1.0.0) · Archivos extraídos |
 | [Teslagrad](https://github.com/Riosporteador124/teslagrad-r36s) | Android 2.2 ARM64 | APK + OBB main.96 o XAPK completo |
 | [The Mummy Demastered](https://github.com/Riosporteador124/the-mummy-demastered-r36s) | R3 · Cámara 4:3 · En pruebas | Windows x86 · Unity 5.5.3p4 Mono |
 | [Bzzzt](https://github.com/Riosporteador124/bzzzt-r36s) | R2 | Windows x64 · Unity 2021.3.34f1 |

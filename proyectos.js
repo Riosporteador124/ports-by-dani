@@ -1,5 +1,53 @@
 const PROYECTOS = [
   {
+    "id": "astalon",
+    "titulo": "Astalon: Tears of the Earth",
+    "tipo": "port",
+    "origen": "Switch",
+    "estado": "En pruebas",
+    "version": "Ola 13",
+    "motor": "",
+    "fps": null,
+    "imagen": "assets/juegos/astalon.jpg",
+    "creditoImagen": "Arte promocional · Steam",
+    "fuenteImagen": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/256833618/movie_full.jpg?t=1620320399",
+    "fecha": "2026-12-28",
+    "lanzamiento": true,
+    "consolas": [
+      "R36S",
+      "R36 Max"
+    ],
+    "color": "gold",
+    "resumen": "Switch · Base v0 (1.0.0)",
+    "descripcion": "Alterna entre tres héroes para explorar la torre y superar sus trampas. El port requiere Linux ARM64 y OpenGL ES 3.2. Falta validar el funcionamiento en cada consola y sistema.",
+    "nota": "Guarda los originales fuera de la tarjeta. Tras verificar los 13 archivos generados, el preparador retira las seis copias de entrada. Conserva guest/ y saves/ para mantener la instalación y las partidas.",
+    "detalles": [
+      {
+        "titulo": "Instalación",
+        "numerado": true,
+        "puntos": [
+          "Usa tu copia de Switch v0 (1.0.0), ID 01004A2013ACE000, con los archivos ya extraídos y sin cifrar. Reserva 400 MiB libres adicionales.",
+          "Extrae Astalon - Tears of the Earth.sh y la carpeta astalon-switch/ juntos en ports/.",
+          "Copia romfs.section (232 783 872 bytes) a astalon-switch/gamedata/. Dentro de gamedata/exefs/ coloca main, main.npdm, rtld, sdk y subsdk0. El preparador no admite NSP, XCI, RAR ni actualizaciones.",
+          "Abre Astalon desde Ports o ejecuta Preparar carpeta en Windows.cmd en Windows x64 antes de copiar el port a la microSD."
+        ]
+      },
+      {
+        "titulo": "Controles y ayuda",
+        "puntos": [
+          "Start abre el menú. R3 muestra u oculta el contador de FPS.",
+          "Select + Start vuelve a Ports o cancela la preparación. Abre el juego de nuevo para reanudarla.",
+          "Consulta astalon-switch/logs/instalacion.log si falla la preparación o logs/jugar.log si el juego se cierra."
+        ]
+      }
+    ],
+    "repositorio": "",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/astalon-2026-12-28",
+    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/astalon-2026-12-28/astalon.zip",
+    "tienda": "https://www.nintendo.com/us/store/products/astalon-tears-of-the-earth-switch/",
+    "nombreTienda": "Nintendo Switch"
+  },
+  {
     "id": "the-mummy-demastered",
     "titulo": "The Mummy Demastered",
     "origen": "PC",
