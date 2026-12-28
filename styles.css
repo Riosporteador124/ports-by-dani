@@ -18,3 +18,17 @@ dialog{position:fixed;padding:0;width:min(92%,720px);max-height:89dvh;border:1px
 @media(max-width:640px){.hero-description{width:62%}.hero-art{inset:0 -5% 19% 48%;background-size:auto 88%;background-repeat:no-repeat;background-position:50% 50%}.hero-links{flex-wrap:wrap}.hero-links .button{min-width:126px}.list .cover{aspect-ratio:auto}}
 .cover.fit{overflow:hidden;isolation:isolate}.cover.fit:before{content:"";position:absolute;inset:-16px;background:var(--art) center/cover;filter:blur(13px) brightness(.4);z-index:-1}.cover.fit img{object-fit:contain}
 .detail-credit a{color:#ff7984;text-decoration:underline}
+
+
+/* Sistemas y rendimiento */
+.tag.fps.unmeasured{display:flex;color:#c6bdc1}
+.list .tags{display:flex}
+.systems{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;width:100%;max-width:330px;flex-basis:100%;margin-top:3px}
+.system-tile{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:43px;line-height:1.23;background:#251c20;color:#ffa2aa;border:1px solid #5e343d;border-radius:7px;font-size:11px;font-weight:600}
+.system-tile b{font-size:11px;color:#fff1f3;letter-spacing:-.3px}
+.system-tile:nth-child(2){background:#1a252c;color:#86d9ff;border-color:#314d5c}
+.system-tile:last-child{background:#192924;border-color:#34584d}
+.system-tile:last-child b{color:#93edcc}
+.card-body{container-type:inline-size}
+@container (max-width:255px){.systems{gap:3px}.system-tile,.system-tile b{font-size:10px}}
+@container (max-width:213px){.systems{grid-template-columns:repeat(3,1fr)}}

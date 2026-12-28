@@ -66,12 +66,14 @@ function projectUrl(value) {
 function tags(project) {
   const state = states[project.estado] || {style: 'dev', icon: 'info'};
   const fps = project.fps;
-  const fpsLabel = fps?.etiqueta || (fps
-    ? (fps.estable ? fps.rango + ' FPS estables' : '≈' + fps.rango + ' FPS')
-    : 'FPS sin medición');
-  const fpsContext = fps?.contexto || 'Todavía no hay una medición publicada para este port.';
+  const fpsLabel = fps ? (fps.estimado ? '≈ ' : '') + fps.promedio.toLocaleString('es-PE') + ' FPS' : 'FPS pendientes';
+  const fpsContext = !fps ? 'Promedio pendiente' : fps.estimado ? 'Promedio estimado' : 'FPS reportados';
+  const systems = [['dArkOS','Clone'],['ArkOS','Clone'],['dArkOS','RE'],['dArkOS','EN'],['DavOS','']];
+  const label = project.estado === 'Próximamente' ? 'Sistemas previstos' : 'Sistemas compatibles';
+  const tiles = systems.map(([name,edition]) => '<span class="system-tile" title="' + name + edition + '"><b>' + name + '</b>' + (edition ? '<span>' + edition + '</span>' : '') + '</span>').join('');
   return {
     console: project.consolas.length ? '<span class="tag">' + icon('console') + escape(project.consolas.join(' / ')) + '</span>' : '',
+    systems: '<div class="systems" role="group" aria-label="' + label + '">' + tiles + '</div>',
     engine: project.motor ? '<span class="tag engine">' + icon('engine') + escape(project.motor) + '</span>' : '',
     fps: project.estado === 'Próximamente' && !fps ? '' : '<span class="tag fps' + (fps ? '' : ' unmeasured') + '" title="' + escape(fpsContext) + '">' +
       icon('gauge') + escape(fpsLabel) + '</span>',
@@ -94,7 +96,7 @@ function card(project) {
     '<div class="cover' + (project.estado === 'Próximamente' ? ' upcoming' : '') + '">' +
       sample + (image ? '<img loading="lazy" src="' + escape(image) + '" alt="">' : icon(project.estado === 'Próximamente' ? 'clock' : 'game')) + '</div>' +
     '<div class="card-body"><h3><button type="button"' + open + '>' + escape(project.titulo) + '</button></h3>' +
-    summary + '<div class="tags">' + badges.console + badges.engine + badges.fps + '</div>' +
+    summary + '<div class="tags">' + badges.console + badges.engine + badges.fps + badges.systems + '</div>' +
     '<div class="card-meta">' + badges.version + badges.status +
     '<button type="button" class="card-cta" aria-label="Ver ficha de ' + escape(project.titulo) + '"' + open + '>' + icon('arrow') + '</button></div></div></article>';
 }
@@ -145,8 +147,8 @@ function renderCatalog() {
   });
 
   el('catalog-title').textContent = section === 'inicio' ? 'Catálogo' : section === 'lanzamientos' ? 'Novedades' : upcoming ? 'Próximamente' : category === 'port' ? 'Todos los ports' : 'Adaptadores';
-  el('catalog-intro').hidden = !upcoming && section !== 'lanzamientos';
-  el('catalog-intro').textContent = upcoming ? 'Ports anunciados para R36S y R36 Max.' : 'Últimos ports y adaptadores publicados o actualizados.';
+  el('catalog-intro').hidden = false;
+  el('catalog-intro').textContent = upcoming ? 'Cuatro juegos de PS2 · Los recuadros indican los sistemas previstos.' : 'FPS promedio · ≈ indica una estimación basada en los valores disponibles y los puntos medios de los rangos.';
   el('result-count').textContent = results.length + (results.length === 1 ? ' proyecto' : ' proyectos') +
     (results.length && results.every(project => project.ejemplo) ? ' · Muestra' : '');
   el('cards').innerHTML = results.map(card).join('');
@@ -286,6 +288,7 @@ el('search-shortcut').addEventListener('click', () => {
   }
   el('search').focus();
 });
+
 
 
 
