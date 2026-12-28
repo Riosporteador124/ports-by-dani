@@ -24,7 +24,7 @@ const PROYECTOS = [
     "repositorio": "https://github.com/Riosporteador124/the-mummy-demastered-r36s",
     "nombreTienda": "Steam",
     "resumen": "Windows de 32 bits · Unity 5.5.3p4 Mono",
-    "descripcion": "En 640 × 480, la cámara recupera el ancho de referencia en zonas verticales y mantiene el encuadre anterior en la R36S Max. Esta revisión amplía la detección gráfica de dArkOS RE.",
+    "descripcion": "Prueba la última versión de The Mummy Demastered, R3 · Cámara 4:3, con una instalación desde cero. En 640 × 480, la cámara recupera el ancho de referencia en zonas verticales y mantiene el encuadre en la R36S Max. Esta revisión amplía la detección gráfica de dArkOS RE.",
     "nota": "El encuadre se comprobó en PC. Quedan pendientes las pruebas en consola y la conversión completa. Respalda los originales fuera de la tarjeta. Tras verificar la instalación, el preparador elimina las copias utilizadas de gamedata.",
     "detalles": [
       {
@@ -44,9 +44,9 @@ const PROYECTOS = [
         ]
       },
       {
-        "titulo": "Actualización y ayuda",
+        "titulo": "Prueba y ayuda",
         "puntos": [
-          "Incluso si ya tienes R3, respalda saves/, conserva mummy.apk y combina las carpetas del nuevo ZIP con tu instalación. Abre el juego desde Ports y espera a que termine la preparación.",
+          "Comprueba el encuadre, el sonido y los controles. Guarda la partida y vuelve a cargarla. Cuéntanos en GitHub qué consola, sistema y resolución usaste.",
           "Si falla la preparación, revisa reports/setup.log. Para cierres durante la partida, consulta logs/game.log o log.txt."
         ]
       }
