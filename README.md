@@ -3,8 +3,7 @@
 <p align="center"><strong>Ports para R36S, R36S Max y otras portátiles Linux ARM</strong></p>
 
 <p align="center">
-  <a href="https://github.com/Riosporteador124/bzzzt-r36s"><img src="assets/juegos/bzzzt.jpg" width="48%" alt="Bzzzt R2"></a>
-  <a href="https://github.com/Riosporteador124/maiden-cops-r36s"><img src="assets/juegos/maiden-cops.jpg" width="48%" alt="Maiden Cops v2.1"></a>
+  <a href="https://riosporteador124.github.io/ports-by-dani/"><img src="assets/portsdani.png" width="300" alt="PORTSDANI · Abrir el catálogo"></a>
 </p>
 <p align="center">
   <a href="https://github.com/Riosporteador124/ports-by-dani/releases"><img src="https://img.shields.io/badge/Ver_descargas-ZIP-c81f35?style=for-the-badge" alt="Ver descargas en Releases"></a>
