@@ -150,6 +150,18 @@ function renderCatalog() {
   el('result-count').textContent = results.length + (results.length === 1 ? ' proyecto' : ' proyectos') +
     (results.length && results.every(project => project.ejemplo) ? ' · Muestra' : '');
   el('cards').innerHTML = results.map(card).join('');
+  for (const image of el('cards').querySelectorAll('.cover img')) {
+    const fitCover = () => {
+      const ratio = image.naturalWidth / image.naturalHeight;
+      if (ratio > 1.92 || ratio < 1.55) {
+        const frame = image.parentElement;
+        frame.classList.add('fit');
+        frame.style.setProperty('--art', 'url("' + image.src + '")');
+      }
+    };
+    if (image.complete) fitCover();
+    else image.addEventListener('load', fitCover, {once:true});
+  }
   el('empty').hidden = results.length !== 0;
   const emptyCategory = categoryProjects.length === 0;
   el('empty-title').textContent = emptyCategory ? 'Aún no hay proyectos aquí' : 'No hay coincidencias';
@@ -266,4 +278,5 @@ el('search-shortcut').addEventListener('click', () => {
   }
   el('search').focus();
 });
+
 
