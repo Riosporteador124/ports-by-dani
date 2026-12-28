@@ -245,16 +245,16 @@ const PROYECTOS = [
     "fuenteImagen": "https://www.nintendo.com/us/store/products/blazing-chrome-switch/",
     "creditoImagen": "Arte del juego · Nintendo",
     "motor": "",
-    "resumen": "Edición base",
-    "descripcion": "La primera apertura genera una caché de texturas RGBA8 que se reutiliza en los siguientes arranques.",
+    "resumen": "Edición base v0 · Preparación en consola ARM64",
+    "descripcion": "La consola prepara las texturas al abrir el juego por primera vez. En Windows solo puedes verificar el paquete. Esta versión no incluye el preparador de Windows.",
     "detalles": [
       {
         "titulo": "Instalación",
         "numerado": true,
         "puntos": [
-          "Extrae el lanzador .sh y la carpeta blazingchrome/ juntos en ports/ de la microSD.",
+          "Extrae Blazing-Chrome-ARM64.zip en una carpeta nueva. Copia Blazing Chrome.sh y la carpeta blazingchrome/ juntos en ports/ de la microSD.",
           "Copia el NSP base de tu juego en blazingchrome/gamedata/. Usa los archivos de tu propia consola que indica el ZIP. Conserva las claves en privado y deja fuera los DLC y las actualizaciones.",
-          "Abre el juego desde Ports y espera a que termine la preparación inicial."
+          "Abre Blazing Chrome desde Ports. La caché de texturas se genera en la consola y se reutiliza en los siguientes arranques."
         ]
       },
       {
@@ -265,10 +265,10 @@ const PROYECTOS = [
         ]
       }
     ],
-    "nota": "Guarda una copia de tus partidas y de los archivos originales antes de actualizar.",
+    "nota": "Antes de actualizar, respalda blazingchrome/saves/ y conserva los originales fuera de la microSD. El preparador retira los datos de entrada usados tras verificar la instalación.",
     "repositorio": "",
     "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/blazing-chrome-2026-12-28",
-    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/blazing-chrome-2026-12-28/blazing-chrome.zip",
+    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/blazing-chrome-2026-12-28/Blazing-Chrome-ARM64.zip",
     "fecha": "2026-12-28",
     "lanzamiento": true,
     "estado": "Disponible",
