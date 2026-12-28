@@ -1376,19 +1376,20 @@ const PROYECTOS = [
         ]
       },
       {
-        "titulo": "Controles adicionales",
+        "titulo": "Controles",
         "puntos": [
+          "L1 aplica la carga negativa y R1 la positiva. Start abre el menú de pausa y guardado.",
           "R3 alterna el contador de FPS. SELECT abre el mapa.",
           "SELECT + START cancela la preparación o sale del juego. Si cancelas la preparación, vuelve a abrir el port para continuar."
         ]
       }
     ],
-    "nota": "Usa tu propia copia de la edición indicada. Haz una copia de tus partidas antes de actualizar.",
-    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/teslagrad-2026-12-28/teslagrad.zip",
-    "repositorio": "",
+    "nota": "Guarda una copia externa de los originales. Tras verificar la instalación, el preparador elimina de gamedata las copias utilizadas. Respalda home, userdata y saves para conservar tu progreso.",
+    "descarga": "https://github.com/Riosporteador124/teslagrad-r36s/releases/download/teslagrad-2026-12-28/teslagrad.zip",
+    "repositorio": "https://github.com/Riosporteador124/teslagrad-r36s",
     "lanzamiento": true,
     "resumen": "2.2 + OBB main.96",
-    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/teslagrad-2026-12-28",
+    "release": "https://github.com/Riosporteador124/teslagrad-r36s/releases/tag/teslagrad-2026-12-28",
     "origen": "Android"
   },
   {
