@@ -31,6 +31,7 @@ const escape = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&
 const normalized = value => String(value).toLocaleLowerCase('es').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 const el = id => document.getElementById(id);
 const groups = [
+  { key: 'origen', title: 'Plataforma de origen', icon: 'layers', defaults: ['Android', 'Switch', 'PC', 'PS2'] },
   { key: 'consolas', title: 'Por consola', icon: 'console', defaults: ['R36S', 'R36 Max'] },
   { key: 'motor', title: 'Por motor', icon: 'engine', defaults: ['Unity', 'GameMaker', 'Godot', 'Otros'] },
   { key: 'estado', title: 'Estado', icon: 'layers', defaults: ['Jugable', 'Disponible', 'En pruebas', 'En desarrollo'] }
@@ -72,6 +73,7 @@ function tags(project) {
   const label = project.estado === 'Próximamente' ? 'Sistemas previstos' : 'Sistemas compatibles';
   const tiles = systems.map(([name,edition]) => '<span class="system-tile" title="' + name + edition + '"><b>' + name + '</b>' + (edition ? '<span>' + edition + '</span>' : '') + '</span>').join('');
   return {
+    origin: '<span class="origin origin-' + escape(project.origen.toLowerCase()) + '" title="Plataforma de origen"><span class="sr">Origen · </span>' + escape(project.origen) + '</span>',
     console: project.consolas.length ? '<span class="tag">' + icon('console') + escape(project.consolas.join(' / ')) + '</span>' : '',
     systems: '<div class="systems" role="group" aria-label="' + label + '">' + tiles + '</div>',
     engine: project.motor ? '<span class="tag engine">' + icon('engine') + escape(project.motor) + '</span>' : '',
@@ -96,7 +98,7 @@ function card(project) {
     '<div class="cover' + (project.estado === 'Próximamente' ? ' upcoming' : '') + '">' +
       sample + (image ? '<img loading="lazy" src="' + escape(image) + '" alt="">' : icon(project.estado === 'Próximamente' ? 'clock' : 'game')) + '</div>' +
     '<div class="card-body"><h3><button type="button"' + open + '>' + escape(project.titulo) + '</button></h3>' +
-    summary + '<div class="tags">' + badges.console + badges.engine + badges.fps + badges.systems + '</div>' +
+    summary + '<div class="tags">' + badges.origin + badges.console + badges.engine + badges.fps + badges.systems + '</div>' +
     '<div class="card-meta">' + badges.version + badges.status +
     '<button type="button" class="card-cta" aria-label="Ver ficha de ' + escape(project.titulo) + '"' + open + '>' + icon('arrow') + '</button></div></div></article>';
 }
@@ -125,7 +127,7 @@ function renderCatalog() {
     (section !== 'lanzamientos' || project.lanzamiento)
   );
   const results = categoryProjects.filter(project => {
-    const haystack = normalized([project.titulo, project.resumen, project.descripcion, project.motor, project.estado, ...project.consolas].join(' '));
+    const haystack = normalized([project.titulo, project.origen, project.resumen, project.descripcion, project.motor, project.estado, ...project.consolas].join(' '));
     return query.every(word => haystack.includes(word)) && groups.every(group => {
       const selected = selections.getAll(group.key);
       const values = [project[group.key]].flat();
@@ -137,7 +139,7 @@ function renderCatalog() {
     switch (el('sort').value) {
       case 'name': return a.titulo.localeCompare(b.titulo, 'es');
       case 'status': {
-        const order = groups[2].defaults;
+        const order = groups.find(group => group.key === 'estado').defaults;
         const rank = state => order.includes(state) ? order.indexOf(state) : order.length;
         return rank(a.estado) - rank(b.estado) || b.fecha.localeCompare(a.fecha);
       }
@@ -147,7 +149,7 @@ function renderCatalog() {
 
   el('catalog-title').textContent = section === 'inicio' ? 'Catálogo' : section === 'lanzamientos' ? 'Novedades' : upcoming ? 'Próximamente' : 'Todos los ports';
   el('catalog-intro').hidden = false;
-  el('catalog-intro').textContent = upcoming ? 'Cuatro juegos de PS2 · Los recuadros indican los sistemas previstos.' : 'FPS promedio · ≈ indica una estimación basada en los valores disponibles y los puntos medios de los rangos.';
+  el('catalog-intro').textContent = upcoming ? 'Juegos de PS2 · Los recuadros indican los sistemas previstos.' : 'Origen indica qué edición del juego necesitas. Los FPS con ≈ son promedios estimados.';
   el('result-count').textContent = results.length + (results.length === 1 ? ' port' : ' ports') +
     (results.length && results.every(project => project.ejemplo) ? ' · Muestra' : '');
   el('cards').innerHTML = results.map(card).join('');

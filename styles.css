@@ -32,3 +32,11 @@ dialog{position:fixed;padding:0;width:min(92%,720px);max-height:89dvh;border:1px
 .card-body{container-type:inline-size}
 @container (max-width:255px){.systems{gap:3px}.system-tile,.system-tile b{font-size:10px}}
 @container (max-width:213px){.systems{grid-template-columns:repeat(3,1fr)}}
+
+/* Plataforma de los archivos originales */
+.origin{display:inline-flex;align-items:center;gap:6px;min-height:27px;padding:4px 9px;border-radius:6px;background:var(--tint);color:var(--ink);font-size:12px;font-weight:750;line-height:1.2;white-space:nowrap}
+.origin::before{content:"";height:7px;width:7px;background:currentColor;border-radius:2px}
+.origin-android{--tint:#133326;--ink:#82ecad}
+.origin-switch{--tint:#431920;--ink:#ff98a4}
+.origin-pc{--tint:#172e48;--ink:#8bceff}
+.origin-ps2{--tint:#282343;--ink:#c5b5ff}

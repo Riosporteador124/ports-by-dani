@@ -11,7 +11,7 @@ const PROYECTOS = [
     "fuenteImagen": "https://www.igdb.com/presskit/2zco",
     "creditoImagen": "Advent Neon · Kit de prensa",
     "motor": "GameMaker",
-    "resumen": "Android · 1.0.0 ARM64",
+    "resumen": "1.0.0 ARM64",
     "descripcion": "Usa la cruceta o el stick izquierdo para moverte. El port oculta la interfaz táctil.",
     "detalles": [
       {
@@ -42,7 +42,8 @@ const PROYECTOS = [
     "fecha": "2026-12-28",
     "lanzamiento": true,
     "estado": "Disponible",
-    "tipo": "port"
+    "tipo": "port",
+    "origen": "Android"
   },
   {
     "id": "berserk-boy",
@@ -56,7 +57,7 @@ const PROYECTOS = [
     "fuenteImagen": "https://www.nintendo.com/us/store/products/berserk-boy-switch/",
     "creditoImagen": "Arte del juego · Nintendo",
     "motor": "",
-    "resumen": "Switch · Edición base",
+    "resumen": "Edición base",
     "descripcion": "Imagen a pantalla completa y controles físicos.",
     "detalles": [
       {
@@ -87,7 +88,8 @@ const PROYECTOS = [
     "fecha": "2026-12-28",
     "lanzamiento": true,
     "estado": "Disponible",
-    "tipo": "port"
+    "tipo": "port",
+    "origen": "Switch"
   },
   {
     "id": "blade-chimera",
@@ -101,7 +103,7 @@ const PROYECTOS = [
     "fuenteImagen": "https://www.nintendo.com/us/store/products/bladechimera-switch/",
     "creditoImagen": "Arte del juego · Nintendo",
     "motor": "",
-    "resumen": "Switch · Edición base",
+    "resumen": "Edición base",
     "descripcion": "Pantalla completa adaptada al panel. Requiere Linux ARM64 y glibc 2.27 o posterior.",
     "detalles": [
       {
@@ -128,7 +130,8 @@ const PROYECTOS = [
     "fecha": "2026-12-28",
     "lanzamiento": true,
     "estado": "Disponible",
-    "tipo": "port"
+    "tipo": "port",
+    "origen": "Switch"
   },
   {
     "id": "blazing-chrome",
@@ -142,7 +145,7 @@ const PROYECTOS = [
     "fuenteImagen": "https://www.nintendo.com/us/store/products/blazing-chrome-switch/",
     "creditoImagen": "Arte del juego · Nintendo",
     "motor": "",
-    "resumen": "Switch · Edición base",
+    "resumen": "Edición base",
     "descripcion": "La primera apertura genera una caché de texturas RGBA8 que se reutiliza en los siguientes arranques.",
     "detalles": [
       {
@@ -169,7 +172,8 @@ const PROYECTOS = [
     "fecha": "2026-12-28",
     "lanzamiento": true,
     "estado": "Disponible",
-    "tipo": "port"
+    "tipo": "port",
+    "origen": "Switch"
   },
   {
     "id": "mighty-goose",
@@ -183,7 +187,7 @@ const PROYECTOS = [
     "fuenteImagen": "https://www.nintendo.com/en-ca/store/products/mighty-goose-switch/",
     "creditoImagen": "Arte del juego · Nintendo",
     "motor": "",
-    "resumen": "Switch · Edición base",
+    "resumen": "Edición base",
     "descripcion": "Prepara los datos de tu copia de Switch desde la consola. Conserva tus partidas al instalar una nueva versión.",
     "detalles": [
       {
@@ -214,7 +218,8 @@ const PROYECTOS = [
     "fecha": "2026-12-28",
     "lanzamiento": true,
     "estado": "Disponible",
-    "tipo": "port"
+    "tipo": "port",
+    "origen": "Switch"
   },
   {
     "id": "savage-halloween",
@@ -228,7 +233,7 @@ const PROYECTOS = [
     "fuenteImagen": "https://store.playstation.com/en-us/category/cf1645a7-a2e6-4151-8638-050cff3b1728/73",
     "creditoImagen": "Arte del juego · PlayStation Store",
     "motor": "",
-    "resumen": "Switch · Edición base",
+    "resumen": "Edición base",
     "descripcion": "Preparación con barra de progreso y reanudación. La imagen se ajusta al tamaño del panel.",
     "detalles": [
       {
@@ -255,7 +260,8 @@ const PROYECTOS = [
     "fecha": "2026-12-28",
     "lanzamiento": true,
     "estado": "Disponible",
-    "tipo": "port"
+    "tipo": "port",
+    "origen": "Switch"
   },
   {
     "id": "touhou-luna-nights",
@@ -269,7 +275,7 @@ const PROYECTOS = [
     "fuenteImagen": "https://store.playstation.com/en-us/product/UP0969-CUSA44456_00-TOUHOULUNANIGHTS",
     "creditoImagen": "Arte del juego · PlayStation Store",
     "motor": "",
-    "resumen": "Switch · Edición base",
+    "resumen": "Edición base",
     "descripcion": "Imagen a pantalla completa. Requiere Linux ARM64 y glibc 2.27 o posterior.",
     "detalles": [
       {
@@ -296,7 +302,8 @@ const PROYECTOS = [
     "fecha": "2026-12-28",
     "lanzamiento": true,
     "estado": "Disponible",
-    "tipo": "port"
+    "tipo": "port",
+    "origen": "Switch"
   },
   {
     "id": "moonrider",
@@ -310,7 +317,7 @@ const PROYECTOS = [
     "fuenteImagen": "https://www.nintendo.com/us/store/products/vengeful-guardian-moonrider-switch/",
     "creditoImagen": "Arte del juego · Nintendo",
     "motor": "",
-    "resumen": "Switch · Edición base",
+    "resumen": "Edición base",
     "descripcion": "Requiere PortMaster y OpenGL ES 3.0. Conserva moonrider/saves/ y consulta moonrider/logs/ports.log si falla el arranque.",
     "detalles": [
       {
@@ -337,7 +344,8 @@ const PROYECTOS = [
     "fecha": "2026-12-28",
     "lanzamiento": true,
     "estado": "Disponible",
-    "tipo": "port"
+    "tipo": "port",
+    "origen": "Switch"
   },
   {
     "id": "venture-kid",
@@ -351,7 +359,7 @@ const PROYECTOS = [
     "fuenteImagen": "https://www.nintendo.com/es-mx/store/products/venture-kid-switch/",
     "creditoImagen": "Arte del juego · Nintendo",
     "motor": "",
-    "resumen": "Switch · Edición base",
+    "resumen": "Edición base",
     "descripcion": "El primer arranque usa Python 3 de la consola para preparar los recursos del juego.",
     "detalles": [
       {
@@ -382,7 +390,8 @@ const PROYECTOS = [
     "fecha": "2026-12-28",
     "lanzamiento": true,
     "estado": "Disponible",
-    "tipo": "port"
+    "tipo": "port",
+    "origen": "Switch"
   },
   {
     "id": "30xx",
@@ -391,7 +400,7 @@ const PROYECTOS = [
     "tipo": "port",
     "estado": "En pruebas",
     "lanzamiento": true,
-    "resumen": "Switch · Edición base",
+    "resumen": "Edición base",
     "color": "violet",
     "imagen": "assets/30xx.webp",
     "creditoImagen": "Arte promocional · Batterystaple Games / Steam",
@@ -431,7 +440,8 @@ const PROYECTOS = [
       "promedio": 48.1,
       "estimado": true
     },
-    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/30xx-2026-12-28"
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/30xx-2026-12-28",
+    "origen": "Switch"
   },
   {
     "id": "afterplace",
@@ -477,7 +487,8 @@ const PROYECTOS = [
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/afterplace-2026-12-28/afterplace.zip",
     "repositorio": "",
     "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/afterplace-2026-12-28",
-    "lanzamiento": true
+    "lanzamiento": true,
+    "origen": "Android"
   },
   {
     "id": "apple-knight",
@@ -532,7 +543,8 @@ const PROYECTOS = [
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/apple-knight-2026-12-28/apple-knight.zip",
     "repositorio": "",
     "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/apple-knight-2026-12-28",
-    "lanzamiento": true
+    "lanzamiento": true,
+    "origen": "Android"
   },
   {
     "id": "dandara",
@@ -578,7 +590,8 @@ const PROYECTOS = [
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/dandara-2026-12-28/dandara.zip",
     "repositorio": "",
     "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/dandara-2026-12-28",
-    "lanzamiento": true
+    "lanzamiento": true,
+    "origen": "Android"
   },
   {
     "id": "dead-station-2",
@@ -624,7 +637,8 @@ const PROYECTOS = [
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/dead-station-2-2026-12-28/dead-station-2.zip",
     "repositorio": "",
     "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/dead-station-2-2026-12-28",
-    "lanzamiento": true
+    "lanzamiento": true,
+    "origen": "Android"
   },
   {
     "id": "dwarf-journey",
@@ -670,7 +684,8 @@ const PROYECTOS = [
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/dwarf-journey-2026-12-28/dwarf-journey.zip",
     "repositorio": "",
     "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/dwarf-journey-2026-12-28",
-    "lanzamiento": true
+    "lanzamiento": true,
+    "origen": "Android"
   },
   {
     "id": "elderand",
@@ -729,9 +744,10 @@ const PROYECTOS = [
     "nota": "El ZIP contiene únicamente el port. Debes aportar tu propio APK compatible.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/elderand-2026-12-28/elderand.zip",
     "repositorio": "",
-    "resumen": "Android · 1.3.22 ARM64",
+    "resumen": "1.3.22 ARM64",
     "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/elderand-2026-12-28",
-    "lanzamiento": true
+    "lanzamiento": true,
+    "origen": "Android"
   },
   {
     "id": "iron-meat",
@@ -840,7 +856,8 @@ const PROYECTOS = [
     "repositorio": "https://github.com/Riosporteador124/iron-meat-r36s",
     "tienda": "https://www.gog.com/es/game/iron_meat",
     "nombreTienda": "GOG",
-    "release": "https://github.com/Riosporteador124/iron-meat-r36s/releases/tag/iron-meat-2026-12-28"
+    "release": "https://github.com/Riosporteador124/iron-meat-r36s/releases/tag/iron-meat-2026-12-28",
+    "origen": "PC"
   },
   {
     "id": "oddmar",
@@ -882,9 +899,10 @@ const PROYECTOS = [
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/oddmar-2026-12-28/oddmar.zip",
     "repositorio": "",
     "lanzamiento": true,
-    "resumen": "Android · 0.111 (265)",
+    "resumen": "0.111 (265)",
     "fps": null,
-    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/oddmar-2026-12-28"
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/oddmar-2026-12-28",
+    "origen": "Android"
   },
   {
     "id": "parahcuy",
@@ -931,8 +949,9 @@ const PROYECTOS = [
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/parahcuy-2026-12-28/parahcuy.zip",
     "repositorio": "",
     "lanzamiento": true,
-    "resumen": "Android · 1.3.2",
-    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/parahcuy-2026-12-28"
+    "resumen": "1.3.2",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/parahcuy-2026-12-28",
+    "origen": "Android"
   },
   {
     "id": "pvz-fusion",
@@ -971,12 +990,13 @@ const PROYECTOS = [
     ],
     "lanzamiento": true,
     "descarga": "https://github.com/Riosporteador124/pvz-fusion-r36s/releases/download/pvz-fusion-2026-12-28/pvz-fusion.zip",
-    "resumen": "Android · 4.1 Español v2",
-    "nota": "Usa tu propia copia de la edición indicada. Haz una copia de tus partidas antes de actualizar.",
+    "resumen": "4.1 Español v2",
+    "nota": "Conserva tu APK fuera de la microSD. El instalador elimina la copia de gamedata tras verificar los datos preparados. Haz una copia de tus partidas antes de actualizar.",
     "fps": null,
     "repositorio": "https://github.com/Riosporteador124/pvz-fusion-r36s",
     "fangame": true,
-    "release": "https://github.com/Riosporteador124/pvz-fusion-r36s/releases/tag/pvz-fusion-2026-12-28"
+    "release": "https://github.com/Riosporteador124/pvz-fusion-r36s/releases/tag/pvz-fusion-2026-12-28",
+    "origen": "Android"
   },
   {
     "id": "runic-curse",
@@ -1028,8 +1048,9 @@ const PROYECTOS = [
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/runic-curse-2026-12-28/runic-curse.zip",
     "repositorio": "",
     "lanzamiento": true,
-    "resumen": "Android · 1.21",
-    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/runic-curse-2026-12-28"
+    "resumen": "1.21",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/runic-curse-2026-12-28",
+    "origen": "Android"
   },
   {
     "id": "sparklite",
@@ -1068,14 +1089,15 @@ const PROYECTOS = [
     "lanzamiento": true,
     "fecha": "2026-12-28",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/sparklite-2026-12-28/sparklite.zip",
-    "resumen": "Android · 1.8.356",
+    "resumen": "1.8.356",
     "nota": "Usa tu propia copia de la edición indicada. Haz una copia de tus partidas antes de actualizar.",
     "fps": {
       "promedio": 50.8,
       "estimado": true
     },
     "repositorio": "",
-    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/sparklite-2026-12-28"
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/sparklite-2026-12-28",
+    "origen": "Android"
   },
   {
     "id": "super-mario-2d-world-dx",
@@ -1118,13 +1140,14 @@ const PROYECTOS = [
         ]
       }
     ],
-    "nota": "Usa tu propia copia de la edición indicada. Haz una copia de tus partidas antes de actualizar.",
+    "nota": "Conserva tu APK fuera de la microSD. El instalador elimina la copia de gamedata tras verificar los datos preparados. Haz una copia de tus partidas antes de actualizar.",
     "descarga": "https://github.com/Riosporteador124/super-mario-2d-world-dx-r36s/releases/download/super-mario-2d-world-dx-2026-12-28/super-mario-2d-world-dx.zip",
     "repositorio": "https://github.com/Riosporteador124/super-mario-2d-world-dx-r36s",
     "lanzamiento": true,
-    "resumen": "Android · Hotfix 1.5 · Gama Baja-Media",
+    "resumen": "Hotfix 1.5 · Gama Baja-Media",
     "fangame": true,
-    "release": "https://github.com/Riosporteador124/super-mario-2d-world-dx-r36s/releases/tag/super-mario-2d-world-dx-2026-12-28"
+    "release": "https://github.com/Riosporteador124/super-mario-2d-world-dx-r36s/releases/tag/super-mario-2d-world-dx-2026-12-28",
+    "origen": "Android"
   },
   {
     "id": "sword-of-xolan",
@@ -1161,11 +1184,12 @@ const PROYECTOS = [
     ],
     "lanzamiento": true,
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/sword-of-xolan-2026-12-28/sword-of-xolan.zip",
-    "resumen": "Android · 1.0.24",
+    "resumen": "1.0.24",
     "nota": "Usa tu propia copia de la edición indicada. Haz una copia de tus partidas antes de actualizar.",
     "fps": null,
     "repositorio": "",
-    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/sword-of-xolan-2026-12-28"
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/sword-of-xolan-2026-12-28",
+    "origen": "Android"
   },
   {
     "id": "teslagrad",
@@ -1210,8 +1234,9 @@ const PROYECTOS = [
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/teslagrad-2026-12-28/teslagrad.zip",
     "repositorio": "",
     "lanzamiento": true,
-    "resumen": "Android · 2.2 + OBB main.96",
-    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/teslagrad-2026-12-28"
+    "resumen": "2.2 + OBB main.96",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/teslagrad-2026-12-28",
+    "origen": "Android"
   },
   {
     "id": "turnip-boy",
@@ -1248,11 +1273,12 @@ const PROYECTOS = [
     ],
     "lanzamiento": true,
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/turnip-boy-2026-12-28/turnip-boy.zip",
-    "resumen": "Android · 1.1.27 (133)",
+    "resumen": "1.1.27 (133)",
     "nota": "Usa tu propia copia de la edición indicada. Haz una copia de tus partidas antes de actualizar.",
     "fps": null,
     "repositorio": "",
-    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/turnip-boy-2026-12-28"
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/turnip-boy-2026-12-28",
+    "origen": "Android"
   },
   {
     "id": "vohenn",
@@ -1290,11 +1316,12 @@ const PROYECTOS = [
     "lanzamiento": true,
     "fecha": "2026-12-28",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/vohenn-2026-12-28/vohenn.zip",
-    "resumen": "Android · 1.0.6",
+    "resumen": "1.0.6",
     "nota": "Usa tu propia copia de la edición indicada. Haz una copia de tus partidas antes de actualizar.",
     "fps": null,
     "repositorio": "",
-    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/vohenn-2026-12-28"
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/vohenn-2026-12-28",
+    "origen": "Android"
   },
   {
     "id": "wonder-boy",
@@ -1340,8 +1367,9 @@ const PROYECTOS = [
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/wonder-boy-2026-12-28/wonder-boy.zip",
     "repositorio": "",
     "lanzamiento": true,
-    "resumen": "Android · 1.1.0 (105) + OBB main.103",
-    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/wonder-boy-2026-12-28"
+    "resumen": "1.1.0 (105) + OBB main.103",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/wonder-boy-2026-12-28",
+    "origen": "Android"
   },
   {
     "id": "bzzzt",
@@ -1386,7 +1414,8 @@ const PROYECTOS = [
     ],
     "nota": "Revisa los requisitos de tu consola y firmware en el repositorio antes de instalar.",
     "fps": null,
-    "release": "https://github.com/Riosporteador124/bzzzt-r36s/releases/tag/r36s-2026-12-28"
+    "release": "https://github.com/Riosporteador124/bzzzt-r36s/releases/tag/r36s-2026-12-28",
+    "origen": "PC"
   },
   {
     "id": "maiden-cops",
@@ -1434,7 +1463,8 @@ const PROYECTOS = [
       }
     ],
     "nota": "Revisa los requisitos de tu consola y firmware en el repositorio antes de instalar.",
-    "release": "https://github.com/Riosporteador124/maiden-cops-r36s/releases/tag/r36s-2026-12-28"
+    "release": "https://github.com/Riosporteador124/maiden-cops-r36s/releases/tag/r36s-2026-12-28",
+    "origen": "PC"
   },
   {
     "id": "max-payne-2",
@@ -1481,7 +1511,8 @@ const PROYECTOS = [
       }
     ],
     "nota": "Revisa los requisitos de tu consola y firmware en el repositorio antes de instalar.",
-    "release": "https://github.com/Riosporteador124/max-payne-2-r36s/releases/tag/r36s-2026-12-27"
+    "release": "https://github.com/Riosporteador124/max-payne-2-r36s/releases/tag/r36s-2026-12-27",
+    "origen": "PC"
   },
   {
     "id": "momodora-moonlit-farewell",
@@ -1528,7 +1559,8 @@ const PROYECTOS = [
       }
     ],
     "nota": "Revisa los requisitos de tu consola y firmware en el repositorio antes de instalar.",
-    "release": "https://github.com/Riosporteador124/momodora-moonlit-farewell-r36s/releases/tag/r36s-2026-12-27"
+    "release": "https://github.com/Riosporteador124/momodora-moonlit-farewell-r36s/releases/tag/r36s-2026-12-27",
+    "origen": "PC"
   },
   {
     "id": "neon-abyss",
@@ -1576,7 +1608,8 @@ const PROYECTOS = [
       }
     ],
     "nota": "Revisa los requisitos de tu consola y firmware en el repositorio antes de instalar.",
-    "release": "https://github.com/Riosporteador124/neon-abyss-r36s/releases/tag/r36s-2026-12-27"
+    "release": "https://github.com/Riosporteador124/neon-abyss-r36s/releases/tag/r36s-2026-12-27",
+    "origen": "PC"
   },
   {
     "id": "super-alloy-crush",
@@ -1684,7 +1717,8 @@ const PROYECTOS = [
     "repositorio": "https://github.com/Riosporteador124/super-alloy-crush-r36s",
     "tienda": "https://store.steampowered.com/app/3092360/Super_Alloy_Crush/",
     "nombreTienda": "Steam",
-    "release": "https://github.com/Riosporteador124/super-alloy-crush-r36s/releases/tag/r36s-2026-12-23"
+    "release": "https://github.com/Riosporteador124/super-alloy-crush-r36s/releases/tag/r36s-2026-12-23",
+    "origen": "PC"
   },
   {
     "id": "wild-guns-reloaded",
@@ -1792,7 +1826,8 @@ const PROYECTOS = [
     "tienda": "https://store.steampowered.com/app/585910/Wild_Guns_Reloaded/",
     "nombreTienda": "Steam",
     "version": "v4",
-    "release": "https://github.com/Riosporteador124/wild-guns-reloaded-r36s/releases/tag/r36s-2026-12-28"
+    "release": "https://github.com/Riosporteador124/wild-guns-reloaded-r36s/releases/tag/r36s-2026-12-28",
+    "origen": "PC"
   },
   {
     "id": "critadel",
@@ -1897,7 +1932,8 @@ const PROYECTOS = [
     "repositorio": "https://github.com/Riosporteador124/critadel-r36s",
     "tienda": "https://store.steampowered.com/app/808010/Critadel/",
     "nombreTienda": "Steam",
-    "release": "https://github.com/Riosporteador124/critadel-r36s/releases/tag/r36s-2026-12-23"
+    "release": "https://github.com/Riosporteador124/critadel-r36s/releases/tag/r36s-2026-12-23",
+    "origen": "PC"
   },
   {
     "id": "alien-hominid-hd",
@@ -1906,7 +1942,7 @@ const PROYECTOS = [
     "tipo": "port",
     "estado": "Disponible",
     "lanzamiento": true,
-    "resumen": "PC · Pantalla completa",
+    "resumen": "Pantalla completa",
     "color": "gold",
     "imagen": "assets/juegos/alien-hominid-hd.jpg",
     "creditoImagen": "Pantalla de título · The Behemoth",
@@ -1955,7 +1991,8 @@ const PROYECTOS = [
     "tienda": "https://store.steampowered.com/app/1285360/Alien_Hominid_HD/?l=spanish",
     "nombreTienda": "Steam",
     "fangame": false,
-    "release": "https://github.com/Riosporteador124/alien-hominid-hd-r36s/releases/tag/r36s-2026-12-23"
+    "release": "https://github.com/Riosporteador124/alien-hominid-hd-r36s/releases/tag/r36s-2026-12-23",
+    "origen": "PC"
   },
   {
     "id": "guilty-gear-x2-reload",
@@ -1964,7 +2001,7 @@ const PROYECTOS = [
     "tipo": "port",
     "estado": "Disponible",
     "lanzamiento": true,
-    "resumen": "PC · ZOO Digital Publishing",
+    "resumen": "ZOO Digital Publishing",
     "color": "cyan",
     "imagen": "assets/juegos/guilty-gear-x2-reload.jpg",
     "creditoImagen": "Arte del juego · Fanatical",
@@ -2016,7 +2053,8 @@ const PROYECTOS = [
     "tienda": "https://store.steampowered.com/app/314030/Guilty_Gear_X2_Reload/?l=spanish",
     "nombreTienda": "Steam",
     "fangame": false,
-    "release": "https://github.com/Riosporteador124/guilty-gear-x2-reload-r36s/releases/tag/r36s-2026-12-23"
+    "release": "https://github.com/Riosporteador124/guilty-gear-x2-reload-r36s/releases/tag/r36s-2026-12-23",
+    "origen": "PC"
   },
   {
     "id": "pokemon-anil",
@@ -2071,7 +2109,8 @@ const PROYECTOS = [
     "tienda": "https://lostiefangames.com/juegos/pokemon-anil/",
     "nombreTienda": "Lostie Fangames",
     "fangame": true,
-    "release": "https://github.com/Riosporteador124/pokemon-anil-r36s/releases/tag/r36s-2026-12-23"
+    "release": "https://github.com/Riosporteador124/pokemon-anil-r36s/releases/tag/r36s-2026-12-23",
+    "origen": "PC"
   },
   {
     "id": "pokemon-awakening",
@@ -2126,7 +2165,8 @@ const PROYECTOS = [
     "tienda": "https://pokemonawakening.blogspot.com/p/descarga-del-juego.html",
     "nombreTienda": "página del proyecto",
     "fangame": true,
-    "release": "https://github.com/Riosporteador124/pokemon-awakening-r36s/releases/tag/r36s-2026-12-23"
+    "release": "https://github.com/Riosporteador124/pokemon-awakening-r36s/releases/tag/r36s-2026-12-23",
+    "origen": "PC"
   },
   {
     "id": "warcraft-iii-r36s",
@@ -2174,7 +2214,8 @@ const PROYECTOS = [
     "repositorio": "https://github.com/Riosporteador124/warcraft-iii-r36s",
     "tienda": "https://shop.battle.net/product/warcraft-3-reforged",
     "nombreTienda": "Battle.net",
-    "release": "https://github.com/Riosporteador124/warcraft-iii-r36s/releases/tag/r36s-2026-12-23"
+    "release": "https://github.com/Riosporteador124/warcraft-iii-r36s/releases/tag/r36s-2026-12-23",
+    "origen": "PC"
   },
   {
     "id": "skullgirls-r36s",
@@ -2183,7 +2224,7 @@ const PROYECTOS = [
     "tipo": "port",
     "estado": "Disponible",
     "lanzamiento": true,
-    "resumen": "PC · Recompilación ARM64",
+    "resumen": "Recompilación ARM64",
     "color": "pink",
     "imagen": "assets/juegos/skullgirls-r36s.jpg",
     "creditoImagen": "Arte del juego · Nintendo",
@@ -2222,7 +2263,8 @@ const PROYECTOS = [
     "repositorio": "https://github.com/Riosporteador124/skullgirls-r36s",
     "tienda": "https://store.steampowered.com/app/245170/Skullgirls_2nd_Encore/?l=spanish",
     "nombreTienda": "Steam",
-    "release": "https://github.com/Riosporteador124/skullgirls-r36s/releases/tag/r36s-2026-12-23"
+    "release": "https://github.com/Riosporteador124/skullgirls-r36s/releases/tag/r36s-2026-12-23",
+    "origen": "PC"
   },
   {
     "id": "contra-shattered-soldier-r36s",
@@ -2231,7 +2273,7 @@ const PROYECTOS = [
     "tipo": "port",
     "estado": "Disponible",
     "lanzamiento": true,
-    "resumen": "PS2 · Europa PAL",
+    "resumen": "Europa PAL",
     "color": "cyan",
     "imagen": "assets/juegos/contra-shattered-soldier-r36s.jpg",
     "creditoImagen": "Arte del juego · Cover Century",
@@ -2282,7 +2324,8 @@ const PROYECTOS = [
       "promedio": 50,
       "estimado": false
     },
-    "release": "https://github.com/Riosporteador124/contra-shattered-soldier-r36s/releases/tag/r36s-2026-12-23"
+    "release": "https://github.com/Riosporteador124/contra-shattered-soldier-r36s/releases/tag/r36s-2026-12-23",
+    "origen": "PS2"
   },
   {
     "id": "bloody-roar-3-r36s",
@@ -2359,7 +2402,8 @@ const PROYECTOS = [
       "promedio": 47.5,
       "estimado": true
     },
-    "release": "https://github.com/Riosporteador124/bloody-roar-3-r36s/releases/tag/r36s-2026-12-24"
+    "release": "https://github.com/Riosporteador124/bloody-roar-3-r36s/releases/tag/r36s-2026-12-24",
+    "origen": "PS2"
   },
   {
     "id": "20xx",
@@ -2408,7 +2452,8 @@ const PROYECTOS = [
       "promedio": 35.5,
       "estimado": true
     },
-    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-17-20xx-30xx"
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-17-20xx-30xx",
+    "origen": "Switch"
   },
   {
     "id": "fifa-14-android",
@@ -2461,12 +2506,13 @@ const PROYECTOS = [
     "repositorio": "https://github.com/Riosporteador124/fifa-14-r36s",
     "lanzamiento": true,
     "version": "v2.3",
-    "resumen": "Android 1.3.6 · ARMv7 · Mod FC26 opcional",
+    "resumen": "1.3.6 · ARMv7 · Mod FC26 opcional",
     "fps": {
       "promedio": 29.5,
       "estimado": true
     },
-    "release": "https://github.com/Riosporteador124/fifa-14-r36s/releases/tag/r36s-2026-12-27"
+    "release": "https://github.com/Riosporteador124/fifa-14-r36s/releases/tag/r36s-2026-12-27",
+    "origen": "Android"
   },
   {
     "id": "inmost",
@@ -2508,7 +2554,8 @@ const PROYECTOS = [
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-11-10-actualizacion/INMOST_ADAPTADOR_DANI.zip",
     "repositorio": "",
     "fps": null,
-    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-10-actualizacion"
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-10-actualizacion",
+    "origen": "Android"
   },
   {
     "id": "the-swords-of-ditto",
@@ -2553,7 +2600,8 @@ const PROYECTOS = [
     "nota": "El ZIP incluye el port. Aporta los archivos originales de la edición compatible.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-11-10-actualizacion/THE_SWORDS_OF_DITTO_ADAPTADOR_DANI.zip",
     "repositorio": "",
-    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-10-actualizacion"
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-10-actualizacion",
+    "origen": "Android"
   },
   {
     "id": "evoland-2",
@@ -2598,7 +2646,8 @@ const PROYECTOS = [
     "nota": "El ZIP incluye el port. Aporta los datos compatibles del juego.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-11-10-2/EVOLAND_2_ADAPTADOR_DANI.zip",
     "repositorio": "",
-    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-10-2"
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-10-2",
+    "origen": "Android"
   },
   {
     "id": "my-memory-of-us",
@@ -2643,7 +2692,8 @@ const PROYECTOS = [
     "nota": "El ZIP incluye el port. Aporta los datos compatibles del juego.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-11-10-2/MY_MEMORY_OF_US_ADAPTADOR_DANI.zip",
     "repositorio": "",
-    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-10-2"
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-10-2",
+    "origen": "Android"
   },
   {
     "id": "pokemon-bizarre",
@@ -2688,7 +2738,8 @@ const PROYECTOS = [
     "nota": "El ZIP contiene el port. Aporta los datos originales del juego y conserva userdata al actualizar. El motor requiere soporte ARM32 y el preparador usa ARM64.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-11-07/BIZARRE_ADAPTADOR_DANI.zip",
     "repositorio": "",
-    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-07"
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-07",
+    "origen": "PC"
   },
   {
     "id": "pokemon-consonancia",
@@ -2733,7 +2784,8 @@ const PROYECTOS = [
     "nota": "El ZIP contiene el port. Aporta los datos originales del juego y conserva userdata al actualizar. El motor requiere soporte ARM32 y el preparador usa ARM64.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-11-07/CONSONANCIA_ADAPTADOR_DANI.zip",
     "repositorio": "",
-    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-07"
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-07",
+    "origen": "PC"
   },
   {
     "id": "pokemon-frontera-digital",
@@ -2778,7 +2830,8 @@ const PROYECTOS = [
     "nota": "El ZIP contiene el port. Aporta los datos originales del juego y conserva userdata al actualizar. El motor requiere soporte ARM32 y el preparador usa ARM64.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-11-07/FRONTERA_DIGITAL_ADAPTADOR_DANI.zip",
     "repositorio": "",
-    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-07"
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-07",
+    "origen": "PC"
   },
   {
     "id": "pokemon-gadir",
@@ -2823,7 +2876,8 @@ const PROYECTOS = [
     "nota": "El ZIP contiene el port. Aporta los datos originales del juego y conserva userdata al actualizar. El motor requiere soporte ARM32 y el preparador usa ARM64.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-11-07/GADIR_ADAPTADOR_DANI.zip",
     "repositorio": "",
-    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-07"
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-07",
+    "origen": "PC"
   },
   {
     "id": "pokemon-opalo",
@@ -2868,7 +2922,8 @@ const PROYECTOS = [
     "nota": "El ZIP contiene el port. Aporta los datos originales del juego y conserva userdata al actualizar. El motor requiere soporte ARM32 y el preparador usa ARM64.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-11-07/OPALO_ADAPTADOR_DANI.zip",
     "repositorio": "",
-    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-07"
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-07",
+    "origen": "PC"
   },
   {
     "id": "pokemon-tectonic",
@@ -2913,7 +2968,8 @@ const PROYECTOS = [
     "nota": "El ZIP contiene el port. Aporta los datos originales del juego y conserva userdata al actualizar. El motor requiere soporte ARM32 y el preparador usa ARM64.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-11-07/TECTONIC_ADAPTADOR_DANI.zip",
     "repositorio": "",
-    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-07"
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-07",
+    "origen": "PC"
   },
   {
     "id": "pokemon-titan",
@@ -2958,7 +3014,8 @@ const PROYECTOS = [
     "nota": "El ZIP contiene el port. Aporta los datos originales del juego y conserva userdata al actualizar. El motor requiere soporte ARM32 y el preparador usa ARM64.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-11-07/TITAN_ADAPTADOR_DANI.zip",
     "repositorio": "",
-    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-07"
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-07",
+    "origen": "PC"
   },
   {
     "id": "pokemon-z",
@@ -3003,7 +3060,8 @@ const PROYECTOS = [
     "nota": "El ZIP contiene el port. Aporta los datos originales del juego y conserva userdata al actualizar. El motor requiere soporte ARM32 y el preparador usa ARM64.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-11-07/POKEMON_Z_ADAPTADOR_DANI.zip",
     "repositorio": "",
-    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-07"
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-07",
+    "origen": "PC"
   },
   {
     "id": "ugly",
@@ -3047,7 +3105,8 @@ const PROYECTOS = [
     "nota": "El ZIP incluye el port. Debes aportar tu propio APK compatible. Al actualizar, conserva home, userdata y saves.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ugly-testing/UGLY_DANI.zip",
     "repositorio": "",
-    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ugly-testing"
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ugly-testing",
+    "origen": "Android"
   },
   {
     "id": "pokemon-iberia",
@@ -3099,7 +3158,8 @@ const PROYECTOS = [
     "nota": "El ZIP requiere los datos originales del juego. Al actualizar, conserva userdata para mantener tu partida.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/pokemon-iberia-testing/IBERIA_DANI.zip",
     "repositorio": "",
-    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/pokemon-iberia-testing"
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/pokemon-iberia-testing",
+    "origen": "PC"
   },
   {
     "id": "cuphead",
@@ -3159,7 +3219,8 @@ const PROYECTOS = [
     "nota": "El ZIP contiene únicamente el port. Debes aportar tu propio APK compatible.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/r36max-testing-2026-11-07/CUPHEAD_DANI.zip",
     "repositorio": "",
-    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/r36max-testing-2026-11-07"
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/r36max-testing-2026-11-07",
+    "origen": "Android"
   },
   {
     "id": "blasphemous",
@@ -3219,14 +3280,15 @@ const PROYECTOS = [
     "nota": "El ZIP contiene únicamente el port. Debes aportar tu propio APK compatible.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/r36max-testing-2026-11-07/BLASPHEMOUS_DANI.zip",
     "repositorio": "",
-    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/r36max-testing-2026-11-07"
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/r36max-testing-2026-11-07",
+    "origen": "Android"
   },
   {
     "titulo": "El Padrino",
     "id": "el-padrino",
     "estado": "Próximamente",
     "tipo": "port",
-    "motor": "PS2",
+    "motor": "",
     "consolas": [
       "R36S",
       "R36 Max"
@@ -3236,14 +3298,15 @@ const PROYECTOS = [
     "descripcion": "Port previsto de la edición de PlayStation 2. La fecha y los requisitos de instalación se anunciarán con la descarga.",
     "imagen": "assets/juegos/el-padrino.jpg",
     "fuenteImagen": "https://gamesdb.launchbox-app.com/games/images/5111-the-godfather-the-game",
-    "creditoImagen": "Carátula de PlayStation 2"
+    "creditoImagen": "Carátula de PlayStation 2",
+    "origen": "PS2"
   },
   {
     "titulo": "Total Overdose",
     "id": "total-overdose",
     "estado": "Próximamente",
     "tipo": "port",
-    "motor": "PS2",
+    "motor": "",
     "consolas": [
       "R36S",
       "R36 Max"
@@ -3253,14 +3316,15 @@ const PROYECTOS = [
     "descripcion": "Port previsto de la edición de PlayStation 2. La fecha y los requisitos de instalación se anunciarán con la descarga.",
     "imagen": "assets/juegos/total-overdose.jpg",
     "fuenteImagen": "https://gamestationx.online/product/total-overdose-ps2/",
-    "creditoImagen": "Carátula de PlayStation 2"
+    "creditoImagen": "Carátula de PlayStation 2",
+    "origen": "PS2"
   },
   {
     "titulo": "Scarface: The World Is Yours",
     "id": "scarface",
     "estado": "Próximamente",
     "tipo": "port",
-    "motor": "PS2",
+    "motor": "",
     "consolas": [
       "R36S",
       "R36 Max"
@@ -3270,14 +3334,15 @@ const PROYECTOS = [
     "descripcion": "Port previsto de la edición de PlayStation 2. La fecha y los requisitos de instalación se anunciarán con la descarga.",
     "imagen": "assets/juegos/scarface.png",
     "fuenteImagen": "https://www.walmart.com/ip/Scarface-The-World-Is-Yours-PS2-PlayStation-2/5255663930",
-    "creditoImagen": "Carátula de PlayStation 2"
+    "creditoImagen": "Carátula de PlayStation 2",
+    "origen": "PS2"
   },
   {
     "titulo": "Virtua Fighter 4",
     "id": "virtua-fighter-4",
     "estado": "Próximamente",
     "tipo": "port",
-    "motor": "PS2",
+    "motor": "",
     "consolas": [
       "R36S",
       "R36 Max"
@@ -3287,6 +3352,7 @@ const PROYECTOS = [
     "descripcion": "Port previsto de la edición de PlayStation 2. La fecha y los requisitos de instalación se anunciarán con la descarga.",
     "imagen": "assets/juegos/virtua-fighter-4.jpg",
     "fuenteImagen": "https://www.powerupgaming.ca/products/ps2-virtua-fighter-4",
-    "creditoImagen": "Carátula de PlayStation 2"
+    "creditoImagen": "Carátula de PlayStation 2",
+    "origen": "PS2"
   }
 ];
