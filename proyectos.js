@@ -3,7 +3,7 @@ const PROYECTOS = [
     "id": "the-mummy-demastered",
     "titulo": "The Mummy Demastered",
     "origen": "PC",
-    "version": "R3",
+    "version": "R3 · Cámara 4:3",
     "estado": "En pruebas",
     "tipo": "port",
     "motor": "Unity",
@@ -17,15 +17,15 @@ const PROYECTOS = [
     ],
     "imagen": "assets/juegos/the-mummy-demastered.jpg",
     "creditoImagen": "Arte del juego · Nintendo",
-    "release": "https://github.com/Riosporteador124/the-mummy-demastered-r36s/releases/tag/r36s-2026-12-28",
-    "descarga": "https://github.com/Riosporteador124/the-mummy-demastered-r36s/releases/download/r36s-2026-12-28/the-mummy-demastered-r36s.zip",
+    "release": "https://github.com/Riosporteador124/the-mummy-demastered-r36s/releases/tag/r3-camara-4-3",
+    "descarga": "https://github.com/Riosporteador124/the-mummy-demastered-r36s/releases/download/r3-camara-4-3/the-mummy-demastered-r36s.zip",
     "tienda": "https://store.steampowered.com/app/630310/The_Mummy_Demastered/",
     "fuenteImagen": "https://www.nintendo.com/es-ar/store/products/the-mummy-demastered-switch/",
     "repositorio": "https://github.com/Riosporteador124/the-mummy-demastered-r36s",
     "nombreTienda": "Steam",
     "resumen": "Windows de 32 bits · Unity 5.5.3p4 Mono",
-    "descripcion": "Explora los túneles de Londres y combate al ejército de Ahmanet. R3 reduce el posprocesado y ajusta las colisiones, la cámara y las plataformas móviles.",
-    "nota": "Falta validar la conversión completa y probar R3 en cada sistema. Guarda una copia externa del juego. El preparador elimina de gamedata los archivos utilizados después de verificar la instalación.",
+    "descripcion": "En 640 × 480, la cámara recupera el ancho de referencia en zonas verticales y mantiene el encuadre anterior en la R36S Max. Esta revisión amplía la detección gráfica de dArkOS RE.",
+    "nota": "El encuadre se comprobó en PC. Quedan pendientes las pruebas en consola y la conversión completa. Respalda los originales fuera de la tarjeta. Tras verificar la instalación, el preparador elimina las copias utilizadas de gamedata.",
     "detalles": [
       {
         "titulo": "Instalación",
@@ -46,7 +46,7 @@ const PROYECTOS = [
       {
         "titulo": "Actualización y ayuda",
         "puntos": [
-          "Conserva saves/ y mummy.apk al actualizar. El port genera ese contenedor a partir del juego de PC.",
+          "Incluso si ya tienes R3, respalda saves/, conserva mummy.apk y combina las carpetas del nuevo ZIP con tu instalación. Abre el juego desde Ports y espera a que termine la preparación.",
           "Si falla la preparación, revisa reports/setup.log. Para cierres durante la partida, consulta logs/game.log o log.txt."
         ]
       }
