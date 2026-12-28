@@ -1,6 +1,6 @@
 <h1 align="center">Ports by Dani</h1>
 
-<p align="center"><strong>Ports y adaptadores para R36S, R36S Max y otras portátiles Linux ARM</strong></p>
+<p align="center"><strong>Ports para R36S, R36S Max y otras portátiles Linux ARM</strong></p>
 
 <p align="center">
   <a href="https://riosporteador124.github.io/ports-by-dani/"><img src="assets/abrir.svg" alt="Abrir el catálogo de Ports by Dani" width="270"></a>
@@ -20,7 +20,9 @@
 
 ## Novedades
 
-[Releases de Android · 28 de diciembre](https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-12-28) · [Verificar SHA-256](checksums/ports-2026-12-28.txt)
+[Ver todos los ports](https://riosporteador124.github.io/ports-by-dani/#ports) · [Publicaciones individuales](https://github.com/Riosporteador124/ports-by-dani/releases) · [SHA-256](checksums/individuales-2026-12-28.txt)
+
+[Fangame · PvZ Fusion](https://github.com/Riosporteador124/pvz-fusion-r36s) · [Fangame · Super Mario 2D World DX](https://github.com/Riosporteador124/super-mario-2d-world-dx-r36s)
 
 Sistemas compatibles según Dani · dArkOSClone, ArkOSClone, dArkOSRE, dArkOSEN y DavOS.
 

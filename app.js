@@ -119,10 +119,9 @@ function makeFilters() {
 function renderCatalog() {
   const selections = new FormData(el('filters'));
   const query = normalized(el('search').value).trim().split(/\s+/).filter(Boolean);
-  const category = section === 'adaptadores' ? 'adaptador' : 'port';
   const upcoming = section === 'proximamente';
   const categoryProjects = PROYECTOS.filter(project =>
-    (['inicio','lanzamientos'].includes(section) || project.tipo === category) && (project.estado === 'Próximamente') === upcoming &&
+    (project.estado === 'Próximamente') === upcoming &&
     (section !== 'lanzamientos' || project.lanzamiento)
   );
   const results = categoryProjects.filter(project => {
@@ -146,10 +145,10 @@ function renderCatalog() {
     }
   });
 
-  el('catalog-title').textContent = section === 'inicio' ? 'Catálogo' : section === 'lanzamientos' ? 'Novedades' : upcoming ? 'Próximamente' : category === 'port' ? 'Todos los ports' : 'Adaptadores';
+  el('catalog-title').textContent = section === 'inicio' ? 'Catálogo' : section === 'lanzamientos' ? 'Novedades' : upcoming ? 'Próximamente' : 'Todos los ports';
   el('catalog-intro').hidden = false;
   el('catalog-intro').textContent = upcoming ? 'Cuatro juegos de PS2 · Los recuadros indican los sistemas previstos.' : 'FPS promedio · ≈ indica una estimación basada en los valores disponibles y los puntos medios de los rangos.';
-  el('result-count').textContent = results.length + (results.length === 1 ? ' proyecto' : ' proyectos') +
+  el('result-count').textContent = results.length + (results.length === 1 ? ' port' : ' ports') +
     (results.length && results.every(project => project.ejemplo) ? ' · Muestra' : '');
   el('cards').innerHTML = results.map(card).join('');
   for (const image of el('cards').querySelectorAll('.cover img')) {
@@ -173,7 +172,8 @@ function renderCatalog() {
 
 function renderPage() {
   section = location.hash.slice(1);
-  if (!['inicio', 'ports', 'lanzamientos', 'proximamente', 'adaptadores', 'tutoriales', 'actualizaciones', 'info'].includes(section)) section = 'inicio';
+  if (section === 'adaptadores') section = 'ports';
+  if (!['inicio', 'ports', 'lanzamientos', 'proximamente', 'tutoriales', 'actualizaciones', 'info'].includes(section)) section = 'inicio';
   document.querySelector('.hero').hidden=section!=='inicio';
   window.scrollTo(0,0);
   makeFilters();
@@ -213,7 +213,7 @@ function detail(project) {
   el('detail-image').hidden = !image;
   if (image) el('detail-image').src = image;
   el('detail-title').textContent = project.tituloDetalle || project.titulo;
-  el('detail-type').textContent = (project.tipo === 'adaptador' ? 'ADAPTADOR' : 'PORT') + (project.ejemplo ? ' / FICHA DE EJEMPLO' : '');
+  el('detail-type').textContent = 'PORT' + (project.ejemplo ? ' / FICHA DE EJEMPLO' : '');
   el('detail-tags').innerHTML = Object.values(tags(project)).join('');
   el('detail-description').textContent = project.descripcion;
   const guide = el('detail-guide');
@@ -236,10 +236,12 @@ function detail(project) {
     credit.append(' · ', source);
   }
   const download = projectUrl(project.descarga);
+  const release = projectUrl(project.release);
   const repo = projectUrl(project.repositorio);
   const storeUrl = projectUrl(project.tienda);
   el('detail-actions').innerHTML =
-    (download ? '<a class="button" href="' + escape(download) + '">' + icon('download') + (project.esAdaptador ? 'Descargar adaptador' : 'Descargar') + '</a>' : '') +
+    (download ? '<a class="button" href="' + escape(download) + '">' + icon('download') + 'Descargar port' + '</a>' : '') +
+    (release ? '<a class="button secondary" href="' + escape(release) + '">Ver release ' + icon('arrow') + '</a>' : '') +
     (repo ? '<a class="button secondary" href="' + escape(repo) + '">Ver repositorio ' + icon('arrow') + '</a>' : '') +
     (storeUrl ? '<a class="button secondary" href="' + escape(storeUrl) + '">' + (project.fangame ? 'Descargar fangame' : 'Tienda · ' + escape(project.nombreTienda)) + '</a>' : '') +
     (!download && !repo ? '<p>' + (project.ejemplo ? 'Esta ficha de ejemplo no tiene descarga.' : 'Los enlaces de este proyecto aún están pendientes.') + '</p>' : '');

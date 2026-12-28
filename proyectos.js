@@ -1,5 +1,848 @@
 const PROYECTOS = [
   {
+    "id": "advent-neon",
+    "titulo": "Advent Neon",
+    "color": "gold",
+    "consolas": [
+      "R36S",
+      "R36 Max"
+    ],
+    "imagen": "assets/juegos/advent-neon.jpg",
+    "fuenteImagen": "https://www.igdb.com/presskit/2zco",
+    "creditoImagen": "Advent Neon · Kit de prensa",
+    "motor": "GameMaker",
+    "resumen": "Android · 1.0.0 ARM64",
+    "descripcion": "Usa la cruceta o el stick izquierdo para moverte. El port oculta la interfaz táctil.",
+    "detalles": [
+      {
+        "titulo": "Instalación",
+        "numerado": true,
+        "puntos": [
+          "Extrae el lanzador .sh y la carpeta adventneon/ juntos en ports/ de la microSD.",
+          "Copia el APK de Android 1.0.0 (1000000) en adventneon/gamedata/. No requiere OBB.",
+          "Abre el juego desde Ports y espera a que termine la preparación inicial."
+        ]
+      },
+      {
+        "titulo": "Controles",
+        "puntos": [
+          "R3 muestra u oculta los FPS.",
+          "Mantén Select + Start para salir."
+        ]
+      }
+    ],
+    "nota": "Guarda una copia de tus partidas y de los archivos originales antes de actualizar.",
+    "repositorio": "",
+    "fps": {
+      "promedio": 50.7,
+      "estimado": true
+    },
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/advent-neon-2026-12-28",
+    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/advent-neon-2026-12-28/advent-neon.zip",
+    "fecha": "2026-12-28",
+    "lanzamiento": true,
+    "estado": "Disponible",
+    "tipo": "port"
+  },
+  {
+    "id": "berserk-boy",
+    "titulo": "Berserk Boy",
+    "color": "gold",
+    "consolas": [
+      "R36S",
+      "R36 Max"
+    ],
+    "imagen": "assets/juegos/berserk-boy.jpg",
+    "fuenteImagen": "https://www.nintendo.com/us/store/products/berserk-boy-switch/",
+    "creditoImagen": "Arte del juego · Nintendo",
+    "motor": "",
+    "resumen": "Switch · Edición base",
+    "descripcion": "Imagen a pantalla completa y controles físicos.",
+    "detalles": [
+      {
+        "titulo": "Instalación",
+        "numerado": true,
+        "puntos": [
+          "Extrae el lanzador .sh y la carpeta berserkboy/ juntos en ports/ de la microSD.",
+          "Copia el NSP base de tu juego en berserkboy/gamedata/. Usa los archivos de tu propia consola que indica el ZIP. Conserva las claves en privado y deja fuera los DLC y las actualizaciones.",
+          "Abre el juego desde Ports y espera a que termine la preparación inicial."
+        ]
+      },
+      {
+        "titulo": "Controles",
+        "puntos": [
+          "R3 muestra u oculta los FPS.",
+          "Mantén Select + Start para salir."
+        ]
+      }
+    ],
+    "nota": "Guarda una copia de tus partidas y de los archivos originales antes de actualizar.",
+    "repositorio": "",
+    "fps": {
+      "promedio": 46.4,
+      "estimado": true
+    },
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/berserk-boy-2026-12-28",
+    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/berserk-boy-2026-12-28/berserk-boy.zip",
+    "fecha": "2026-12-28",
+    "lanzamiento": true,
+    "estado": "Disponible",
+    "tipo": "port"
+  },
+  {
+    "id": "blade-chimera",
+    "titulo": "Blade Chimera",
+    "color": "gold",
+    "consolas": [
+      "R36S",
+      "R36 Max"
+    ],
+    "imagen": "assets/juegos/blade-chimera.jpg",
+    "fuenteImagen": "https://www.nintendo.com/us/store/products/bladechimera-switch/",
+    "creditoImagen": "Arte del juego · Nintendo",
+    "motor": "",
+    "resumen": "Switch · Edición base",
+    "descripcion": "Pantalla completa adaptada al panel. Requiere Linux ARM64 y glibc 2.27 o posterior.",
+    "detalles": [
+      {
+        "titulo": "Instalación",
+        "numerado": true,
+        "puntos": [
+          "Extrae el lanzador .sh y la carpeta bladechimera/ juntos en ports/ de la microSD.",
+          "Copia el NSP base de tu juego (01007FC01CF4E000) en bladechimera/gamedata/. Usa los archivos de tu propia consola que indica el ZIP. Conserva las claves en privado y deja fuera los DLC y las actualizaciones.",
+          "Abre el juego desde Ports y espera a que termine la preparación inicial."
+        ]
+      },
+      {
+        "titulo": "Controles",
+        "puntos": [
+          "R3 muestra u oculta los FPS.",
+          "Mantén Select + Start para salir."
+        ]
+      }
+    ],
+    "nota": "Guarda una copia de tus partidas y de los archivos originales antes de actualizar.",
+    "repositorio": "",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/blade-chimera-2026-12-28",
+    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/blade-chimera-2026-12-28/blade-chimera.zip",
+    "fecha": "2026-12-28",
+    "lanzamiento": true,
+    "estado": "Disponible",
+    "tipo": "port"
+  },
+  {
+    "id": "blazing-chrome",
+    "titulo": "Blazing Chrome",
+    "color": "gold",
+    "consolas": [
+      "R36S",
+      "R36 Max"
+    ],
+    "imagen": "assets/juegos/blazing-chrome.jpg",
+    "fuenteImagen": "https://www.nintendo.com/us/store/products/blazing-chrome-switch/",
+    "creditoImagen": "Arte del juego · Nintendo",
+    "motor": "",
+    "resumen": "Switch · Edición base",
+    "descripcion": "La primera apertura genera una caché de texturas RGBA8 que se reutiliza en los siguientes arranques.",
+    "detalles": [
+      {
+        "titulo": "Instalación",
+        "numerado": true,
+        "puntos": [
+          "Extrae el lanzador .sh y la carpeta blazingchrome/ juntos en ports/ de la microSD.",
+          "Copia el NSP base de tu juego en blazingchrome/gamedata/. Usa los archivos de tu propia consola que indica el ZIP. Conserva las claves en privado y deja fuera los DLC y las actualizaciones.",
+          "Abre el juego desde Ports y espera a que termine la preparación inicial."
+        ]
+      },
+      {
+        "titulo": "Controles",
+        "puntos": [
+          "R3 muestra u oculta los FPS.",
+          "Select + Start cancela la preparación. Abre el juego para reanudarla."
+        ]
+      }
+    ],
+    "nota": "Guarda una copia de tus partidas y de los archivos originales antes de actualizar.",
+    "repositorio": "",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/blazing-chrome-2026-12-28",
+    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/blazing-chrome-2026-12-28/blazing-chrome.zip",
+    "fecha": "2026-12-28",
+    "lanzamiento": true,
+    "estado": "Disponible",
+    "tipo": "port"
+  },
+  {
+    "id": "mighty-goose",
+    "titulo": "Mighty Goose",
+    "color": "gold",
+    "consolas": [
+      "R36S",
+      "R36 Max"
+    ],
+    "imagen": "assets/juegos/mighty-goose.jpg",
+    "fuenteImagen": "https://www.nintendo.com/en-ca/store/products/mighty-goose-switch/",
+    "creditoImagen": "Arte del juego · Nintendo",
+    "motor": "",
+    "resumen": "Switch · Edición base",
+    "descripcion": "Prepara los datos de tu copia de Switch desde la consola. Conserva tus partidas al instalar una nueva versión.",
+    "detalles": [
+      {
+        "titulo": "Instalación",
+        "numerado": true,
+        "puntos": [
+          "Extrae el lanzador .sh y la carpeta mightygoose/ juntos en ports/ de la microSD.",
+          "Copia el NSP base de tu juego en mightygoose/gamedata/. Usa los archivos de tu propia consola que indica el ZIP. Conserva las claves en privado y deja fuera los DLC y las actualizaciones.",
+          "Abre el juego desde Ports y espera a que termine la preparación inicial."
+        ]
+      },
+      {
+        "titulo": "Controles",
+        "puntos": [
+          "R3 muestra u oculta los FPS.",
+          "Mantén Select + Start para salir."
+        ]
+      }
+    ],
+    "nota": "Guarda una copia de tus partidas y de los archivos originales antes de actualizar.",
+    "repositorio": "",
+    "fps": {
+      "promedio": 42.2,
+      "estimado": true
+    },
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/mighty-goose-2026-12-28",
+    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/mighty-goose-2026-12-28/mighty-goose.zip",
+    "fecha": "2026-12-28",
+    "lanzamiento": true,
+    "estado": "Disponible",
+    "tipo": "port"
+  },
+  {
+    "id": "savage-halloween",
+    "titulo": "Savage Halloween",
+    "color": "gold",
+    "consolas": [
+      "R36S",
+      "R36 Max"
+    ],
+    "imagen": "assets/juegos/savage-halloween.jpg",
+    "fuenteImagen": "https://store.playstation.com/en-us/category/cf1645a7-a2e6-4151-8638-050cff3b1728/73",
+    "creditoImagen": "Arte del juego · PlayStation Store",
+    "motor": "",
+    "resumen": "Switch · Edición base",
+    "descripcion": "Preparación con barra de progreso y reanudación. La imagen se ajusta al tamaño del panel.",
+    "detalles": [
+      {
+        "titulo": "Instalación",
+        "numerado": true,
+        "puntos": [
+          "Extrae el lanzador .sh y la carpeta savagehalloween/ juntos en ports/ de la microSD.",
+          "Copia el NSP base de tu juego en savagehalloween/gamedata/. Usa los archivos de tu propia consola que indica el ZIP. Conserva las claves en privado y deja fuera los DLC y las actualizaciones.",
+          "Abre el juego desde Ports y espera a que termine la preparación inicial."
+        ]
+      },
+      {
+        "titulo": "Controles",
+        "puntos": [
+          "R3 muestra u oculta los FPS.",
+          "Select + Start cancela la preparación. Abre el juego para reanudarla."
+        ]
+      }
+    ],
+    "nota": "Guarda una copia de tus partidas y de los archivos originales antes de actualizar.",
+    "repositorio": "",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/savage-halloween-2026-12-28",
+    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/savage-halloween-2026-12-28/savage-halloween.zip",
+    "fecha": "2026-12-28",
+    "lanzamiento": true,
+    "estado": "Disponible",
+    "tipo": "port"
+  },
+  {
+    "id": "touhou-luna-nights",
+    "titulo": "Touhou Luna Nights",
+    "color": "gold",
+    "consolas": [
+      "R36S",
+      "R36 Max"
+    ],
+    "imagen": "assets/juegos/touhou-luna-nights.jpg",
+    "fuenteImagen": "https://store.playstation.com/en-us/product/UP0969-CUSA44456_00-TOUHOULUNANIGHTS",
+    "creditoImagen": "Arte del juego · PlayStation Store",
+    "motor": "",
+    "resumen": "Switch · Edición base",
+    "descripcion": "Imagen a pantalla completa. Requiere Linux ARM64 y glibc 2.27 o posterior.",
+    "detalles": [
+      {
+        "titulo": "Instalación",
+        "numerado": true,
+        "puntos": [
+          "Extrae el lanzador .sh y la carpeta touhoulunanights/ juntos en ports/ de la microSD.",
+          "Copia el NSP base de tu juego (0100D850131B0000) en touhoulunanights/gamedata/. Usa los archivos de tu propia consola que indica el ZIP. Conserva las claves en privado y deja fuera los DLC y las actualizaciones.",
+          "Abre el juego desde Ports y espera a que termine la preparación inicial."
+        ]
+      },
+      {
+        "titulo": "Controles",
+        "puntos": [
+          "R3 muestra u oculta los FPS.",
+          "Mantén Select + Start para salir."
+        ]
+      }
+    ],
+    "nota": "Guarda una copia de tus partidas y de los archivos originales antes de actualizar.",
+    "repositorio": "",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/touhou-luna-nights-2026-12-28",
+    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/touhou-luna-nights-2026-12-28/touhou-luna-nights.zip",
+    "fecha": "2026-12-28",
+    "lanzamiento": true,
+    "estado": "Disponible",
+    "tipo": "port"
+  },
+  {
+    "id": "moonrider",
+    "titulo": "Vengeful Guardian Moonrider",
+    "color": "gold",
+    "consolas": [
+      "R36S",
+      "R36 Max"
+    ],
+    "imagen": "assets/juegos/moonrider.jpg",
+    "fuenteImagen": "https://www.nintendo.com/us/store/products/vengeful-guardian-moonrider-switch/",
+    "creditoImagen": "Arte del juego · Nintendo",
+    "motor": "",
+    "resumen": "Switch · Edición base",
+    "descripcion": "Requiere PortMaster y OpenGL ES 3.0. Conserva moonrider/saves/ y consulta moonrider/logs/ports.log si falla el arranque.",
+    "detalles": [
+      {
+        "titulo": "Instalación",
+        "numerado": true,
+        "puntos": [
+          "Extrae el lanzador .sh y la carpeta moonrider/ juntos en ports/ de la microSD.",
+          "Copia el NSP base de tu juego (01003A8018E60000) en moonrider/gamedata/. Usa los archivos de tu propia consola que indica el ZIP. Conserva las claves en privado y deja fuera los DLC y las actualizaciones.",
+          "Abre el juego desde Ports y espera a que termine la preparación inicial."
+        ]
+      },
+      {
+        "titulo": "Controles",
+        "puntos": [
+          "R3 muestra u oculta los FPS.",
+          "Select + Start cancela la preparación. Abre el juego para reanudarla."
+        ]
+      }
+    ],
+    "nota": "Guarda una copia de tus partidas y de los archivos originales antes de actualizar.",
+    "repositorio": "",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/moonrider-2026-12-28",
+    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/moonrider-2026-12-28/moonrider.zip",
+    "fecha": "2026-12-28",
+    "lanzamiento": true,
+    "estado": "Disponible",
+    "tipo": "port"
+  },
+  {
+    "id": "venture-kid",
+    "titulo": "Venture Kid",
+    "color": "gold",
+    "consolas": [
+      "R36S",
+      "R36 Max"
+    ],
+    "imagen": "assets/juegos/venture-kid.jpg",
+    "fuenteImagen": "https://www.nintendo.com/es-mx/store/products/venture-kid-switch/",
+    "creditoImagen": "Arte del juego · Nintendo",
+    "motor": "",
+    "resumen": "Switch · Edición base",
+    "descripcion": "El primer arranque usa Python 3 de la consola para preparar los recursos del juego.",
+    "detalles": [
+      {
+        "titulo": "Instalación",
+        "numerado": true,
+        "puntos": [
+          "Extrae el lanzador .sh y la carpeta venturekid/ juntos en ports/ de la microSD.",
+          "Copia el NSP base de tu juego (010095B00DBC8000) en venturekid/gamedata/. Usa los archivos de tu propia consola que indica el ZIP. Conserva las claves en privado y deja fuera los DLC y las actualizaciones.",
+          "Abre el juego desde Ports y espera a que termine la preparación inicial."
+        ]
+      },
+      {
+        "titulo": "Controles",
+        "puntos": [
+          "R3 muestra u oculta los FPS.",
+          "Mantén Select + Start para salir."
+        ]
+      }
+    ],
+    "nota": "Guarda una copia de tus partidas y de los archivos originales antes de actualizar.",
+    "repositorio": "",
+    "fps": {
+      "promedio": 60.2,
+      "estimado": false
+    },
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/venture-kid-2026-12-28",
+    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/venture-kid-2026-12-28/venture-kid.zip",
+    "fecha": "2026-12-28",
+    "lanzamiento": true,
+    "estado": "Disponible",
+    "tipo": "port"
+  },
+  {
+    "id": "30xx",
+    "titulo": "30XX",
+    "tituloDetalle": "30XX — Port por Dani",
+    "tipo": "port",
+    "estado": "En pruebas",
+    "lanzamiento": true,
+    "resumen": "Switch · Edición base",
+    "color": "violet",
+    "imagen": "assets/30xx.webp",
+    "creditoImagen": "Arte promocional · Batterystaple Games / Steam",
+    "consolas": [
+      "R36S",
+      "R36 Max"
+    ],
+    "motor": "Otros",
+    "fecha": "2026-12-28",
+    "ejemplo": false,
+    "descripcion": "Port de la edición original de Switch con preparación automática desde Ports.",
+    "detalles": [
+      {
+        "titulo": "Instalación",
+        "numerado": true,
+        "puntos": [
+          "Extrae 30XX.sh y la carpeta 30xx juntos en ports de la microSD.",
+          "Coloca un solo NSP base v0 original de tu copia de 30XX para Switch (título 010059B017F9E000, ARM64) en 30xx/gamedata/. No admite la edición Windows ni actualizaciones NSP. Consulta VERSION REQUERIDA.txt para los requisitos de tu volcado.",
+          "Añade el archivo prod.keys de tu propia consola en 30xx/gamedata/ antes de iniciar la preparación del NSP. Las claves no están incluidas en el ZIP.",
+          "También admite un volcado original sin cifrar: ExeFS en 30xx/gamedata/original/exefs/ y la sección original RomFS en original/romfs.section, según las instrucciones del ZIP.",
+          "Abre 30XX desde Ports. La primera apertura prepara los datos. Las siguientes reutilizan la instalación. Si cancelas la preparación, vuelve a abrir el port para continuar."
+        ]
+      },
+      {
+        "titulo": "Controles y partidas",
+        "puntos": [
+          "R3 muestra u oculta los FPS. El contador comienza oculto.",
+          "SELECT + START cancela la preparación o sale del juego.",
+          "Conserva la carpeta saves/ al actualizar para mantener tus partidas."
+        ]
+      }
+    ],
+    "nota": "El ZIP incluye el port y sus instrucciones. Aporta los archivos originales de la edición compatible; no incluye el juego ni claves.",
+    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/30xx-2026-12-28/30xx.zip",
+    "repositorio": "",
+    "fps": {
+      "promedio": 48.1,
+      "estimado": true
+    },
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/30xx-2026-12-28"
+  },
+  {
+    "id": "afterplace",
+    "titulo": "Afterplace",
+    "tituloDetalle": "Afterplace — Port por Dani",
+    "tipo": "port",
+    "imagen": "assets/afterplace.webp",
+    "creditoImagen": "Carátula · Steam",
+    "consolas": [
+      "R36S",
+      "R36 Max"
+    ],
+    "motor": "Unity",
+    "estado": "Disponible",
+    "fecha": "2026-12-28",
+    "color": "violet",
+    "ejemplo": false,
+    "fps": {
+      "promedio": 56.6,
+      "estimado": true
+    },
+    "descripcion": "La imagen se adapta al panel 1:1 o 4:3 conservando proporciones, interfaz y textos.",
+    "detalles": [
+      {
+        "titulo": "Instalación",
+        "numerado": true,
+        "puntos": [
+          "Extrae Afterplace.sh y la carpeta afterplace juntos en ports de la microSD.",
+          "Coloca tu APK Android 1.2.22 (226) ARM64, paquete com.kice.afterplace, en afterplace/gamedata/. También sirve un XAPK completo de esa revisión. Consulta VERSION REQUERIDA.txt.",
+          "Abre Afterplace desde Ports. La primera apertura prepara los datos automáticamente, sin PC ni internet. Las siguientes reutilizan lo preparado."
+        ]
+      },
+      {
+        "titulo": "Controles y partidas",
+        "puntos": [
+          "SELECT + R3 muestra u oculta los FPS. El contador empieza oculto.",
+          "SELECT + START cancela la preparación o sale guardando. Si cancelas la preparación, vuelve a abrir para continuar.",
+          "Conserva afterplace/home/ al actualizar para mantener tus partidas."
+        ]
+      }
+    ],
+    "nota": "El ZIP contiene el port. Aporta tu APK compatible.",
+    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/afterplace-2026-12-28/afterplace.zip",
+    "repositorio": "",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/afterplace-2026-12-28",
+    "lanzamiento": true
+  },
+  {
+    "id": "apple-knight",
+    "titulo": "🍎 Apple Knight",
+    "fps": {
+      "promedio": 56,
+      "estimado": true
+    },
+    "tituloDetalle": "🍎 Apple Knight — Port por Dani",
+    "tipo": "port",
+    "imagen": "assets/apple-knight.webp",
+    "creditoImagen": "Arte de Apple Knight · Limitless, LLC",
+    "consolas": [
+      "R36S",
+      "R36 Max"
+    ],
+    "motor": "Unity",
+    "estado": "Disponible",
+    "fecha": "2026-12-28",
+    "color": "gold",
+    "ejemplo": false,
+    "descripcion": "Mi primer port. Incluye preparación automática del juego en la consola, controles físicos y mejoras en la sincronización de hilos para reducir el consumo de CPU.",
+    "detalles": [
+      {
+        "titulo": "Imagen",
+        "puntos": [
+          "Imagen 4:3 centrada, sin deformación. Conserva las texturas y la resolución de los textos.",
+          "Contador de FPS opcional, oculto al iniciar."
+        ]
+      },
+      {
+        "titulo": "Controles auxiliares",
+        "puntos": [
+          "R3 muestra u oculta los FPS.",
+          "L3 activa o desactiva el cursor.",
+          "A/B hacen clic con el cursor visible.",
+          "SELECT + START sale del juego.",
+          "Consulta el menú de controles del juego para las demás acciones."
+        ]
+      },
+      {
+        "titulo": "Instalación",
+        "numerado": true,
+        "puntos": [
+          "Extrae Apple Knight.sh y la carpeta appleknight dentro de Ports.",
+          "Coloca un solo APK completo 2.3.6 ARMv7, código 23603, en appleknight/gamedata/. Consulta VERSION REQUERIDA.txt para comprobar la compilación exacta compatible.",
+          "Abre Apple Knight desde Ports."
+        ]
+      }
+    ],
+    "nota": "El ZIP no incluye el APK ni datos comerciales. Conserva userdata al actualizar para mantener tu partida.",
+    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/apple-knight-2026-12-28/apple-knight.zip",
+    "repositorio": "",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/apple-knight-2026-12-28",
+    "lanzamiento": true
+  },
+  {
+    "id": "dandara",
+    "titulo": "Dandara",
+    "tituloDetalle": "Dandara — Port por Dani",
+    "tipo": "port",
+    "imagen": "assets/proximamente-dandara.webp",
+    "creditoImagen": "Carátula · Steam",
+    "consolas": [
+      "R36S",
+      "R36 Max"
+    ],
+    "motor": "Unity",
+    "estado": "Disponible",
+    "fecha": "2026-12-28",
+    "color": "pink",
+    "ejemplo": false,
+    "fps": {
+      "promedio": 29,
+      "estimado": true
+    },
+    "descripcion": "Port de Android 1.5.24 ARM64 con instalación desde el APK original y generación automática de texturas ASTC.",
+    "detalles": [
+      {
+        "titulo": "Instalación",
+        "numerado": true,
+        "puntos": [
+          "Extrae Dandara.sh y la carpeta dandara juntos en ports de la microSD.",
+          "Coloca tu APK completo Android 1.5.24 (200) ARM64 en dandara/gamedata/. También sirve un XAPK completo de esa edición. Consulta VERSION REQUERIDA.txt.",
+          "Abre Dandara desde Ports. La primera apertura extrae el juego y prepara sus 287 texturas ASTC. Las siguientes aperturas reutilizan los datos instalados."
+        ]
+      },
+      {
+        "titulo": "Controles y partidas",
+        "puntos": [
+          "SELECT + R3 muestra u oculta los FPS. El contador empieza oculto.",
+          "SELECT + START cancela la preparación o sale del juego. Vuelve a abrir el port para continuar la preparación.",
+          "Conserva home, userdata y saves al actualizar."
+        ]
+      }
+    ],
+    "nota": "El ZIP incluye el port. Aporta los archivos originales de la edición compatible.",
+    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/dandara-2026-12-28/dandara.zip",
+    "repositorio": "",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/dandara-2026-12-28",
+    "lanzamiento": true
+  },
+  {
+    "id": "dead-station-2",
+    "fps": {
+      "promedio": 30,
+      "estimado": false
+    },
+    "titulo": "Dead Station 2",
+    "tituloDetalle": "Dead Station 2 — Port por Dani",
+    "tipo": "port",
+    "imagen": "assets/proximamente-dead-station-2.webp",
+    "creditoImagen": "Icono oficial · Google Play",
+    "consolas": [
+      "R36S",
+      "R36 Max"
+    ],
+    "motor": "GameMaker",
+    "estado": "Disponible",
+    "fecha": "2026-12-28",
+    "color": "cyan",
+    "ejemplo": false,
+    "descripcion": "Port de Android 2.0.0 con controles físicos y preparación automática de texturas ASTC desde el APK original.",
+    "detalles": [
+      {
+        "titulo": "Instalación",
+        "numerado": true,
+        "puntos": [
+          "Extrae Dead Station 2.sh y la carpeta deadstation2 juntos en ports de la microSD.",
+          "Coloca tu APK completo Android 2.0.0 (2000000) ARM64 en deadstation2/gamedata/. También sirve un XAPK completo de esa edición. Consulta VERSION REQUERIDA.txt.",
+          "Abre Dead Station 2 desde Ports. La primera apertura prepara el juego y sus 60 texturas ASTC. La conversión puede tardar. Las siguientes aperturas reutilizan lo instalado."
+        ]
+      },
+      {
+        "titulo": "Controles y partidas",
+        "puntos": [
+          "SELECT + R3 muestra u oculta los FPS. El contador empieza oculto.",
+          "SELECT + START cancela la preparación o sale del juego. Vuelve a abrir el port para continuar la preparación.",
+          "Conserva saves, home y userdata al actualizar."
+        ]
+      }
+    ],
+    "nota": "El ZIP incluye el port. Aporta los archivos originales de la edición compatible.",
+    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/dead-station-2-2026-12-28/dead-station-2.zip",
+    "repositorio": "",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/dead-station-2-2026-12-28",
+    "lanzamiento": true
+  },
+  {
+    "id": "dwarf-journey",
+    "titulo": "Dwarf Journey",
+    "tituloDetalle": "Dwarf Journey — Port por Dani",
+    "tipo": "port",
+    "imagen": "assets/proximamente-dwarf-journey.webp",
+    "creditoImagen": "Carátula · Steam",
+    "consolas": [
+      "R36S",
+      "R36 Max"
+    ],
+    "motor": "Unity",
+    "estado": "Disponible",
+    "fecha": "2026-12-28",
+    "color": "gold",
+    "ejemplo": false,
+    "fps": {
+      "promedio": 28,
+      "estimado": true
+    },
+    "descripcion": "Port de la edición Android con presentación 4:3.",
+    "detalles": [
+      {
+        "titulo": "Instalación",
+        "numerado": true,
+        "puntos": [
+          "Extrae Dwarf Journey.sh y la carpeta dwarfjourney juntos en ports de la microSD.",
+          "Coloca tu APK Android 1.3.82 ARM64, paquete com.OrubeGameStudio.DwarfJourney, en dwarfjourney/gamedata/. También sirve un XAPK completo de esa revisión.",
+          "Abre Dwarf Journey desde Ports. La primera apertura verifica y prepara los datos. Las siguientes reutilizan lo instalado."
+        ]
+      },
+      {
+        "titulo": "Controles y partidas",
+        "puntos": [
+          "SELECT + R3 muestra u oculta los FPS. El contador empieza oculto.",
+          "SELECT + START cancela la preparación. Vuelve a abrir el port para continuar.",
+          "Conserva home y userdata al actualizar."
+        ]
+      }
+    ],
+    "nota": "El ZIP incluye el port. Aporta los datos compatibles del juego.",
+    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/dwarf-journey-2026-12-28/dwarf-journey.zip",
+    "repositorio": "",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/dwarf-journey-2026-12-28",
+    "lanzamiento": true
+  },
+  {
+    "id": "elderand",
+    "fps": {
+      "promedio": 51.8,
+      "estimado": true
+    },
+    "titulo": "Elderand",
+    "tituloDetalle": "Elderand — Port por Dani",
+    "tipo": "port",
+    "imagen": "assets/elderand-oficial.webp",
+    "creditoImagen": "Carátula oficial · Mantra · Sinergia Games · Graffiti Games",
+    "consolas": [
+      "R36S",
+      "R36 Max"
+    ],
+    "motor": "Unity",
+    "estado": "Disponible",
+    "fecha": "2026-12-28",
+    "color": "violet",
+    "ejemplo": false,
+    "descripcion": "Elderand 3.2.1 · Ajustes de reaparición y audio. Pantalla 4:3 centrada.",
+    "detalles": [
+      {
+        "titulo": "Imagen",
+        "puntos": [
+          "Renderizado interno al 100 % para recuperar la legibilidad del menú.",
+          "Preparación de texturas, precarga gradual de recursos de próximas salas y reserva temporal de memoria."
+        ]
+      },
+      {
+        "titulo": "Contador de FPS",
+        "puntos": [
+          "R3 muestra u oculta el contador de FPS.",
+          "El contador empieza oculto y muestra los FPS medidos durante la partida."
+        ]
+      },
+      {
+        "titulo": "Instalación",
+        "numerado": true,
+        "puntos": [
+          "Extrae Elderand.sh y la carpeta elderand directamente en ports de la microSD. Déjalos juntos, sin una carpeta adicional alrededor.",
+          "Coloca tu APK compatible en elderand/gamedata/. Se requiere Android 1.3.22 (50), ARM64.",
+          "Abre el juego desde Ports. La primera apertura prepara los datos automáticamente y muestra el progreso. Puede tardar bastante.",
+          "Mantén la consola con alimentación y encendida durante la preparación. SELECT + START cancela. Al volver a abrir se reutiliza lo que ya terminó.",
+          "Las siguientes aperturas utilizan los datos preparados. La instalación en la consola funciona sin Windows ni internet."
+        ]
+      },
+      {
+        "titulo": "Actualización y partidas",
+        "puntos": [
+          "Para actualizar, fusiona las carpetas y conserva home, userdata, saves y los datos preparados. Una instalación compatible se reutiliza."
+        ]
+      }
+    ],
+    "nota": "El ZIP contiene únicamente el port. Debes aportar tu propio APK compatible.",
+    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/elderand-2026-12-28/elderand.zip",
+    "repositorio": "",
+    "resumen": "Android · 1.3.22 ARM64",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/elderand-2026-12-28",
+    "lanzamiento": true
+  },
+  {
+    "id": "iron-meat",
+    "titulo": "Iron Meat",
+    "tituloDetalle": "Iron Meat · R36S",
+    "tipo": "port",
+    "estado": "Disponible",
+    "lanzamiento": true,
+    "resumen": "GOG para Windows · Unity 6000.0.49f1 · IronMeat.dll",
+    "color": "pink",
+    "imagen": "assets/juegos/iron-meat.jpg",
+    "creditoImagen": "Arte del juego · Nintendo",
+    "fuenteImagen": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Iron-Meat-2643788.html",
+    "consolas": [
+      "R36S"
+    ],
+    "motor": "Unity",
+    "fecha": "2026-12-28",
+    "ejemplo": false,
+    "descripcion": "Probado por Dani en dArkOSRE, dArkOSClone, dArkOSEN y ArkOSClone. Necesitas tu copia original de PC. Guarda los originales en tu PC. Tras verificar la instalación, la consola elimina los archivos usados de gamedata. Conserva ironmeat-pc/saves/ para proteger tus partidas.",
+    "detalles": [
+      {
+        "titulo": "Versión requerida",
+        "puntos": [
+          "GOG para Windows · Unity 6000.0.49f1 · IronMeat.dll"
+        ]
+      },
+      {
+        "titulo": "Instalación",
+        "numerado": true,
+        "puntos": [
+          "Extrae iron-meat-r36s.zip en ports/ de la microSD. Deja Iron Meat.sh junto a ironmeat-pc/.",
+          "En ports/ironmeat-pc/gamedata/ coloca los datos de tu copia original. Copia una carpeta con Iron Meat_Data y MonoBleedingEdge/etc. Verifica que Iron Meat_Data/Managed contenga IronMeat.dll.",
+          "Reserva 5,5 GiB adicionales. Conecta la consola a Internet para obtener los módulos oficiales de Unity durante el primer inicio.",
+          "Abre Ports → Iron Meat y espera a que termine la preparación. Si la cancelas, abre el port de nuevo para continuar."
+        ]
+      },
+      {
+        "titulo": "Comprobación de archivos",
+        "puntos": [
+          "Ejemplo con una carpeta llamada Iron Meat. Copia el contenido completo de las carpetas indicadas en la instalación.",
+          "ports/ironmeat-pc/gamedata/Iron Meat/Iron Meat_Data/Managed/IronMeat.dll",
+          "ports/ironmeat-pc/gamedata/Iron Meat/MonoBleedingEdge/etc/mono/config"
+        ]
+      },
+      {
+        "titulo": "Preparación sin conexión",
+        "puntos": [
+          "Coloca en gamedata/ los dos instaladores oficiales de Unity de esta versión antes de abrir el port.",
+          "UnitySetup-Android-Support-for-Editor-6000.0.49f1.exe",
+          "UnitySetup64-6000.0.49f1.exe",
+          "Alternativa en Windows x64",
+          "Extrae el paquete, coloca los datos de GOG en ironmeat-pc/gamedata/ y abre Preparar Iron Meat en Windows.cmd. Cuando termine, copia el lanzador y la carpeta ironmeat-pc/ con game/ a la consola. Esta preparación conserva los originales en Windows."
+        ]
+      },
+      {
+        "titulo": "Controles",
+        "puntos": [
+          "Usa la configuración de mando del juego para consultar los botones asignados a salto, disparo y cambio de arma. La tabla describe las acciones según su función.",
+          "Cruceta o stick izquierdo · Correr y dirigir el disparo. Combina dos direcciones para apuntar en diagonal.",
+          "Disparo + dirección · Mantén el fuego mientras avanzas o apuntas hacia arriba.",
+          "Botón de apuntado fijo + dirección · Mantén pulsado el botón de hombro asignado para apuntar sin desplazarte.",
+          "Salto + disparo · Mantén el ataque en el aire para alcanzar blancos elevados.",
+          "Cambio de arma · Alterna entre las dos armas que llevas equipadas.",
+          "R3 · pulsa el stick derecho · Mostrar u ocultar los FPS. El contador empieza oculto.",
+          "Select + Start · Cancelar la preparación o salir del juego."
+        ]
+      },
+      {
+        "titulo": "Práctica de tiro",
+        "puntos": [
+          "Prueba primero el apuntado fijo en terreno llano. Mantén pulsado el botón de hombro y apunta en diagonal sin avanzar.",
+          "Suelta el apuntado fijo antes de correr. Practica el salto mientras mantienes el disparo.",
+          "Cuando tengas dos armas, alterna entre ellas para comprobar cuál te conviene contra grupos y cuál contra un objetivo único."
+        ]
+      },
+      {
+        "titulo": "Cómo se adaptó",
+        "puntos": [
+          "El port convierte los datos y los shaders de Unity. El programa de inicio usa ARMv7 sobre Linux ARM64 con SDL2 de 32 bits, EGL, OpenGL ES y ALSA. Ajusta la resolución interna a las proporciones de la pantalla.",
+          "El port prioriza el mando que detecta Unity y activa un mando virtual si no encuentra uno. En una pantalla 4:3 usa una resolución interna de 320 × 240 y duplica la imagen a 640 × 480."
+        ]
+      },
+      {
+        "titulo": "Partidas y solución de problemas",
+        "puntos": [
+          "Antes de actualizar, copia ports/ironmeat-pc/saves/ al PC. Conserva esa carpeta al instalar una versión nueva.",
+          "Si gamedata queda vacía después de una preparación correcta, abre el juego desde Ports. Solo necesitas volver a copiar los originales para reinstalar.",
+          "Si falla la detección de IronMeat.dll, abre la carpeta de instalación de GOG y comprueba que Iron Meat_Data y MonoBleedingEdge estén juntas dentro de la misma carpeta.",
+          "Si regresa al menú, revisa ports/ironmeat-pc/log.txt antes de volver a abrirlo. Compara la versión con ironmeat-pc/VERSION REQUERIDA.txt. Al informar de un error, indica tu sistema, en qué paso ocurrió y el último mensaje del registro."
+        ]
+      },
+      {
+        "titulo": "Licencia MIT",
+        "puntos": [
+          "La licencia MIT cubre el código original y la documentación de Dani. El juego, sus recursos, las marcas y los componentes de terceros conservan sus propias condiciones."
+        ]
+      }
+    ],
+    "fps": {
+      "promedio": 48.2,
+      "estimado": true
+    },
+    "nota": "El ZIP del port no incluye el juego.",
+    "descarga": "https://github.com/Riosporteador124/iron-meat-r36s/releases/download/iron-meat-2026-12-28/iron-meat.zip",
+    "repositorio": "https://github.com/Riosporteador124/iron-meat-r36s",
+    "tienda": "https://www.gog.com/es/game/iron_meat",
+    "nombreTienda": "GOG",
+    "release": "https://github.com/Riosporteador124/iron-meat-r36s/releases/tag/iron-meat-2026-12-28"
+  },
+  {
     "id": "oddmar",
     "titulo": "Oddmar",
     "color": "gold",
@@ -36,12 +879,12 @@ const PROYECTOS = [
       }
     ],
     "nota": "Usa tu propia copia de la edición indicada. Haz una copia de tus partidas antes de actualizar.",
-    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-12-28/ODDMAR_ADAPTADOR_DANI.zip",
+    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/oddmar-2026-12-28/oddmar.zip",
     "repositorio": "",
     "lanzamiento": true,
-    "esAdaptador": true,
     "resumen": "Android · 0.111 (265)",
-    "fps": null
+    "fps": null,
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/oddmar-2026-12-28"
   },
   {
     "id": "parahcuy",
@@ -85,11 +928,11 @@ const PROYECTOS = [
       }
     ],
     "nota": "Usa tu propia copia de la edición indicada. Haz una copia de tus partidas antes de actualizar.",
-    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-12-28/PARAHCUY_DANI.zip",
+    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/parahcuy-2026-12-28/parahcuy.zip",
     "repositorio": "",
     "lanzamiento": true,
-    "esAdaptador": true,
-    "resumen": "Android · 1.3.2"
+    "resumen": "Android · 1.3.2",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/parahcuy-2026-12-28"
   },
   {
     "id": "pvz-fusion",
@@ -127,11 +970,13 @@ const PROYECTOS = [
       }
     ],
     "lanzamiento": true,
-    "esAdaptador": true,
-    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-12-28/PVZ_FUSION_ADAPTADOR_DANI.zip",
+    "descarga": "https://github.com/Riosporteador124/pvz-fusion-r36s/releases/download/pvz-fusion-2026-12-28/pvz-fusion.zip",
     "resumen": "Android · 4.1 Español v2",
     "nota": "Usa tu propia copia de la edición indicada. Haz una copia de tus partidas antes de actualizar.",
-    "fps": null
+    "fps": null,
+    "repositorio": "https://github.com/Riosporteador124/pvz-fusion-r36s",
+    "fangame": true,
+    "release": "https://github.com/Riosporteador124/pvz-fusion-r36s/releases/tag/pvz-fusion-2026-12-28"
   },
   {
     "id": "runic-curse",
@@ -180,11 +1025,11 @@ const PROYECTOS = [
       }
     ],
     "nota": "Usa tu propia copia de la edición indicada. Haz una copia de tus partidas antes de actualizar.",
-    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-12-28/RUNIC_CURSE_DANI.zip",
+    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/runic-curse-2026-12-28/runic-curse.zip",
     "repositorio": "",
     "lanzamiento": true,
-    "esAdaptador": true,
-    "resumen": "Android · 1.21"
+    "resumen": "Android · 1.21",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/runic-curse-2026-12-28"
   },
   {
     "id": "sparklite",
@@ -199,7 +1044,7 @@ const PROYECTOS = [
     "fuenteImagen": "https://www.nintendo.com/us/store/products/sparklite-switch/",
     "creditoImagen": "Arte oficial · Nintendo",
     "motor": "Unity",
-    "descripcion": "Adaptador V3 con pantalla completa y guardado local. Conserva gamedata e installed al actualizar.",
+    "descripcion": "Port V3 con pantalla completa y guardado local. Conserva gamedata e installed al actualizar.",
     "detalles": [
       {
         "titulo": "Instalación",
@@ -221,15 +1066,16 @@ const PROYECTOS = [
     ],
     "estado": "Disponible",
     "lanzamiento": true,
-    "esAdaptador": true,
     "fecha": "2026-12-28",
-    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-12-28/SPARKLITE_ADAPTADOR_DANI.zip",
+    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/sparklite-2026-12-28/sparklite.zip",
     "resumen": "Android · 1.8.356",
     "nota": "Usa tu propia copia de la edición indicada. Haz una copia de tus partidas antes de actualizar.",
     "fps": {
       "promedio": 50.8,
       "estimado": true
-    }
+    },
+    "repositorio": "",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/sparklite-2026-12-28"
   },
   {
     "id": "super-mario-2d-world-dx",
@@ -273,11 +1119,12 @@ const PROYECTOS = [
       }
     ],
     "nota": "Usa tu propia copia de la edición indicada. Haz una copia de tus partidas antes de actualizar.",
-    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-12-28/SUPER_MARIO_2D_WORLD_DX_ADAPTADOR_DANI.zip",
-    "repositorio": "",
+    "descarga": "https://github.com/Riosporteador124/super-mario-2d-world-dx-r36s/releases/download/super-mario-2d-world-dx-2026-12-28/super-mario-2d-world-dx.zip",
+    "repositorio": "https://github.com/Riosporteador124/super-mario-2d-world-dx-r36s",
     "lanzamiento": true,
-    "esAdaptador": true,
-    "resumen": "Android · Hotfix 1.5 · Gama Baja-Media"
+    "resumen": "Android · Hotfix 1.5 · Gama Baja-Media",
+    "fangame": true,
+    "release": "https://github.com/Riosporteador124/super-mario-2d-world-dx-r36s/releases/tag/super-mario-2d-world-dx-2026-12-28"
   },
   {
     "id": "sword-of-xolan",
@@ -292,7 +1139,7 @@ const PROYECTOS = [
       "R36 Max"
     ],
     "fecha": "2026-12-28",
-    "descripcion": "Adaptador para pantalla 4:3 con preparación automática. Conserva las carpetas home y userdata al actualizar.",
+    "descripcion": "Port para pantalla 4:3 con preparación automática. Conserva las carpetas home y userdata al actualizar.",
     "motor": "Unity",
     "detalles": [
       {
@@ -313,11 +1160,12 @@ const PROYECTOS = [
       }
     ],
     "lanzamiento": true,
-    "esAdaptador": true,
-    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-12-28/SWORD_OF_XOLAN_ADAPTADOR_DANI.zip",
+    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/sword-of-xolan-2026-12-28/sword-of-xolan.zip",
     "resumen": "Android · 1.0.24",
     "nota": "Usa tu propia copia de la edición indicada. Haz una copia de tus partidas antes de actualizar.",
-    "fps": null
+    "fps": null,
+    "repositorio": "",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/sword-of-xolan-2026-12-28"
   },
   {
     "id": "teslagrad",
@@ -359,11 +1207,11 @@ const PROYECTOS = [
       }
     ],
     "nota": "Usa tu propia copia de la edición indicada. Haz una copia de tus partidas antes de actualizar.",
-    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-12-28/TESLAGRAD_DANI.zip",
+    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/teslagrad-2026-12-28/teslagrad.zip",
     "repositorio": "",
     "lanzamiento": true,
-    "esAdaptador": true,
-    "resumen": "Android · 2.2 + OBB main.96"
+    "resumen": "Android · 2.2 + OBB main.96",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/teslagrad-2026-12-28"
   },
   {
     "id": "turnip-boy",
@@ -399,11 +1247,12 @@ const PROYECTOS = [
       }
     ],
     "lanzamiento": true,
-    "esAdaptador": true,
-    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-12-28/TURNIP_BOY_ADAPTADOR_DANI.zip",
+    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/turnip-boy-2026-12-28/turnip-boy.zip",
     "resumen": "Android · 1.1.27 (133)",
     "nota": "Usa tu propia copia de la edición indicada. Haz una copia de tus partidas antes de actualizar.",
-    "fps": null
+    "fps": null,
+    "repositorio": "",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/turnip-boy-2026-12-28"
   },
   {
     "id": "vohenn",
@@ -418,7 +1267,7 @@ const PROYECTOS = [
     "fuenteImagen": "https://game.alpersarikaya.com/presskit/vohenn/",
     "creditoImagen": "Kit de prensa · Vohenn",
     "motor": "Unity",
-    "descripcion": "Adaptador para pantalla 4:3 con preparación automática. Conserva las carpetas home y userdata al actualizar.",
+    "descripcion": "Port para pantalla 4:3 con preparación automática. Conserva las carpetas home y userdata al actualizar.",
     "detalles": [
       {
         "titulo": "Instalación",
@@ -439,12 +1288,13 @@ const PROYECTOS = [
     ],
     "estado": "Disponible",
     "lanzamiento": true,
-    "esAdaptador": true,
     "fecha": "2026-12-28",
-    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-12-28/VOHENN_ADAPTADOR_DANI.zip",
+    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/vohenn-2026-12-28/vohenn.zip",
     "resumen": "Android · 1.0.6",
     "nota": "Usa tu propia copia de la edición indicada. Haz una copia de tus partidas antes de actualizar.",
-    "fps": null
+    "fps": null,
+    "repositorio": "",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/vohenn-2026-12-28"
   },
   {
     "id": "wonder-boy",
@@ -487,19 +1337,18 @@ const PROYECTOS = [
       }
     ],
     "nota": "Usa tu propia copia de la edición indicada. Haz una copia de tus partidas antes de actualizar.",
-    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-12-28/WONDER_BOY_ADAPTADOR_DANI-ACTUALIZADO.zip",
+    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/wonder-boy-2026-12-28/wonder-boy.zip",
     "repositorio": "",
     "lanzamiento": true,
-    "esAdaptador": true,
-    "resumen": "Android · 1.1.0 (105) + OBB main.103"
+    "resumen": "Android · 1.1.0 (105) + OBB main.103",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/wonder-boy-2026-12-28"
   },
   {
     "id": "bzzzt",
     "titulo": "Bzzzt",
     "version": "R2",
     "resumen": "Windows x64 · Unity 2021.3.34f1",
-    "tipo": "adaptador",
-    "esAdaptador": true,
+    "tipo": "port",
     "estado": "Disponible",
     "lanzamiento": true,
     "fecha": "2026-12-28",
@@ -536,15 +1385,15 @@ const PROYECTOS = [
       }
     ],
     "nota": "Revisa los requisitos de tu consola y firmware en el repositorio antes de instalar.",
-    "fps": null
+    "fps": null,
+    "release": "https://github.com/Riosporteador124/bzzzt-r36s/releases/tag/r36s-2026-12-28"
   },
   {
     "id": "maiden-cops",
     "titulo": "Maiden Cops",
     "version": "v2.1",
     "resumen": "Windows 1.2.2 · Unity 2020.3.48f1",
-    "tipo": "adaptador",
-    "esAdaptador": true,
+    "tipo": "port",
     "estado": "Disponible",
     "lanzamiento": true,
     "fecha": "2026-12-28",
@@ -584,15 +1433,15 @@ const PROYECTOS = [
         ]
       }
     ],
-    "nota": "Revisa los requisitos de tu consola y firmware en el repositorio antes de instalar."
+    "nota": "Revisa los requisitos de tu consola y firmware en el repositorio antes de instalar.",
+    "release": "https://github.com/Riosporteador124/maiden-cops-r36s/releases/tag/r36s-2026-12-28"
   },
   {
     "id": "max-payne-2",
     "titulo": "Max Payne 2",
     "version": "5f",
     "resumen": "Windows x86 · Edición española",
-    "tipo": "adaptador",
-    "esAdaptador": true,
+    "tipo": "port",
     "estado": "Disponible",
     "lanzamiento": true,
     "fecha": "2026-12-27",
@@ -631,15 +1480,15 @@ const PROYECTOS = [
         ]
       }
     ],
-    "nota": "Revisa los requisitos de tu consola y firmware en el repositorio antes de instalar."
+    "nota": "Revisa los requisitos de tu consola y firmware en el repositorio antes de instalar.",
+    "release": "https://github.com/Riosporteador124/max-payne-2-r36s/releases/tag/r36s-2026-12-27"
   },
   {
     "id": "momodora-moonlit-farewell",
     "titulo": "Momodora: Moonlit Farewell",
     "version": "R9",
     "resumen": "Windows x64 · Compilación 17222096",
-    "tipo": "adaptador",
-    "esAdaptador": true,
+    "tipo": "port",
     "estado": "Disponible",
     "lanzamiento": true,
     "fecha": "2026-12-27",
@@ -678,15 +1527,15 @@ const PROYECTOS = [
         ]
       }
     ],
-    "nota": "Revisa los requisitos de tu consola y firmware en el repositorio antes de instalar."
+    "nota": "Revisa los requisitos de tu consola y firmware en el repositorio antes de instalar.",
+    "release": "https://github.com/Riosporteador124/momodora-moonlit-farewell-r36s/releases/tag/r36s-2026-12-27"
   },
   {
     "id": "neon-abyss",
     "titulo": "Neon Abyss",
     "version": "R7",
     "resumen": "Windows x64 · Versión 1.5.3.1",
-    "tipo": "adaptador",
-    "esAdaptador": true,
+    "tipo": "port",
     "estado": "En pruebas",
     "lanzamiento": true,
     "fecha": "2026-12-27",
@@ -726,13 +1575,14 @@ const PROYECTOS = [
         ]
       }
     ],
-    "nota": "Revisa los requisitos de tu consola y firmware en el repositorio antes de instalar."
+    "nota": "Revisa los requisitos de tu consola y firmware en el repositorio antes de instalar.",
+    "release": "https://github.com/Riosporteador124/neon-abyss-r36s/releases/tag/r36s-2026-12-27"
   },
   {
     "id": "super-alloy-crush",
     "titulo": "Super Alloy Crush",
     "tituloDetalle": "Super Alloy Crush · R36S",
-    "tipo": "adaptador",
+    "tipo": "port",
     "estado": "Disponible",
     "lanzamiento": true,
     "resumen": "Windows b25114833 · Unity 2022.3.12f1 Mono",
@@ -805,8 +1655,8 @@ const PROYECTOS = [
       {
         "titulo": "Cómo se adaptó",
         "puntos": [
-          "El adaptador convierte los shaders a OpenGL ES 3 y prepara los componentes de Unity y Mono. Ajusta el renderizado al panel y utiliza FMOD para el audio.",
-          "El adaptador usa texturas ASTC 6×6. Unity Input System recibe un mando virtual para evitar que la misma consola aparezca como un segundo jugador."
+          "El port convierte los shaders a OpenGL ES 3 y prepara los componentes de Unity y Mono. Ajusta el renderizado al panel y utiliza FMOD para el audio.",
+          "El port usa texturas ASTC 6×6. Unity Input System recibe un mando virtual para evitar que la misma consola aparezca como un segundo jugador."
         ]
       },
       {
@@ -829,18 +1679,18 @@ const PROYECTOS = [
       "promedio": 58.4,
       "estimado": true
     },
-    "nota": "El ZIP del adaptador no incluye el juego.",
+    "nota": "El ZIP del port no incluye el juego.",
     "descarga": "https://github.com/Riosporteador124/super-alloy-crush-r36s/releases/download/r36s-2026-12-23/super-alloy-crush-r36s.zip",
     "repositorio": "https://github.com/Riosporteador124/super-alloy-crush-r36s",
     "tienda": "https://store.steampowered.com/app/3092360/Super_Alloy_Crush/",
     "nombreTienda": "Steam",
-    "esAdaptador": true
+    "release": "https://github.com/Riosporteador124/super-alloy-crush-r36s/releases/tag/r36s-2026-12-23"
   },
   {
     "id": "wild-guns-reloaded",
     "titulo": "Wild Guns Reloaded",
     "tituloDetalle": "Wild Guns Reloaded · R36S",
-    "tipo": "adaptador",
+    "tipo": "port",
     "estado": "Disponible",
     "lanzamiento": true,
     "resumen": "Windows x86 · Unity 5.5.0f3 Mono",
@@ -912,8 +1762,8 @@ const PROYECTOS = [
       {
         "titulo": "Cómo se adaptó",
         "puntos": [
-          "El adaptador prepara los recursos de Unity para Linux ARM64 con cargador ARMv7, SDL2 y OpenGL ES 3. La imagen ocupa todo el panel y conserva el encuadre. El modo local guarda partidas y clasificaciones en game/data.",
-          "El adaptador traduce las entradas del mando a las acciones del juego. El progreso y las clasificaciones se guardan en la microSD."
+          "El port prepara los recursos de Unity para Linux ARM64 con cargador ARMv7, SDL2 y OpenGL ES 3. La imagen ocupa todo el panel y conserva el encuadre. El modo local guarda partidas y clasificaciones en game/data.",
+          "El port traduce las entradas del mando a las acciones del juego. El progreso y las clasificaciones se guardan en la microSD."
         ]
       },
       {
@@ -936,128 +1786,19 @@ const PROYECTOS = [
       "promedio": 52.4,
       "estimado": true
     },
-    "nota": "El ZIP del adaptador no incluye el juego.",
+    "nota": "El ZIP del port no incluye el juego.",
     "descarga": "https://github.com/Riosporteador124/wild-guns-reloaded-r36s/releases/download/r36s-2026-12-28/wild-guns-reloaded-r36s.zip",
     "repositorio": "https://github.com/Riosporteador124/wild-guns-reloaded-r36s",
     "tienda": "https://store.steampowered.com/app/585910/Wild_Guns_Reloaded/",
     "nombreTienda": "Steam",
-    "esAdaptador": true,
-    "version": "v4"
-  },
-  {
-    "id": "iron-meat",
-    "titulo": "Iron Meat",
-    "tituloDetalle": "Iron Meat · R36S",
-    "tipo": "adaptador",
-    "estado": "Disponible",
-    "lanzamiento": true,
-    "resumen": "GOG para Windows · Unity 6000.0.49f1 · IronMeat.dll",
-    "color": "pink",
-    "imagen": "assets/juegos/iron-meat.jpg",
-    "creditoImagen": "Arte del juego · Nintendo",
-    "fuenteImagen": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Iron-Meat-2643788.html",
-    "consolas": [
-      "R36S"
-    ],
-    "motor": "Unity",
-    "fecha": "2026-12-23",
-    "ejemplo": false,
-    "descripcion": "Probado por Dani en dArkOSRE, dArkOSClone, dArkOSEN y ArkOSClone. Necesitas tu copia original de PC. Guarda los originales en tu PC. Tras verificar la instalación, la consola elimina los archivos usados de gamedata. Conserva ironmeat-pc/saves/ para proteger tus partidas.",
-    "detalles": [
-      {
-        "titulo": "Versión requerida",
-        "puntos": [
-          "GOG para Windows · Unity 6000.0.49f1 · IronMeat.dll"
-        ]
-      },
-      {
-        "titulo": "Instalación",
-        "numerado": true,
-        "puntos": [
-          "Extrae iron-meat-r36s.zip en ports/ de la microSD. Deja Iron Meat.sh junto a ironmeat-pc/.",
-          "En ports/ironmeat-pc/gamedata/ coloca los datos de tu copia original. Copia una carpeta con Iron Meat_Data y MonoBleedingEdge/etc. Verifica que Iron Meat_Data/Managed contenga IronMeat.dll.",
-          "Reserva 5,5 GiB adicionales. Conecta la consola a Internet para obtener los módulos oficiales de Unity durante el primer inicio.",
-          "Abre Ports → Iron Meat y espera a que termine la preparación. Si la cancelas, abre el port de nuevo para continuar."
-        ]
-      },
-      {
-        "titulo": "Comprobación de archivos",
-        "puntos": [
-          "Ejemplo con una carpeta llamada Iron Meat. Copia el contenido completo de las carpetas indicadas en la instalación.",
-          "ports/ironmeat-pc/gamedata/Iron Meat/Iron Meat_Data/Managed/IronMeat.dll",
-          "ports/ironmeat-pc/gamedata/Iron Meat/MonoBleedingEdge/etc/mono/config"
-        ]
-      },
-      {
-        "titulo": "Preparación sin conexión",
-        "puntos": [
-          "Coloca en gamedata/ los dos instaladores oficiales de Unity de esta versión antes de abrir el port.",
-          "UnitySetup-Android-Support-for-Editor-6000.0.49f1.exe",
-          "UnitySetup64-6000.0.49f1.exe",
-          "Alternativa en Windows x64",
-          "Extrae el paquete, coloca los datos de GOG en ironmeat-pc/gamedata/ y abre Preparar Iron Meat en Windows.cmd. Cuando termine, copia el lanzador y la carpeta ironmeat-pc/ con game/ a la consola. Esta preparación conserva los originales en Windows."
-        ]
-      },
-      {
-        "titulo": "Controles",
-        "puntos": [
-          "Usa la configuración de mando del juego para consultar los botones asignados a salto, disparo y cambio de arma. La tabla describe las acciones según su función.",
-          "Cruceta o stick izquierdo · Correr y dirigir el disparo. Combina dos direcciones para apuntar en diagonal.",
-          "Disparo + dirección · Mantén el fuego mientras avanzas o apuntas hacia arriba.",
-          "Botón de apuntado fijo + dirección · Mantén pulsado el botón de hombro asignado para apuntar sin desplazarte.",
-          "Salto + disparo · Mantén el ataque en el aire para alcanzar blancos elevados.",
-          "Cambio de arma · Alterna entre las dos armas que llevas equipadas.",
-          "R3 · pulsa el stick derecho · Mostrar u ocultar los FPS. El contador empieza oculto.",
-          "Select + Start · Cancelar la preparación o salir del juego."
-        ]
-      },
-      {
-        "titulo": "Práctica de tiro",
-        "puntos": [
-          "Prueba primero el apuntado fijo en terreno llano. Mantén pulsado el botón de hombro y apunta en diagonal sin avanzar.",
-          "Suelta el apuntado fijo antes de correr. Practica el salto mientras mantienes el disparo.",
-          "Cuando tengas dos armas, alterna entre ellas para comprobar cuál te conviene contra grupos y cuál contra un objetivo único."
-        ]
-      },
-      {
-        "titulo": "Cómo se adaptó",
-        "puntos": [
-          "El adaptador convierte los datos y los shaders de Unity. El programa de inicio usa ARMv7 sobre Linux ARM64 con SDL2 de 32 bits, EGL, OpenGL ES y ALSA. Ajusta la resolución interna a las proporciones de la pantalla.",
-          "El port prioriza el mando que detecta Unity y activa un mando virtual si no encuentra uno. En una pantalla 4:3 usa una resolución interna de 320 × 240 y duplica la imagen a 640 × 480."
-        ]
-      },
-      {
-        "titulo": "Partidas y solución de problemas",
-        "puntos": [
-          "Antes de actualizar, copia ports/ironmeat-pc/saves/ al PC. Conserva esa carpeta al instalar una versión nueva.",
-          "Si gamedata queda vacía después de una preparación correcta, abre el juego desde Ports. Solo necesitas volver a copiar los originales para reinstalar.",
-          "Si falla la detección de IronMeat.dll, abre la carpeta de instalación de GOG y comprueba que Iron Meat_Data y MonoBleedingEdge estén juntas dentro de la misma carpeta.",
-          "Si regresa al menú, revisa ports/ironmeat-pc/log.txt antes de volver a abrirlo. Compara la versión con ironmeat-pc/VERSION REQUERIDA.txt. Al informar de un error, indica tu sistema, en qué paso ocurrió y el último mensaje del registro."
-        ]
-      },
-      {
-        "titulo": "Licencia MIT",
-        "puntos": [
-          "La licencia MIT cubre el código original y la documentación de Dani. El juego, sus recursos, las marcas y los componentes de terceros conservan sus propias condiciones."
-        ]
-      }
-    ],
-    "fps": {
-      "promedio": 48.2,
-      "estimado": true
-    },
-    "nota": "El ZIP del adaptador no incluye el juego.",
-    "descarga": "https://github.com/Riosporteador124/iron-meat-r36s/releases/download/r36s-2026-12-23/iron-meat-r36s.zip",
-    "repositorio": "https://github.com/Riosporteador124/iron-meat-r36s",
-    "tienda": "https://www.gog.com/es/game/iron_meat",
-    "nombreTienda": "GOG",
-    "esAdaptador": true
+    "version": "v4",
+    "release": "https://github.com/Riosporteador124/wild-guns-reloaded-r36s/releases/tag/r36s-2026-12-28"
   },
   {
     "id": "critadel",
     "titulo": "Critadel",
     "tituloDetalle": "Critadel · R36S",
-    "tipo": "adaptador",
+    "tipo": "port",
     "estado": "Disponible",
     "lanzamiento": true,
     "resumen": "Windows v1.1.007b · GameMaker Studio 2.3.7 VM",
@@ -1151,18 +1892,18 @@ const PROYECTOS = [
       }
     ],
     "fps": null,
-    "nota": "El ZIP del adaptador no incluye el juego.",
+    "nota": "El ZIP del port no incluye el juego.",
     "descarga": "https://github.com/Riosporteador124/critadel-r36s/releases/download/r36s-2026-12-23/critadel-r36s.zip",
     "repositorio": "https://github.com/Riosporteador124/critadel-r36s",
     "tienda": "https://store.steampowered.com/app/808010/Critadel/",
     "nombreTienda": "Steam",
-    "esAdaptador": true
+    "release": "https://github.com/Riosporteador124/critadel-r36s/releases/tag/r36s-2026-12-23"
   },
   {
     "id": "alien-hominid-hd",
     "titulo": "Alien Hominid HD",
     "tituloDetalle": "Alien Hominid HD · R36S",
-    "tipo": "adaptador",
+    "tipo": "port",
     "estado": "Disponible",
     "lanzamiento": true,
     "resumen": "PC · Pantalla completa",
@@ -1176,7 +1917,7 @@ const PROYECTOS = [
     "motor": "Otros",
     "fecha": "2026-12-23",
     "ejemplo": false,
-    "descripcion": "Probado por Dani en dArkOSRE, dArkOSClone, dArkOSEN y ArkOSClone. Necesitas tu propia copia original del juego de PC. El adaptador utiliza los archivos directamente.",
+    "descripcion": "Probado por Dani en dArkOSRE, dArkOSClone, dArkOSEN y ArkOSClone. Necesitas tu propia copia original del juego de PC. El port utiliza los archivos directamente.",
     "detalles": [
       {
         "titulo": "Versión requerida",
@@ -1208,19 +1949,19 @@ const PROYECTOS = [
       }
     ],
     "fps": null,
-    "nota": "El adaptador no incluye el juego.",
+    "nota": "El port no incluye el juego.",
     "descarga": "https://github.com/Riosporteador124/alien-hominid-hd-r36s/releases/download/r36s-2026-12-23/alien-hominid-hd-r36s.zip",
     "repositorio": "https://github.com/Riosporteador124/alien-hominid-hd-r36s",
     "tienda": "https://store.steampowered.com/app/1285360/Alien_Hominid_HD/?l=spanish",
     "nombreTienda": "Steam",
     "fangame": false,
-    "esAdaptador": true
+    "release": "https://github.com/Riosporteador124/alien-hominid-hd-r36s/releases/tag/r36s-2026-12-23"
   },
   {
     "id": "guilty-gear-x2-reload",
     "titulo": "Guilty Gear X2 #Reload",
     "tituloDetalle": "Guilty Gear X2 #Reload · R36S",
-    "tipo": "adaptador",
+    "tipo": "port",
     "estado": "Disponible",
     "lanzamiento": true,
     "resumen": "PC · ZOO Digital Publishing",
@@ -1234,7 +1975,7 @@ const PROYECTOS = [
     "motor": "Otros",
     "fecha": "2026-12-23",
     "ejemplo": false,
-    "descripcion": "Probado por Dani en dArkOSRE, dArkOSClone, dArkOSEN y ArkOSClone. Necesitas tu propia copia original del juego de PC. El adaptador utiliza los archivos directamente.",
+    "descripcion": "Probado por Dani en dArkOSRE, dArkOSClone, dArkOSEN y ArkOSClone. Necesitas tu propia copia original del juego de PC. El port utiliza los archivos directamente.",
     "detalles": [
       {
         "titulo": "Versión requerida",
@@ -1269,13 +2010,13 @@ const PROYECTOS = [
       "promedio": 60,
       "estimado": false
     },
-    "nota": "El adaptador no incluye el juego.",
+    "nota": "El port no incluye el juego.",
     "descarga": "https://github.com/Riosporteador124/guilty-gear-x2-reload-r36s/releases/download/r36s-2026-12-23/guilty-gear-x2-reload-r36s.zip",
     "repositorio": "https://github.com/Riosporteador124/guilty-gear-x2-reload-r36s",
     "tienda": "https://store.steampowered.com/app/314030/Guilty_Gear_X2_Reload/?l=spanish",
     "nombreTienda": "Steam",
     "fangame": false,
-    "esAdaptador": true
+    "release": "https://github.com/Riosporteador124/guilty-gear-x2-reload-r36s/releases/tag/r36s-2026-12-23"
   },
   {
     "id": "pokemon-anil",
@@ -1309,7 +2050,7 @@ const PROYECTOS = [
         "numerado": true,
         "puntos": [
           "Extrae pokemon-anil-r36s.zip en ports/ de la microSD. Deja Pokémon Añil.sh junto a la carpeta anil/.",
-          "Copia el ZIP, RAR, 7Z o la carpeta original del fangame en ports/anil/gamedata/. No coloques ahí el ZIP del adaptador.",
+          "Copia el ZIP, RAR, 7Z o la carpeta original del fangame en ports/anil/gamedata/. No coloques ahí el ZIP del port.",
           "Abre Ports → Pokémon Añil. Espera a que termine la preparación de gráficos, sonido y archivos. Select + Start cancela la preparación. Abre el port de nuevo para continuar.",
           "Los siguientes arranques reutilizan los recursos preparados. Respalda anil/userdata/ antes de actualizar."
         ]
@@ -1324,13 +2065,13 @@ const PROYECTOS = [
       }
     ],
     "fps": null,
-    "nota": "El adaptador no incluye el juego.",
+    "nota": "El port no incluye el juego.",
     "descarga": "https://github.com/Riosporteador124/pokemon-anil-r36s/releases/download/r36s-2026-12-23/pokemon-anil-r36s.zip",
     "repositorio": "https://github.com/Riosporteador124/pokemon-anil-r36s",
     "tienda": "https://lostiefangames.com/juegos/pokemon-anil/",
     "nombreTienda": "Lostie Fangames",
     "fangame": true,
-    "esAdaptador": true
+    "release": "https://github.com/Riosporteador124/pokemon-anil-r36s/releases/tag/r36s-2026-12-23"
   },
   {
     "id": "pokemon-awakening",
@@ -1364,7 +2105,7 @@ const PROYECTOS = [
         "numerado": true,
         "puntos": [
           "Extrae pokemon-awakening-r36s.zip en ports/ de la microSD. Deja Pokémon Awakening.sh junto a la carpeta awakening/.",
-          "Copia el ZIP, RAR, 7Z o la carpeta original del fangame en ports/awakening/gamedata/. No coloques ahí el ZIP del adaptador.",
+          "Copia el ZIP, RAR, 7Z o la carpeta original del fangame en ports/awakening/gamedata/. No coloques ahí el ZIP del port.",
           "Abre Ports → Pokémon Awakening. Espera a que termine la preparación de gráficos, sonido y archivos. Select + Start cancela la preparación. Abre el port de nuevo para continuar.",
           "Los siguientes arranques reutilizan los recursos preparados. Respalda awakening/userdata/ antes de actualizar."
         ]
@@ -1379,19 +2120,19 @@ const PROYECTOS = [
       }
     ],
     "fps": null,
-    "nota": "El adaptador no incluye el juego.",
+    "nota": "El port no incluye el juego.",
     "descarga": "https://github.com/Riosporteador124/pokemon-awakening-r36s/releases/download/r36s-2026-12-23/pokemon-awakening-r36s.zip",
     "repositorio": "https://github.com/Riosporteador124/pokemon-awakening-r36s",
     "tienda": "https://pokemonawakening.blogspot.com/p/descarga-del-juego.html",
     "nombreTienda": "página del proyecto",
     "fangame": true,
-    "esAdaptador": true
+    "release": "https://github.com/Riosporteador124/pokemon-awakening-r36s/releases/tag/r36s-2026-12-23"
   },
   {
     "id": "warcraft-iii-r36s",
     "titulo": "Warcraft III",
     "tituloDetalle": "Warcraft III · PC a R36S",
-    "tipo": "adaptador",
+    "tipo": "port",
     "estado": "Disponible",
     "lanzamiento": true,
     "resumen": "PC clásico · 1.27b",
@@ -1432,13 +2173,14 @@ const PROYECTOS = [
     "descarga": "https://github.com/Riosporteador124/warcraft-iii-r36s/releases/download/r36s-2026-12-23/warcraft-iii-r36s.zip",
     "repositorio": "https://github.com/Riosporteador124/warcraft-iii-r36s",
     "tienda": "https://shop.battle.net/product/warcraft-3-reforged",
-    "nombreTienda": "Battle.net"
+    "nombreTienda": "Battle.net",
+    "release": "https://github.com/Riosporteador124/warcraft-iii-r36s/releases/tag/r36s-2026-12-23"
   },
   {
     "id": "skullgirls-r36s",
     "titulo": "Skullgirls",
     "tituloDetalle": "Skullgirls · PC a R36S",
-    "tipo": "adaptador",
+    "tipo": "port",
     "estado": "Disponible",
     "lanzamiento": true,
     "resumen": "PC · Recompilación ARM64",
@@ -1479,13 +2221,14 @@ const PROYECTOS = [
     "descarga": "https://github.com/Riosporteador124/skullgirls-r36s/releases/download/r36s-2026-12-23/skullgirls-r36s.zip",
     "repositorio": "https://github.com/Riosporteador124/skullgirls-r36s",
     "tienda": "https://store.steampowered.com/app/245170/Skullgirls_2nd_Encore/?l=spanish",
-    "nombreTienda": "Steam"
+    "nombreTienda": "Steam",
+    "release": "https://github.com/Riosporteador124/skullgirls-r36s/releases/tag/r36s-2026-12-23"
   },
   {
     "id": "contra-shattered-soldier-r36s",
     "titulo": "Contra Shattered Soldier",
     "tituloDetalle": "Contra Shattered Soldier · PS2 por Dani",
-    "tipo": "adaptador",
+    "tipo": "port",
     "estado": "Disponible",
     "lanzamiento": true,
     "resumen": "PS2 · Europa PAL",
@@ -1499,7 +2242,7 @@ const PROYECTOS = [
     "motor": "Otros",
     "fecha": "2026-12-23",
     "ejemplo": false,
-    "descripcion": "Adaptador de PS2 para Linux ARM64. Usa una ISO de tu propia copia original de la edición Europa PAL · SLES_512.84. Esta revisión corrige el arranque y la música PAL.",
+    "descripcion": "Port de PS2 para Linux ARM64. Usa una ISO de tu propia copia original de la edición Europa PAL · SLES_512.84. Esta revisión corrige el arranque y la música PAL.",
     "detalles": [
       {
         "titulo": "Instalación",
@@ -1532,19 +2275,20 @@ const PROYECTOS = [
         ]
       }
     ],
-    "nota": "Descarga el adaptador desde GitHub Releases. Coloca la ISO de tu copia original en ports/contrashatteredsoldier/gamedata/. No se incluyen el juego, la ISO ni un conversor.",
+    "nota": "Descarga el port desde GitHub Releases. Coloca la ISO de tu copia original en ports/contrashatteredsoldier/gamedata/. No se incluyen el juego, la ISO ni un conversor.",
     "repositorio": "https://github.com/Riosporteador124/contra-shattered-soldier-r36s",
     "descarga": "https://github.com/Riosporteador124/contra-shattered-soldier-r36s/releases/download/r36s-2026-12-23/contra-shattered-soldier-r36s.zip",
     "fps": {
       "promedio": 50,
       "estimado": false
-    }
+    },
+    "release": "https://github.com/Riosporteador124/contra-shattered-soldier-r36s/releases/tag/r36s-2026-12-23"
   },
   {
     "id": "bloody-roar-3-r36s",
     "titulo": "Bloody Roar 3",
     "tituloDetalle": "Bloody Roar 3 · PS2 por Dani",
-    "tipo": "adaptador",
+    "tipo": "port",
     "estado": "En pruebas",
     "lanzamiento": true,
     "resumen": "R9 · Dibujo adaptativo y modo de dibujo completo",
@@ -1574,7 +2318,7 @@ const PROYECTOS = [
         "titulo": "Actualizar sin perder partidas",
         "puntos": [
           "Sal con Select + Start y guarda una copia de bloodyroar3/gamedata/ y bloodyroar3/state/ en tu PC. La tarjeta de memoria está en state/br3.ps2.",
-          "Extrae el nuevo ZIP dentro de ports/. Combina las carpetas y reemplaza los archivos del adaptador. Conserva tu ISO y tus partidas.",
+          "Extrae el nuevo ZIP dentro de ports/. Combina las carpetas y reemplaza los archivos del port. Conserva tu ISO y tus partidas.",
           "Abre Bloody Roar 3 desde Ports. Si la ISO sigue intacta, el lanzador reutiliza la verificación anterior."
         ],
         "numerado": true
@@ -1608,13 +2352,14 @@ const PROYECTOS = [
         ]
       }
     ],
-    "nota": "Descarga el adaptador desde GitHub Releases. Coloca la ISO de tu copia original en ports/bloodyroar3/gamedata/. No se incluyen el juego, la ISO ni un conversor.",
+    "nota": "Descarga el port desde GitHub Releases. Coloca la ISO de tu copia original en ports/bloodyroar3/gamedata/. No se incluyen el juego, la ISO ni un conversor.",
     "repositorio": "https://github.com/Riosporteador124/bloody-roar-3-r36s",
     "descarga": "https://github.com/Riosporteador124/bloody-roar-3-r36s/releases/download/r36s-2026-12-24/bloody-roar-3-r36s.zip",
     "fps": {
       "promedio": 47.5,
       "estimado": true
-    }
+    },
+    "release": "https://github.com/Riosporteador124/bloody-roar-3-r36s/releases/tag/r36s-2026-12-24"
   },
   {
     "id": "20xx",
@@ -1634,7 +2379,7 @@ const PROYECTOS = [
     "motor": "Otros",
     "fecha": "2026-11-17",
     "ejemplo": false,
-    "descripcion": "Adaptador de la edición original de Switch con preparación automática desde Ports.",
+    "descripcion": "Port de la edición original de Switch con preparación automática desde Ports.",
     "detalles": [
       {
         "titulo": "Instalación",
@@ -1656,67 +2401,20 @@ const PROYECTOS = [
         ]
       }
     ],
-    "nota": "El ZIP incluye el adaptador y sus instrucciones. Aporta los archivos originales de la edición compatible; no incluye el juego ni claves.",
+    "nota": "El ZIP incluye el port y sus instrucciones. Aporta los archivos originales de la edición compatible; no incluye el juego ni claves.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-11-17-20xx-30xx/20XX_ADAPTADOR_DANI.zip",
     "repositorio": "",
     "fps": {
       "promedio": 35.5,
       "estimado": true
-    }
-  },
-  {
-    "id": "30xx",
-    "titulo": "30XX",
-    "tituloDetalle": "30XX — Port por Dani",
-    "tipo": "port",
-    "estado": "Jugable",
-    "lanzamiento": true,
-    "resumen": "Corre muy bien · 100 % jugable",
-    "color": "violet",
-    "imagen": "assets/30xx.webp",
-    "creditoImagen": "Arte promocional · Batterystaple Games / Steam",
-    "consolas": [
-      "R36S",
-      "R36 Max"
-    ],
-    "motor": "Otros",
-    "fecha": "2026-11-17",
-    "ejemplo": false,
-    "descripcion": "Adaptador de la edición original de Switch con preparación automática desde Ports.",
-    "detalles": [
-      {
-        "titulo": "Instalación",
-        "numerado": true,
-        "puntos": [
-          "Extrae 30XX.sh y la carpeta 30xx juntos en ports de la microSD.",
-          "Coloca un solo NSP base v0 original de tu copia de 30XX para Switch (título 010059B017F9E000, ARM64) en 30xx/gamedata/. No admite la edición Windows ni actualizaciones NSP. Consulta VERSION REQUERIDA.txt para los requisitos de tu volcado.",
-          "Añade el archivo prod.keys de tu propia consola en 30xx/gamedata/ antes de iniciar la preparación del NSP. Las claves no están incluidas en el ZIP.",
-          "También admite un volcado original sin cifrar: ExeFS en 30xx/gamedata/original/exefs/ y la sección original RomFS en original/romfs.section, según las instrucciones del ZIP.",
-          "Abre 30XX desde Ports. La primera apertura prepara los datos. Las siguientes reutilizan la instalación. Si cancelas la preparación, vuelve a abrir el port para continuar."
-        ]
-      },
-      {
-        "titulo": "Controles y partidas",
-        "puntos": [
-          "R3 muestra u oculta los FPS. El contador comienza oculto.",
-          "SELECT + START cancela la preparación o sale del juego.",
-          "Conserva la carpeta saves/ al actualizar para mantener tus partidas."
-        ]
-      }
-    ],
-    "nota": "El ZIP incluye el adaptador y sus instrucciones. Aporta los archivos originales de la edición compatible; no incluye el juego ni claves.",
-    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-11-17-20xx-30xx/30XX_ADAPTADOR_DANI.zip",
-    "repositorio": "",
-    "fps": {
-      "promedio": 35.5,
-      "estimado": true
-    }
+    },
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-17-20xx-30xx"
   },
   {
     "id": "fifa-14-android",
     "titulo": "FIFA 14",
     "color": "cyan",
-    "tipo": "adaptador",
+    "tipo": "port",
     "estado": "Disponible",
     "imagen": "assets/juegos/fifa-14-android.jpg",
     "creditoImagen": "Arte del juego · TechTudo",
@@ -1762,13 +2460,13 @@ const PROYECTOS = [
     "descarga": "https://github.com/Riosporteador124/fifa-14-r36s/releases/download/r36s-2026-12-27/fifa-14-r36s.zip",
     "repositorio": "https://github.com/Riosporteador124/fifa-14-r36s",
     "lanzamiento": true,
-    "esAdaptador": true,
     "version": "v2.3",
     "resumen": "Android 1.3.6 · ARMv7 · Mod FC26 opcional",
     "fps": {
       "promedio": 29.5,
       "estimado": true
-    }
+    },
+    "release": "https://github.com/Riosporteador124/fifa-14-r36s/releases/tag/r36s-2026-12-27"
   },
   {
     "id": "inmost",
@@ -1809,95 +2507,8 @@ const PROYECTOS = [
     "nota": "El ZIP incluye el port. Aporta los archivos originales de la edición compatible.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-11-10-actualizacion/INMOST_ADAPTADOR_DANI.zip",
     "repositorio": "",
-    "fps": null
-  },
-  {
-    "id": "dandara",
-    "titulo": "Dandara",
-    "tituloDetalle": "Dandara — Port por Dani",
-    "tipo": "port",
-    "imagen": "assets/proximamente-dandara.webp",
-    "creditoImagen": "Carátula · Steam",
-    "consolas": [
-      "R36S",
-      "R36 Max"
-    ],
-    "motor": "Unity",
-    "estado": "Jugable",
-    "fecha": "2026-11-10",
-    "color": "pink",
-    "ejemplo": false,
-    "fps": {
-      "promedio": 29,
-      "estimado": true
-    },
-    "descripcion": "Port de Android 1.5.24 ARM64 con instalación desde el APK original y generación automática de texturas ASTC.",
-    "detalles": [
-      {
-        "titulo": "Instalación",
-        "numerado": true,
-        "puntos": [
-          "Extrae Dandara.sh y la carpeta dandara juntos en ports de la microSD.",
-          "Coloca tu APK completo Android 1.5.24 (200) ARM64 en dandara/gamedata/. También sirve un XAPK completo de esa edición. Consulta VERSION REQUERIDA.txt.",
-          "Abre Dandara desde Ports. La primera apertura extrae el juego y prepara sus 287 texturas ASTC. Las siguientes aperturas reutilizan los datos instalados."
-        ]
-      },
-      {
-        "titulo": "Controles y partidas",
-        "puntos": [
-          "SELECT + R3 muestra u oculta los FPS. El contador empieza oculto.",
-          "SELECT + START cancela la preparación o sale del juego. Vuelve a abrir el port para continuar la preparación.",
-          "Conserva home, userdata y saves al actualizar."
-        ]
-      }
-    ],
-    "nota": "El ZIP incluye el port. Aporta los archivos originales de la edición compatible.",
-    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-11-10-actualizacion/DANDARA__DANI.zip",
-    "repositorio": ""
-  },
-  {
-    "id": "dwarf-journey",
-    "titulo": "Dwarf Journey",
-    "tituloDetalle": "Dwarf Journey — Port por Dani",
-    "tipo": "port",
-    "imagen": "assets/proximamente-dwarf-journey.webp",
-    "creditoImagen": "Carátula · Steam",
-    "consolas": [
-      "R36S",
-      "R36 Max"
-    ],
-    "motor": "Unity",
-    "estado": "Jugable",
-    "fecha": "2026-11-10",
-    "color": "gold",
-    "ejemplo": false,
-    "fps": {
-      "promedio": 28,
-      "estimado": true
-    },
-    "descripcion": "Port de la edición Android con presentación 4:3.",
-    "detalles": [
-      {
-        "titulo": "Instalación",
-        "numerado": true,
-        "puntos": [
-          "Extrae Dwarf Journey.sh y la carpeta dwarfjourney juntos en ports de la microSD.",
-          "Coloca tu APK Android 1.3.82 ARM64, paquete com.OrubeGameStudio.DwarfJourney, en dwarfjourney/gamedata/. También sirve un XAPK completo de esa revisión.",
-          "Abre Dwarf Journey desde Ports. La primera apertura verifica y prepara los datos. Las siguientes reutilizan lo instalado."
-        ]
-      },
-      {
-        "titulo": "Controles y partidas",
-        "puntos": [
-          "SELECT + R3 muestra u oculta los FPS. El contador empieza oculto.",
-          "SELECT + START cancela la preparación. Vuelve a abrir el port para continuar.",
-          "Conserva home y userdata al actualizar."
-        ]
-      }
-    ],
-    "nota": "El ZIP incluye el port. Aporta los datos compatibles del juego.",
-    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-11-10-2/DWARF_JOURNEY_ADAPTADOR_DANI.zip",
-    "repositorio": ""
+    "fps": null,
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-10-actualizacion"
   },
   {
     "id": "the-swords-of-ditto",
@@ -1941,7 +2552,8 @@ const PROYECTOS = [
     ],
     "nota": "El ZIP incluye el port. Aporta los archivos originales de la edición compatible.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-11-10-actualizacion/THE_SWORDS_OF_DITTO_ADAPTADOR_DANI.zip",
-    "repositorio": ""
+    "repositorio": "",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-10-actualizacion"
   },
   {
     "id": "evoland-2",
@@ -1985,7 +2597,8 @@ const PROYECTOS = [
     ],
     "nota": "El ZIP incluye el port. Aporta los datos compatibles del juego.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-11-10-2/EVOLAND_2_ADAPTADOR_DANI.zip",
-    "repositorio": ""
+    "repositorio": "",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-10-2"
   },
   {
     "id": "my-memory-of-us",
@@ -2029,95 +2642,8 @@ const PROYECTOS = [
     ],
     "nota": "El ZIP incluye el port. Aporta los datos compatibles del juego.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-11-10-2/MY_MEMORY_OF_US_ADAPTADOR_DANI.zip",
-    "repositorio": ""
-  },
-  {
-    "id": "dead-station-2",
-    "fps": {
-      "promedio": 30,
-      "estimado": false
-    },
-    "titulo": "Dead Station 2",
-    "tituloDetalle": "Dead Station 2 — Port por Dani",
-    "tipo": "port",
-    "imagen": "assets/proximamente-dead-station-2.webp",
-    "creditoImagen": "Icono oficial · Google Play",
-    "consolas": [
-      "R36S",
-      "R36 Max"
-    ],
-    "motor": "GameMaker",
-    "estado": "Jugable",
-    "fecha": "2026-11-10",
-    "color": "cyan",
-    "ejemplo": false,
-    "descripcion": "Port de Android 2.0.0 con controles físicos y preparación automática de texturas ASTC desde el APK original.",
-    "detalles": [
-      {
-        "titulo": "Instalación",
-        "numerado": true,
-        "puntos": [
-          "Extrae Dead Station 2.sh y la carpeta deadstation2 juntos en ports de la microSD.",
-          "Coloca tu APK completo Android 2.0.0 (2000000) ARM64 en deadstation2/gamedata/. También sirve un XAPK completo de esa edición. Consulta VERSION REQUERIDA.txt.",
-          "Abre Dead Station 2 desde Ports. La primera apertura prepara el juego y sus 60 texturas ASTC. La conversión puede tardar. Las siguientes aperturas reutilizan lo instalado."
-        ]
-      },
-      {
-        "titulo": "Controles y partidas",
-        "puntos": [
-          "SELECT + R3 muestra u oculta los FPS. El contador empieza oculto.",
-          "SELECT + START cancela la preparación o sale del juego. Vuelve a abrir el port para continuar la preparación.",
-          "Conserva saves, home y userdata al actualizar."
-        ]
-      }
-    ],
-    "nota": "El ZIP incluye el port. Aporta los archivos originales de la edición compatible.",
-    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-11-10-actualizacion/DEAD_STATION_2_ADAPTADOR_DANI.zip",
-    "repositorio": ""
-  },
-  {
-    "id": "afterplace",
-    "titulo": "Afterplace",
-    "tituloDetalle": "Afterplace — Port por Dani",
-    "tipo": "port",
-    "imagen": "assets/afterplace.webp",
-    "creditoImagen": "Carátula · Steam",
-    "consolas": [
-      "R36S",
-      "R36 Max"
-    ],
-    "motor": "Unity",
-    "estado": "Jugable",
-    "fecha": "2026-11-10",
-    "color": "violet",
-    "ejemplo": false,
-    "fps": {
-      "promedio": 43.7,
-      "estimado": true
-    },
-    "descripcion": "La imagen se adapta al panel 1:1 o 4:3 conservando proporciones, interfaz y textos.",
-    "detalles": [
-      {
-        "titulo": "Instalación",
-        "numerado": true,
-        "puntos": [
-          "Extrae Afterplace.sh y la carpeta afterplace juntos en ports de la microSD.",
-          "Coloca tu APK Android 1.2.22 (226) ARM64, paquete com.kice.afterplace, en afterplace/gamedata/. También sirve un XAPK completo de esa revisión. Consulta VERSION REQUERIDA.txt.",
-          "Abre Afterplace desde Ports. La primera apertura prepara los datos automáticamente, sin PC ni internet. Las siguientes reutilizan lo preparado."
-        ]
-      },
-      {
-        "titulo": "Controles y partidas",
-        "puntos": [
-          "SELECT + R3 muestra u oculta los FPS. El contador empieza oculto.",
-          "SELECT + START cancela la preparación o sale guardando. Si cancelas la preparación, vuelve a abrir para continuar.",
-          "Conserva afterplace/home/ al actualizar para mantener tus partidas."
-        ]
-      }
-    ],
-    "nota": "El ZIP contiene el adaptador. Aporta tu APK compatible.",
-    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-11-10/AFTERPLACE_ADAPTADOR_DANI.zip",
-    "repositorio": ""
+    "repositorio": "",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-10-2"
   },
   {
     "id": "pokemon-bizarre",
@@ -2161,7 +2687,8 @@ const PROYECTOS = [
     ],
     "nota": "El ZIP contiene el port. Aporta los datos originales del juego y conserva userdata al actualizar. El motor requiere soporte ARM32 y el preparador usa ARM64.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-11-07/BIZARRE_ADAPTADOR_DANI.zip",
-    "repositorio": ""
+    "repositorio": "",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-07"
   },
   {
     "id": "pokemon-consonancia",
@@ -2205,7 +2732,8 @@ const PROYECTOS = [
     ],
     "nota": "El ZIP contiene el port. Aporta los datos originales del juego y conserva userdata al actualizar. El motor requiere soporte ARM32 y el preparador usa ARM64.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-11-07/CONSONANCIA_ADAPTADOR_DANI.zip",
-    "repositorio": ""
+    "repositorio": "",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-07"
   },
   {
     "id": "pokemon-frontera-digital",
@@ -2249,7 +2777,8 @@ const PROYECTOS = [
     ],
     "nota": "El ZIP contiene el port. Aporta los datos originales del juego y conserva userdata al actualizar. El motor requiere soporte ARM32 y el preparador usa ARM64.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-11-07/FRONTERA_DIGITAL_ADAPTADOR_DANI.zip",
-    "repositorio": ""
+    "repositorio": "",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-07"
   },
   {
     "id": "pokemon-gadir",
@@ -2293,7 +2822,8 @@ const PROYECTOS = [
     ],
     "nota": "El ZIP contiene el port. Aporta los datos originales del juego y conserva userdata al actualizar. El motor requiere soporte ARM32 y el preparador usa ARM64.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-11-07/GADIR_ADAPTADOR_DANI.zip",
-    "repositorio": ""
+    "repositorio": "",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-07"
   },
   {
     "id": "pokemon-opalo",
@@ -2337,7 +2867,8 @@ const PROYECTOS = [
     ],
     "nota": "El ZIP contiene el port. Aporta los datos originales del juego y conserva userdata al actualizar. El motor requiere soporte ARM32 y el preparador usa ARM64.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-11-07/OPALO_ADAPTADOR_DANI.zip",
-    "repositorio": ""
+    "repositorio": "",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-07"
   },
   {
     "id": "pokemon-tectonic",
@@ -2381,7 +2912,8 @@ const PROYECTOS = [
     ],
     "nota": "El ZIP contiene el port. Aporta los datos originales del juego y conserva userdata al actualizar. El motor requiere soporte ARM32 y el preparador usa ARM64.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-11-07/TECTONIC_ADAPTADOR_DANI.zip",
-    "repositorio": ""
+    "repositorio": "",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-07"
   },
   {
     "id": "pokemon-titan",
@@ -2425,7 +2957,8 @@ const PROYECTOS = [
     ],
     "nota": "El ZIP contiene el port. Aporta los datos originales del juego y conserva userdata al actualizar. El motor requiere soporte ARM32 y el preparador usa ARM64.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-11-07/TITAN_ADAPTADOR_DANI.zip",
-    "repositorio": ""
+    "repositorio": "",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-07"
   },
   {
     "id": "pokemon-z",
@@ -2469,7 +3002,8 @@ const PROYECTOS = [
     ],
     "nota": "El ZIP contiene el port. Aporta los datos originales del juego y conserva userdata al actualizar. El motor requiere soporte ARM32 y el preparador usa ARM64.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-11-07/POKEMON_Z_ADAPTADOR_DANI.zip",
-    "repositorio": ""
+    "repositorio": "",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-07"
   },
   {
     "id": "ugly",
@@ -2510,9 +3044,10 @@ const PROYECTOS = [
         ]
       }
     ],
-    "nota": "El ZIP incluye el adaptador. Debes aportar tu propio APK compatible. Al actualizar, conserva home, userdata y saves.",
+    "nota": "El ZIP incluye el port. Debes aportar tu propio APK compatible. Al actualizar, conserva home, userdata y saves.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ugly-testing/UGLY_DANI.zip",
-    "repositorio": ""
+    "repositorio": "",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/ugly-testing"
   },
   {
     "id": "pokemon-iberia",
@@ -2563,60 +3098,8 @@ const PROYECTOS = [
     ],
     "nota": "El ZIP requiere los datos originales del juego. Al actualizar, conserva userdata para mantener tu partida.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/pokemon-iberia-testing/IBERIA_DANI.zip",
-    "repositorio": ""
-  },
-  {
-    "id": "apple-knight",
-    "titulo": "🍎 Apple Knight",
-    "fps": {
-      "promedio": 56,
-      "estimado": true
-    },
-    "tituloDetalle": "🍎 Apple Knight — Port por Dani",
-    "tipo": "port",
-    "imagen": "assets/apple-knight.webp",
-    "creditoImagen": "Arte de Apple Knight · Limitless, LLC",
-    "consolas": [
-      "R36S",
-      "R36 Max"
-    ],
-    "motor": "Unity",
-    "estado": "Jugable",
-    "fecha": "2026-11-07",
-    "color": "gold",
-    "ejemplo": false,
-    "descripcion": "Mi primer port. Incluye preparación automática del juego en la consola, controles físicos y mejoras en la sincronización de hilos para reducir el consumo de CPU.",
-    "detalles": [
-      {
-        "titulo": "Imagen",
-        "puntos": [
-          "Imagen 4:3 centrada, sin deformación. Conserva las texturas y la resolución de los textos.",
-          "Contador de FPS opcional, oculto al iniciar."
-        ]
-      },
-      {
-        "titulo": "Controles auxiliares",
-        "puntos": [
-          "R3 muestra u oculta los FPS.",
-          "L3 activa o desactiva el cursor.",
-          "A/B hacen clic con el cursor visible.",
-          "SELECT + START sale del juego.",
-          "Consulta el menú de controles del juego para las demás acciones."
-        ]
-      },
-      {
-        "titulo": "Instalación",
-        "numerado": true,
-        "puntos": [
-          "Extrae Apple Knight.sh y la carpeta appleknight dentro de Ports.",
-          "Coloca un solo APK completo 2.3.6 ARMv7, código 23603, en appleknight/gamedata/. Consulta VERSION REQUERIDA.txt para comprobar la compilación exacta compatible.",
-          "Abre Apple Knight desde Ports."
-        ]
-      }
-    ],
-    "nota": "El ZIP no incluye el APK ni datos comerciales. Conserva userdata al actualizar para mantener tu partida.",
-    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/apple-knight-testing/APPLE_KNIGHT_DANI.zip",
-    "repositorio": ""
+    "repositorio": "",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/pokemon-iberia-testing"
   },
   {
     "id": "cuphead",
@@ -2673,67 +3156,10 @@ const PROYECTOS = [
         ]
       }
     ],
-    "nota": "El ZIP contiene únicamente el adaptador. Debes aportar tu propio APK compatible.",
+    "nota": "El ZIP contiene únicamente el port. Debes aportar tu propio APK compatible.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/r36max-testing-2026-11-07/CUPHEAD_DANI.zip",
-    "repositorio": ""
-  },
-  {
-    "id": "elderand",
-    "fps": {
-      "promedio": 28,
-      "estimado": true
-    },
-    "titulo": "Elderand",
-    "tituloDetalle": "Elderand — Port por Dani",
-    "tipo": "port",
-    "imagen": "assets/elderand-oficial.webp",
-    "creditoImagen": "Carátula oficial · Mantra · Sinergia Games · Graffiti Games",
-    "consolas": [
-      "R36S",
-      "R36 Max"
-    ],
-    "motor": "Unity",
-    "estado": "Jugable",
-    "fecha": "2026-11-07",
-    "color": "violet",
-    "ejemplo": false,
-    "descripcion": "Port de Elderand por Dani. Durante una partida en R36 Max se registró un cierre en el controlador gráfico Mali.",
-    "detalles": [
-      {
-        "titulo": "Imagen",
-        "puntos": [
-          "Renderizado interno al 100 % para recuperar la legibilidad del menú.",
-          "Preparación de texturas, precarga gradual de recursos de próximas salas y reserva temporal de memoria."
-        ]
-      },
-      {
-        "titulo": "Contador de FPS",
-        "puntos": [
-          "SELECT + R3 muestra u oculta el contador de FPS.",
-          "El contador empieza oculto y muestra los FPS medidos durante la partida."
-        ]
-      },
-      {
-        "titulo": "Instalación",
-        "numerado": true,
-        "puntos": [
-          "Extrae Elderand.sh y la carpeta elderand directamente en ports de la microSD. Déjalos juntos, sin una carpeta adicional alrededor.",
-          "Coloca tu APK compatible en elderand/gamedata/. Se requiere Android 1.3.22 (50), ARM64.",
-          "Abre el juego desde Ports. La primera apertura prepara los datos automáticamente y muestra el progreso. Puede tardar bastante.",
-          "Mantén la consola con alimentación y encendida durante la preparación. SELECT + START cancela. Al volver a abrir se reutiliza lo que ya terminó.",
-          "Las siguientes aperturas utilizan los datos preparados. La instalación en la consola funciona sin Windows ni internet."
-        ]
-      },
-      {
-        "titulo": "Actualización y partidas",
-        "puntos": [
-          "Para actualizar, fusiona las carpetas y conserva home, userdata, saves y los datos preparados. Una instalación compatible se reutiliza."
-        ]
-      }
-    ],
-    "nota": "El ZIP contiene únicamente el adaptador. Debes aportar tu propio APK compatible.",
-    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/r36max-testing-2026-11-07/ELDERAND_DANI.zip",
-    "repositorio": ""
+    "repositorio": "",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/r36max-testing-2026-11-07"
   },
   {
     "id": "blasphemous",
@@ -2790,9 +3216,10 @@ const PROYECTOS = [
         ]
       }
     ],
-    "nota": "El ZIP contiene únicamente el adaptador. Debes aportar tu propio APK compatible.",
+    "nota": "El ZIP contiene únicamente el port. Debes aportar tu propio APK compatible.",
     "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/r36max-testing-2026-11-07/BLASPHEMOUS_DANI.zip",
-    "repositorio": ""
+    "repositorio": "",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/r36max-testing-2026-11-07"
   },
   {
     "titulo": "El Padrino",
