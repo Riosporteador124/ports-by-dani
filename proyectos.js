@@ -1,5 +1,58 @@
 const PROYECTOS = [
   {
+    "id": "the-mummy-demastered",
+    "titulo": "The Mummy Demastered",
+    "origen": "PC",
+    "version": "R3",
+    "estado": "En pruebas",
+    "tipo": "port",
+    "motor": "Unity",
+    "fps": null,
+    "color": "gold",
+    "fecha": "2026-12-28",
+    "lanzamiento": true,
+    "consolas": [
+      "R36S",
+      "R36 Max"
+    ],
+    "imagen": "assets/juegos/the-mummy-demastered.jpg",
+    "creditoImagen": "Arte del juego · Nintendo",
+    "release": "https://github.com/Riosporteador124/the-mummy-demastered-r36s/releases/tag/r36s-2026-12-28",
+    "descarga": "https://github.com/Riosporteador124/the-mummy-demastered-r36s/releases/download/r36s-2026-12-28/the-mummy-demastered-r36s.zip",
+    "tienda": "https://store.steampowered.com/app/630310/The_Mummy_Demastered/",
+    "fuenteImagen": "https://www.nintendo.com/es-ar/store/products/the-mummy-demastered-switch/",
+    "repositorio": "https://github.com/Riosporteador124/the-mummy-demastered-r36s",
+    "nombreTienda": "Steam",
+    "resumen": "Windows de 32 bits · Unity 5.5.3p4 Mono",
+    "descripcion": "Explora los túneles de Londres y combate al ejército de Ahmanet. R3 reduce el posprocesado y ajusta las colisiones, la cámara y las plataformas móviles.",
+    "nota": "Falta validar la conversión completa y probar R3 en cada sistema. Guarda una copia externa del juego. El preparador elimina de gamedata los archivos utilizados después de verificar la instalación.",
+    "detalles": [
+      {
+        "titulo": "Instalación",
+        "numerado": true,
+        "puntos": [
+          "Reserva 2 GiB libres. El juego requiere ARMhf de 32 bits, OpenGL ES 3 y texturas ASTC.",
+          "Extrae The Mummy Demastered.sh y mummydemastered/ juntos en ports/. Copia la carpeta completa de tu juego de Windows x86 en mummydemastered/gamedata/Mummy_Data/.",
+          "Abre el juego desde Ports en Linux AArch64. También puedes ejecutar Preparar en Windows.cmd en Windows x64 antes de pasar el port a la tarjeta."
+        ]
+      },
+      {
+        "titulo": "Controles",
+        "puntos": [
+          "R3 muestra u oculta el contador de FPS.",
+          "Select + Start cancela la preparación y permite retomarla al volver a abrir. Durante la partida sale del juego. Guarda antes de salir."
+        ]
+      },
+      {
+        "titulo": "Actualización y ayuda",
+        "puntos": [
+          "Conserva saves/ y mummy.apk al actualizar. El port genera ese contenedor a partir del juego de PC.",
+          "Si falla la preparación, revisa reports/setup.log. Para cierres durante la partida, consulta logs/game.log o log.txt."
+        ]
+      }
+    ]
+  },
+  {
     "id": "bat-boy",
     "titulo": "Bat Boy",
     "color": "gold",

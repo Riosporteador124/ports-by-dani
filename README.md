@@ -28,6 +28,7 @@ Sistemas compatibles según Dani · dArkOSClone, ArkOSClone, dArkOSRE, dArkOSEN 
 
 | Juego | Versión | Archivos de tu copia |
 |---|---|---|
+| [The Mummy Demastered](https://github.com/Riosporteador124/the-mummy-demastered-r36s) | R3 · En pruebas | Windows x86 · Unity 5.5.3p4 Mono |
 | [Bzzzt](https://github.com/Riosporteador124/bzzzt-r36s) | R2 | Windows x64 · Unity 2021.3.34f1 |
 | [Maiden Cops](https://github.com/Riosporteador124/maiden-cops-r36s) | v2.1 | Windows 1.2.2 |
 | [Wild Guns Reloaded](https://github.com/Riosporteador124/wild-guns-reloaded-r36s) | v4 · Pantalla completa | Windows x86 · Unity 5.5.0f3 |
