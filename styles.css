@@ -17,3 +17,4 @@ dialog{position:fixed;padding:0;width:min(92%,720px);max-height:89dvh;border:1px
 @media(min-width:1151px){.hero-art{inset:0 0 0 38%;background-position:right center;background-size:auto 100%;background-repeat:no-repeat;mask-image:linear-gradient(to left,#000 0%,#000 60%,transparent 86%)}}
 @media(max-width:640px){.hero-description{width:62%}.hero-art{inset:0 -5% 19% 48%;background-size:auto 88%;background-repeat:no-repeat;background-position:50% 50%}.hero-links{flex-wrap:wrap}.hero-links .button{min-width:126px}.list .cover{aspect-ratio:auto}}
 .cover.fit{overflow:hidden;isolation:isolate}.cover.fit:before{content:"";position:absolute;inset:-16px;background:var(--art) center/cover;filter:blur(13px) brightness(.4);z-index:-1}.cover.fit img{object-fit:contain}
+.detail-credit a{color:#ff7984;text-decoration:underline}

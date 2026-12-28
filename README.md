@@ -14,8 +14,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Riosporteador124/bzzzt-r36s"><img src="assets/dani-bzzzt.webp" width="48%" alt="Bzzzt R2"></a>
-  <a href="https://github.com/Riosporteador124/maiden-cops-r36s"><img src="assets/dani-maiden-cops.webp" width="48%" alt="Maiden Cops v2.1"></a>
+  <a href="https://github.com/Riosporteador124/bzzzt-r36s"><img src="assets/juegos/bzzzt.jpg" width="48%" alt="Bzzzt R2"></a>
+  <a href="https://github.com/Riosporteador124/maiden-cops-r36s"><img src="assets/juegos/maiden-cops.jpg" width="48%" alt="Maiden Cops v2.1"></a>
 </p>
 
 ## Novedades

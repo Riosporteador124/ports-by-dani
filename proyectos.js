@@ -10,8 +10,9 @@ const PROYECTOS = [
   "estado": "Disponible",
   "lanzamiento": true,
   "fecha": "2026-12-28",
-  "imagen": "assets/dani-bzzzt.webp",
-  "creditoImagen": "Dani · R36S Port",
+  "imagen": "assets/juegos/bzzzt.jpg",
+  "creditoImagen": "Arte del juego · Nintendo",
+  "fuenteImagen": "https://www.nintendo.com/en-ca/store/products/bzzzt-switch/",
   "consolas": [
     "R36S",
     "R36S Max"
@@ -53,8 +54,9 @@ const PROYECTOS = [
   "estado": "Disponible",
   "lanzamiento": true,
   "fecha": "2026-12-28",
-  "imagen": "assets/dani-maiden-cops.webp",
-  "creditoImagen": "Dani · R36S Port",
+  "imagen": "assets/juegos/maiden-cops.jpg",
+  "creditoImagen": "Arte del juego · Nintendo eShop",
+  "fuenteImagen": "https://ec.nintendo.com/HK/zh/titles/70010000092184",
   "consolas": [
     "R36S",
     "R36S Max"
@@ -106,8 +108,9 @@ const PROYECTOS = [
   "estado": "Disponible",
   "lanzamiento": true,
   "fecha": "2026-12-27",
-  "imagen": "assets/dani-max-payne-2.webp",
-  "creditoImagen": "Dani · R36S Port",
+  "imagen": "assets/juegos/max-payne-2.jpg",
+  "creditoImagen": "Arte del juego · Gameplayscassi",
+  "fuenteImagen": "https://www.gameplayscassi.com.br/ofertas/produtos/jogos/max-payne-2-the-fall-of-max-payne/",
   "consolas": [
     "R36S Max"
   ],
@@ -158,8 +161,9 @@ const PROYECTOS = [
   "estado": "Disponible",
   "lanzamiento": true,
   "fecha": "2026-12-27",
-  "imagen": "assets/dani-momodora-moonlit-farewell.webp",
-  "creditoImagen": "Dani · R36S Port",
+  "imagen": "assets/juegos/momodora-moonlit-farewell.jpg",
+  "creditoImagen": "Arte del juego · Nintendo",
+  "fuenteImagen": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Momodora-Moonlit-Farewell-2739111.html",
   "consolas": [
     "R36S Max"
   ],
@@ -210,8 +214,9 @@ const PROYECTOS = [
   "estado": "En pruebas",
   "lanzamiento": true,
   "fecha": "2026-12-27",
-  "imagen": "assets/dani-neon-abyss.webp",
-  "creditoImagen": "Dani · R36S Port",
+  "imagen": "assets/juegos/neon-abyss.jpg",
+  "creditoImagen": "Arte del juego · Team17",
+  "fuenteImagen": "https://www.team17.com/news/introducing-neon-abyss",
   "consolas": [
     "R36S",
     "R36S Max"
@@ -262,8 +267,9 @@ const PROYECTOS = [
   "lanzamiento": true,
   "resumen": "Windows b25114833 · Unity 2022.3.12f1 Mono",
   "color": "cyan",
-  "imagen": "assets/super-alloy-crush.webp",
-  "creditoImagen": "Dani · R36S Port",
+  "imagen": "assets/juegos/super-alloy-crush.jpg",
+  "creditoImagen": "Arte del juego · Superjump",
+  "fuenteImagen": "https://www.superjumpmagazine.com/interview-creating-beat-em-up-sequel-super-alloy-crush/",
   "consolas": [
     "R36S"
   ],
@@ -378,8 +384,9 @@ const PROYECTOS = [
   "lanzamiento": true,
   "resumen": "Windows x86 · Unity 5.5.0f3 Mono",
   "color": "gold",
-  "imagen": "assets/wild-guns-reloaded.webp",
-  "creditoImagen": "Dani · R36S Port",
+  "imagen": "assets/juegos/wild-guns-reloaded.jpg",
+  "creditoImagen": "Arte del juego · Nintendo",
+  "fuenteImagen": "https://www.nintendo.com/nl-nl/Games/Nintendo-Switch-download-software/Wild-Guns-Reloaded-1364514.html",
   "consolas": [
     "R36S"
   ],
@@ -498,8 +505,9 @@ const PROYECTOS = [
   "lanzamiento": true,
   "resumen": "GOG para Windows · Unity 6000.0.49f1 · IronMeat.dll",
   "color": "pink",
-  "imagen": "assets/iron-meat.png",
-  "creditoImagen": "Dani · R36S Port",
+  "imagen": "assets/juegos/iron-meat.jpg",
+  "creditoImagen": "Arte del juego · Nintendo",
+  "fuenteImagen": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Iron-Meat-2643788.html",
   "consolas": [
     "R36S"
   ],
@@ -618,8 +626,9 @@ const PROYECTOS = [
   "lanzamiento": true,
   "resumen": "Windows v1.1.007b · GameMaker Studio 2.3.7 VM",
   "color": "violet",
-  "imagen": "assets/critadel.webp",
-  "creditoImagen": "Dani · R36S Port",
+  "imagen": "assets/juegos/critadel.jpg",
+  "creditoImagen": "Arte del juego · Epic Games Store",
+  "fuenteImagen": "https://store.epicgames.com/p/critadel?lang=en-US",
   "consolas": [
     "R36S"
   ],
@@ -731,8 +740,9 @@ const PROYECTOS = [
   "lanzamiento": true,
   "resumen": "PC · Pantalla completa",
   "color": "gold",
-  "imagen": "assets/alien-hominid-hd.webp",
-  "creditoImagen": "Dani · R36S Port",
+  "imagen": "assets/juegos/alien-hominid-hd.jpg",
+  "creditoImagen": "Pantalla de título · The Behemoth",
+  "fuenteImagen": "https://www.alienhominid.com/game/",
   "consolas": [
     "R36S"
   ],
@@ -791,8 +801,9 @@ const PROYECTOS = [
   "lanzamiento": true,
   "resumen": "PC · ZOO Digital Publishing",
   "color": "cyan",
-  "imagen": "assets/guilty-gear-x2-reload.webp",
-  "creditoImagen": "Dani · R36S Port",
+  "imagen": "assets/juegos/guilty-gear-x2-reload.jpg",
+  "creditoImagen": "Arte del juego · Fanatical",
+  "fuenteImagen": "https://www.fanatical.com/en/game/guilty-gear-x-2-reload",
   "consolas": [
     "R36S"
   ],
@@ -851,8 +862,9 @@ const PROYECTOS = [
   "lanzamiento": true,
   "resumen": "v4.14 para Windows",
   "color": "violet",
-  "imagen": "assets/pokemon-anil.webp",
-  "creditoImagen": "Dani · R36S Port",
+  "imagen": "assets/juegos/pokemon-anil.jpg",
+  "creditoImagen": "Pantalla de título del fangame · Glitchworlds",
+  "fuenteImagen": "https://glitchworlds.com/jeu/pokemon-anil-248",
   "consolas": [
     "R36S"
   ],
@@ -908,8 +920,9 @@ const PROYECTOS = [
   "lanzamiento": true,
   "resumen": "v1.1 SPA para Windows",
   "color": "pink",
-  "imagen": "assets/pokemon-awakening.webp",
-  "creditoImagen": "Dani · R36S Port",
+  "imagen": "assets/juegos/pokemon-awakening.jpg",
+  "creditoImagen": "Promoción original de la versión 1.0 · @PkmnAwakening",
+  "fuenteImagen": "https://x.com/PkmnAwakening/status/1912524527017287778",
   "consolas": [
     "R36S"
   ],
@@ -965,8 +978,9 @@ const PROYECTOS = [
   "lanzamiento": true,
   "resumen": "PC clásico · 1.27b",
   "color": "gold",
-  "imagen": "assets/warcraft-iii.webp",
-  "creditoImagen": "Dani · R36S Port",
+  "imagen": "assets/juegos/warcraft-iii-r36s.jpg",
+  "creditoImagen": "Arte del juego · PJS Games",
+  "fuenteImagen": "https://www.pjsgames.com/products/warcraft-iii-reign-of-chaos-battle-net?currency=USD&variant=28165761499222",
   "consolas": [
     "R36S"
   ],
@@ -1017,8 +1031,9 @@ const PROYECTOS = [
   "lanzamiento": true,
   "resumen": "PC · Recompilación ARM64",
   "color": "pink",
-  "imagen": "assets/skullgirls.webp",
-  "creditoImagen": "Dani · R36S Port",
+  "imagen": "assets/juegos/skullgirls-r36s.jpg",
+  "creditoImagen": "Arte del juego · Nintendo",
+  "fuenteImagen": "https://www.nintendo.com/en-za/Games/Nintendo-Switch-download-software/Skullgirls-2nd-Encore-1660834.html",
   "consolas": [
     "R36S"
   ],
@@ -1069,8 +1084,9 @@ const PROYECTOS = [
   "lanzamiento": true,
   "resumen": "PAL · 50 FPS estables",
   "color": "cyan",
-  "imagen": "assets/contra.webp",
-  "creditoImagen": "Dani · R36S Port",
+  "imagen": "assets/juegos/contra-shattered-soldier-r36s.jpg",
+  "creditoImagen": "Arte del juego · Cover Century",
+  "fuenteImagen": "https://www.covercentury.com/index.php?f=Contra_Shattered_Soldier_PAL%28de%29-Front.jpg&l=c&p=ps2",
   "consolas": [
     "R36S"
   ],
@@ -1128,8 +1144,9 @@ const PROYECTOS = [
   "lanzamiento": true,
   "resumen": "R9 · Dibujo adaptativo y modo de dibujo completo",
   "color": "gold",
-  "imagen": "assets/bloody-roar-3.webp",
-  "creditoImagen": "Dani · R36S Port",
+  "imagen": "assets/juegos/bloody-roar-3-r36s.jpg",
+  "creditoImagen": "Arte del juego · Super Retro",
+  "fuenteImagen": "https://superretro.com.au/products/06c2f1bf-e97e-11e9-efcf-965103cf37c9",
   "consolas": [
     "R36S"
   ],
@@ -1336,8 +1353,9 @@ const PROYECTOS = [
   "color": "cyan",
   "tipo": "adaptador",
   "estado": "Disponible",
-  "imagen": "assets/dani-fifa-14.webp",
-  "creditoImagen": "Dani · R36S Port",
+  "imagen": "assets/juegos/fifa-14-android.jpg",
+  "creditoImagen": "Arte del juego · TechTudo",
+  "fuenteImagen": "https://www.techtudo.com.br/noticias/2013/09/fifa-14-mantem-hegemonia-da-franquia-para-ios-e-android.ghtml",
   "consolas": [
     "R36S",
     "R36 Max"

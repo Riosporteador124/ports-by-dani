@@ -225,6 +225,14 @@ function detail(project) {
   const credit = el('detail-credit');
   credit.hidden = !project.creditoImagen;
   credit.textContent = project.creditoImagen || '';
+  if (project.fuenteImagen && /^https:\/\//.test(project.fuenteImagen)) {
+    const source = document.createElement('a');
+    source.href = project.fuenteImagen;
+    source.target = '_blank';
+    source.rel = 'noopener noreferrer';
+    source.textContent = 'Fuente de la imagen ↗';
+    credit.append(' · ', source);
+  }
   const download = projectUrl(project.descarga);
   const repo = projectUrl(project.repositorio);
   const storeUrl = projectUrl(project.tienda);
@@ -278,5 +286,6 @@ el('search-shortcut').addEventListener('click', () => {
   }
   el('search').focus();
 });
+
 
 
