@@ -45,11 +45,11 @@ const states = {
 const pages = {
   tutoriales: {
     title: 'Tutoriales',
-    html: '<p>Antes de instalar un port, abre su ficha y revisa las consolas compatibles.</p><ol><li>Descarga el archivo desde la ficha y lee las instrucciones del proyecto.</li><li>Comprueba si requiere archivos de una copia del juego o una versión concreta del sistema.</li><li>Conserva una copia de seguridad de la tarjeta SD y sigue la ruta de instalación indicada en la ficha o el repositorio.</li></ol><a class="button" href="#ports">Ver catálogo ' + icon('arrow') + '</a>'
+    html: '<p>Antes de instalar un port, abre su ficha y revisa las consolas compatibles.</p><ol><li>Descarga el archivo desde la ficha y lee las instrucciones del proyecto.</li><li>Comprueba si requiere archivos de una copia del juego o una versión concreta del sistema.</li><li>Copia tus originales y partidas fuera de la microSD. Algunos preparadores eliminan las copias utilizadas de gamedata al validar la instalación.</li><li>Extrae el ZIP en ports/ y deja el lanzador .sh junto a la carpeta del juego. Sigue las instrucciones de la ficha para preparar los datos y abre el juego desde Ports.</li></ol><a class="button" href="#ports">Ver catálogo ' + icon('arrow') + '</a>'
   },
   info: {
     title: 'Acerca de Ports by Dani',
-    html: '<p>Ports y adaptadores para R36S y R36 Max, probados en dArkOSRE, dArkOSClone, dArkOSEN y ArkOSClone.</p><p>Consulta cada ficha para conocer los requisitos, los controles y el rendimiento del port.</p><a class="button" href="#inicio">Volver al inicio ' + icon('arrow') + '</a>'
+    html: '<p>Catálogo de Dani para portátiles Linux ARM. La compatibilidad con DavOS, dArkOS y ArkOSClone depende del modelo, el kernel y el controlador gráfico.</p><p>Consulta cada ficha para conocer los requisitos, los controles y el rendimiento del port.</p><a class="button" href="#inicio">Volver al inicio ' + icon('arrow') + '</a>'
   }
 };
 
@@ -76,7 +76,7 @@ function tags(project) {
     fps: project.estado === 'Próximamente' && !fps ? '' : '<span class="tag fps' + (fps ? '' : ' unmeasured') + '" title="' + escape(fpsContext) + '">' +
       icon('gauge') + escape(fpsLabel) + '</span>',
     status: project.estado ? '<span class="status ' + state.style + '">' + icon(state.icon) + escape(project.estado) + '</span>' : '',
-    version: project.version ? '<span class="version">' + icon('tag') + 'v' + escape(project.version) + '</span>' : ''
+    version: project.version ? '<span class="version">' + icon('tag') + escape(project.version) + '</span>' : ''
   };
 }
 
@@ -88,11 +88,11 @@ function card(project) {
   const badges = tags(project);
   const image = coverUrl(project);
   const open = ' data-project="' + escape(project.id) + '"';
-  const sample = project.ejemplo ? '<span class="sample">EJEMPLO</span>' : project.lanzamiento ? '<span class="sample release-badge">NUEVO LANZAMIENTO</span>' : '';
+  const sample = project.ejemplo ? '<span class="sample">EJEMPLO</span>' : project.lanzamiento ? '<span class="sample release-badge">NUEVO</span>' : '';
   const summary = project.resumen ? '<p class="card-summary">' + escape(project.resumen) + '</p>' : '';
   return '<article class="card" data-color="' + escape(project.color) + '">' +
     '<div class="cover' + (project.estado === 'Próximamente' ? ' upcoming' : '') + '">' +
-      sample + (image ? '<img src="' + escape(image) + '" alt="">' : icon(project.estado === 'Próximamente' ? 'clock' : 'game')) + '</div>' +
+      sample + (image ? '<img loading="lazy" src="' + escape(image) + '" alt="">' : icon(project.estado === 'Próximamente' ? 'clock' : 'game')) + '</div>' +
     '<div class="card-body"><h3><button type="button"' + open + '>' + escape(project.titulo) + '</button></h3>' +
     summary + '<div class="tags">' + badges.console + badges.engine + badges.fps + '</div>' +
     '<div class="card-meta">' + badges.version + badges.status +
@@ -103,7 +103,7 @@ function makeFilters() {
   const upcoming = section === 'proximamente';
   const filterProjects = PROYECTOS.filter(project => (project.estado === 'Próximamente') === upcoming);
   el('filters').innerHTML = groups.map(group => {
-    const defaults = upcoming && group.key === 'estado' ? [] : group.defaults;
+    const defaults = group.defaults.filter(v => filterProjects.some(p => [p[group.key]].flat().includes(v)));
     const values = new Set([...defaults, ...filterProjects.flatMap(project => project[group.key] || [])]);
     if (upcoming && group.key === 'motor' && !filterProjects.some(project => project.motor)) return '';
     return '<details open class="filter-group"><summary><span data-icon="' + group.icon + '"></span>' +
@@ -120,11 +120,11 @@ function renderCatalog() {
   const category = section === 'adaptadores' ? 'adaptador' : 'port';
   const upcoming = section === 'proximamente';
   const categoryProjects = PROYECTOS.filter(project =>
-    project.tipo === category && (project.estado === 'Próximamente') === upcoming &&
+    (['inicio','lanzamientos'].includes(section) || project.tipo === category) && (project.estado === 'Próximamente') === upcoming &&
     (section !== 'lanzamientos' || project.lanzamiento)
   );
   const results = categoryProjects.filter(project => {
-    const haystack = normalized([project.titulo, project.descripcion, project.motor, project.estado, ...project.consolas].join(' '));
+    const haystack = normalized([project.titulo, project.resumen, project.descripcion, project.motor, project.estado, ...project.consolas].join(' '));
     return query.every(word => haystack.includes(word)) && groups.every(group => {
       const selected = selections.getAll(group.key);
       const values = [project[group.key]].flat();
@@ -144,9 +144,9 @@ function renderCatalog() {
     }
   });
 
-  el('catalog-title').textContent = section === 'lanzamientos' ? 'Nuevos lanzamientos' : upcoming ? 'Próximamente' : category === 'port' ? 'Todos los ports' : 'Adaptadores';
+  el('catalog-title').textContent = section === 'inicio' ? 'Catálogo' : section === 'lanzamientos' ? 'Novedades' : upcoming ? 'Próximamente' : category === 'port' ? 'Todos los ports' : 'Adaptadores';
   el('catalog-intro').hidden = !upcoming && section !== 'lanzamientos';
-  el('catalog-intro').textContent = upcoming ? 'Ports anunciados para R36S y R36 Max.' : '20XX y 30XX ya disponibles. Corren muy bien y son 100 % jugables, según las pruebas reportadas por Dani.';
+  el('catalog-intro').textContent = upcoming ? 'Ports anunciados para R36S y R36 Max.' : 'Últimos ports y adaptadores publicados o actualizados.';
   el('result-count').textContent = results.length + (results.length === 1 ? ' proyecto' : ' proyectos') +
     (results.length && results.every(project => project.ejemplo) ? ' · Muestra' : '');
   el('cards').innerHTML = results.map(card).join('');
@@ -158,13 +158,12 @@ function renderCatalog() {
 }
 
 function renderPage() {
-  const wasUpcoming = section === 'proximamente';
   section = location.hash.slice(1);
   if (!['inicio', 'ports', 'lanzamientos', 'proximamente', 'adaptadores', 'tutoriales', 'actualizaciones', 'info'].includes(section)) section = 'inicio';
-  if (!el('filters').children.length || wasUpcoming !== (section === 'proximamente')) {
-    makeFilters();
-    el('search').value = '';
-  }
+  document.querySelector('.hero').hidden=section!=='inicio';
+  window.scrollTo(0,0);
+  makeFilters();
+  el('search').value = '';
   for (const link of document.querySelectorAll('[data-nav]')) {
     if (link.dataset.nav === section) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
@@ -179,7 +178,7 @@ function renderPage() {
       .sort((a, b) => b.fecha.localeCompare(a.fecha));
     el('page-body').innerHTML = updates.length
       ? '<ul>' + updates.map(project => '<li><time datetime="' + escape(project.fecha) + '">' +
-        escape(project.fecha) + '</time> · ' + escape(project.titulo) + ' ' + escape(project.version ? 'v' + project.version : '') + '</li>').join('') + '</ul>'
+        escape(project.fecha) + '</time> · ' + escape(project.titulo) + ' ' + escape(project.version ? project.version : '') + '</li>').join('') + '</ul>'
       : '<p>Las versiones de los proyectos publicados se mostrarán aquí.</p>';
   } else if (page) {
     el('page-title').textContent = page.title;
@@ -223,6 +222,7 @@ function detail(project) {
     (storeUrl ? '<a class="button secondary" href="' + escape(storeUrl) + '">' + (project.fangame ? 'Descargar fangame' : 'Tienda · ' + escape(project.nombreTienda)) + '</a>' : '') +
     (!download && !repo ? '<p>' + (project.ejemplo ? 'Esta ficha de ejemplo no tiene descarga.' : 'Los enlaces de este proyecto aún están pendientes.') + '</p>' : '');
   el('details').showModal();
+  el('details').scrollTop = 0;
 }
 
 document.querySelectorAll('[data-icon]').forEach(node => node.innerHTML = icon(node.dataset.icon));
@@ -238,7 +238,7 @@ el('empty-action').addEventListener('click', () => {
   el('search').focus();
 });
 el('cards').addEventListener('click', event => {
-  const button = event.target.closest('[data-project]');
+  const button = event.target.closest('[data-project]') || event.target.closest('.card')?.querySelector('[data-project]');
   if (button) detail(PROYECTOS.find(project => project.id === button.dataset.project));
 });
 el('details').addEventListener('click', event => {
@@ -255,14 +255,15 @@ function setFiltersOpen(open) {
   el('filter-toggle').setAttribute('aria-expanded', open);
   el('filter-body').hidden = !open;
 }
-const mobile = window.matchMedia('(max-width: 640px)');
+const mobile = window.matchMedia('(max-width: 850px)');
 setFiltersOpen(!mobile.matches);
 mobile.addEventListener('change', event => setFiltersOpen(!event.matches));
 el('filter-toggle').addEventListener('click', () => setFiltersOpen(el('filter-body').hidden));
 el('search-shortcut').addEventListener('click', () => {
   if (el('catalogo').hidden) {
-    location.hash = 'ports';
-    renderPage();
+    location.hash = 'inicio';
+    window.addEventListener('hashchange', () => el('search').focus(), {once:true});
   }
   el('search').focus();
 });
+

@@ -1,6 +1,259 @@
 // Cada proyecto es una ficha. Copia una entrada y cambia sus datos.
 const PROYECTOS = [
 {
+  "id": "bzzzt",
+  "titulo": "Bzzzt",
+  "version": "R2",
+  "resumen": "Windows x64 · Unity 2021.3.34f1",
+  "tipo": "adaptador",
+  "esAdaptador": true,
+  "estado": "Disponible",
+  "lanzamiento": true,
+  "fecha": "2026-12-28",
+  "imagen": "assets/dani-bzzzt.webp",
+  "creditoImagen": "Dani · R36S Port",
+  "consolas": [
+    "R36S",
+    "R36S Max"
+  ],
+  "motor": "Unity",
+  "repositorio": "https://github.com/Riosporteador124/bzzzt-r36s",
+  "descarga": "https://github.com/Riosporteador124/bzzzt-r36s/releases/download/r36s-2026-12-28/bzzzt-r36s.zip",
+  "tienda": "https://store.steampowered.com/app/1293170/",
+  "nombreTienda": "Steam",
+  "descripcion": "Windows x64 · Unity 2021.3.34f1. Necesitas los datos originales de tu copia de Windows. Guarda los originales fuera de gamedata. El preparador borra los archivos usados tras verificar la instalación.",
+  "detalles": [
+    {
+      "titulo": "Instalación",
+      "numerado": true,
+      "puntos": [
+        "Extrae el ZIP en ports/ y deja el lanzador junto a bzzzt/.",
+        "En bzzzt/gamedata/ coloca Bzzzt_Data y MonoBleedingEdge/etc. Deja 2 GiB libres adicionales.",
+        "Abre el juego desde Ports o usa Preparar en Windows.cmd. Consulta el repositorio para preparar sin conexión."
+      ]
+    },
+    {
+      "titulo": "Controles y partidas",
+      "puntos": [
+        "Cruceta o stick izquierdo para moverte. Start pausa la partida.",
+        "R3 alterna los FPS. Guarda antes de salir con Select + Start.",
+        "Al actualizar conserva bzzzt/saves/state/external/."
+      ]
+    }
+  ],
+  "nota": "Revisa los requisitos de tu consola y firmware en el repositorio antes de instalar."
+},
+{
+  "id": "maiden-cops",
+  "titulo": "Maiden Cops",
+  "version": "v2.1",
+  "resumen": "Windows 1.2.2 · Unity 2020.3.48f1",
+  "tipo": "adaptador",
+  "esAdaptador": true,
+  "estado": "Disponible",
+  "lanzamiento": true,
+  "fecha": "2026-12-28",
+  "imagen": "assets/dani-maiden-cops.webp",
+  "creditoImagen": "Dani · R36S Port",
+  "consolas": [
+    "R36S",
+    "R36S Max"
+  ],
+  "motor": "Unity",
+  "repositorio": "https://github.com/Riosporteador124/maiden-cops-r36s",
+  "descarga": "https://github.com/Riosporteador124/maiden-cops-r36s/releases/download/r36s-2026-12-28/maiden-cops-r36s.zip",
+  "tienda": "https://store.steampowered.com/app/2012670/",
+  "nombreTienda": "Steam",
+  "fps": {
+    "etiqueta": "55–60 FPS",
+    "contexto": "Combate en Maiden Main Street durante 32 segundos en R36S Max."
+  },
+  "descripcion": "Windows 1.2.2 · Unity 2020.3.48f1. Necesitas los datos originales de tu copia de Windows. Guarda los originales fuera de gamedata. El preparador borra los archivos usados tras verificar la instalación.",
+  "detalles": [
+    {
+      "titulo": "Instalación",
+      "numerado": true,
+      "puntos": [
+        "Extrae el ZIP en ports/ y deja el lanzador junto a maidencops-pc/.",
+        "En maidencops-pc/gamedata/ coloca Maiden Cops_Data y MonoBleedingEdge/etc. Reserva 3,5 GiB adicionales.",
+        "Abre el juego desde Ports o usa Preparar en Windows.cmd. Consulta el repositorio para preparar sin conexión."
+      ]
+    },
+    {
+      "titulo": "Controles y partidas",
+      "puntos": [
+        "Cruceta y stick izquierdo para moverte y navegar. Las diagonales se normalizan.",
+        "R3 alterna los FPS. Guarda antes de salir con Select + Start.",
+        "Al actualizar conserva maidencops-pc/saves/."
+      ]
+    },
+    {
+      "titulo": "Rendimiento",
+      "puntos": [
+        "55–60 FPS · Combate en Maiden Main Street durante 32 segundos en R36S Max."
+      ]
+    }
+  ],
+  "nota": "Revisa los requisitos de tu consola y firmware en el repositorio antes de instalar."
+},
+{
+  "id": "max-payne-2",
+  "titulo": "Max Payne 2",
+  "version": "5f",
+  "resumen": "Windows x86 · Edición española",
+  "tipo": "adaptador",
+  "esAdaptador": true,
+  "estado": "Disponible",
+  "lanzamiento": true,
+  "fecha": "2026-12-27",
+  "imagen": "assets/dani-max-payne-2.webp",
+  "creditoImagen": "Dani · R36S Port",
+  "consolas": [
+    "R36S Max"
+  ],
+  "motor": "Otros",
+  "repositorio": "https://github.com/Riosporteador124/max-payne-2-r36s",
+  "descarga": "https://github.com/Riosporteador124/max-payne-2-r36s/releases/download/r36s-2026-12-27/max-payne-2-r36s.zip",
+  "tienda": "https://store.steampowered.com/app/12150/",
+  "nombreTienda": "Steam",
+  "fps": {
+    "etiqueta": "38 FPS",
+    "contexto": "Combate de 11 segundos en R36S Max. El prólogo alcanzó 59,59 FPS."
+  },
+  "descripcion": "Windows x86 · Edición española. La edición de Steam no garantiza los archivos en español que exige 5f. Comprueba MP2_Spanish.ras antes de comprar.",
+  "detalles": [
+    {
+      "titulo": "Instalación",
+      "numerado": true,
+      "puntos": [
+        "Extrae el ZIP en ports/ y deja el lanzador junto a maxpayne2/.",
+        "En maxpayne2/gamedata/ coloca el contenido de la instalación española con MaxPayne2.exe, las DLL, e2driver, movies y los ocho MP2_*.ras.",
+        "Abre el juego desde Ports para verificar los archivos de PC. Requiere ARM64 y GLES 3."
+      ]
+    },
+    {
+      "titulo": "Controles y partidas",
+      "puntos": [
+        "Stick izquierdo para moverte, derecho para la cámara y R2 para disparar. Start abre el menú.",
+        "R3 alterna los FPS. Guarda antes de salir con Select + Start.",
+        "Al actualizar conserva maxpayne2/gamedata/."
+      ]
+    },
+    {
+      "titulo": "Rendimiento",
+      "puntos": [
+        "38 FPS · Combate de 11 segundos en R36S Max. El prólogo alcanzó 59,59 FPS."
+      ]
+    }
+  ],
+  "nota": "Revisa los requisitos de tu consola y firmware en el repositorio antes de instalar."
+},
+{
+  "id": "momodora-moonlit-farewell",
+  "titulo": "Momodora: Moonlit Farewell",
+  "version": "R9",
+  "resumen": "Windows x64 · Compilación 17222096",
+  "tipo": "adaptador",
+  "esAdaptador": true,
+  "estado": "Disponible",
+  "lanzamiento": true,
+  "fecha": "2026-12-27",
+  "imagen": "assets/dani-momodora-moonlit-farewell.webp",
+  "creditoImagen": "Dani · R36S Port",
+  "consolas": [
+    "R36S Max"
+  ],
+  "motor": "Unity",
+  "repositorio": "https://github.com/Riosporteador124/momodora-moonlit-farewell-r36s",
+  "descarga": "https://github.com/Riosporteador124/momodora-moonlit-farewell-r36s/releases/download/r36s-2026-12-27/momodora-moonlit-farewell-r36s.zip",
+  "tienda": "https://store.steampowered.com/app/1747760/",
+  "nombreTienda": "Steam",
+  "fps": {
+    "etiqueta": "35 FPS",
+    "contexto": "Dos recorridos de 75 segundos en Well01 en R36S Max."
+  },
+  "descripcion": "Windows x64 · Compilación 17222096. Necesitas los datos originales de tu copia de Windows. ",
+  "detalles": [
+    {
+      "titulo": "Instalación",
+      "numerado": true,
+      "puntos": [
+        "Extrae el ZIP en ports/ y deja el lanzador junto a momodoramf/.",
+        "En momodoramf/gamedata/ coloca MomodoraMoonlitFarewell_Data y MonoBleedingEdge. Reserva 6 GiB adicionales.",
+        "Abre el juego desde Ports o usa Preparar en Windows.cmd. Consulta el repositorio para preparar sin conexión."
+      ]
+    },
+    {
+      "titulo": "Controles y partidas",
+      "puntos": [
+        "Botón inferior para saltar, derecho para esquivar, izquierdo para atacar y superior para usar objetos. R1 dispara y R2 permite correr.",
+        "R3 alterna los FPS. Guarda antes de salir con Select + Start.",
+        "Al actualizar conserva momodoramf/saves/."
+      ]
+    },
+    {
+      "titulo": "Rendimiento",
+      "puntos": [
+        "35 FPS · Dos recorridos de 75 segundos en Well01 en R36S Max."
+      ]
+    }
+  ],
+  "nota": "Revisa los requisitos de tu consola y firmware en el repositorio antes de instalar."
+},
+{
+  "id": "neon-abyss",
+  "titulo": "Neon Abyss",
+  "version": "R7",
+  "resumen": "Windows x64 · Versión 1.5.3.1",
+  "tipo": "adaptador",
+  "esAdaptador": true,
+  "estado": "En pruebas",
+  "lanzamiento": true,
+  "fecha": "2026-12-27",
+  "imagen": "assets/dani-neon-abyss.webp",
+  "creditoImagen": "Dani · R36S Port",
+  "consolas": [
+    "R36S",
+    "R36S Max"
+  ],
+  "motor": "Unity",
+  "repositorio": "https://github.com/Riosporteador124/neon-abyss-r36s",
+  "descarga": "https://github.com/Riosporteador124/neon-abyss-r36s/releases/download/r36s-2026-12-27/neon-abyss-r36s.zip",
+  "tienda": "https://store.steampowered.com/app/788100/",
+  "nombreTienda": "Steam",
+  "fps": {
+    "etiqueta": "26–33 FPS",
+    "contexto": "Medianas de 25,55 FPS en el nivel 2 y 33,37 en el bar en R36S Max."
+  },
+  "descripcion": "Windows x64 · Versión 1.5.3.1. Versión experimental. Se han observado picos de memoria y cortes de audio.",
+  "detalles": [
+    {
+      "titulo": "Instalación",
+      "numerado": true,
+      "puntos": [
+        "Extrae el ZIP en ports/ y deja el lanzador junto a neonabyss/.",
+        "En neonabyss/gamedata/ coloca NeonAbyss_Data y MonoBleedingEdge. Reserva 5 GiB adicionales.",
+        "Abre el juego desde Ports o usa Preparar en Windows.cmd. Consulta el repositorio para preparar sin conexión."
+      ]
+    },
+    {
+      "titulo": "Controles y partidas",
+      "puntos": [
+        "Stick derecho para apuntar y disparar. R2 conserva la última dirección. L1 salta y R1 activa la habilidad.",
+        "R3 alterna los FPS. Guarda antes de salir con Select + Start.",
+        "Al actualizar conserva neonabyss/game/SavesDir/ y saves/."
+      ]
+    },
+    {
+      "titulo": "Rendimiento",
+      "puntos": [
+        "26–33 FPS · Medianas de 25,55 FPS en el nivel 2 y 33,37 en el bar en R36S Max."
+      ]
+    }
+  ],
+  "nota": "Revisa los requisitos de tu consola y firmware en el repositorio antes de instalar."
+},
+{
   "id": "super-alloy-crush",
   "titulo": "Super Alloy Crush",
   "tituloDetalle": "Super Alloy Crush · R36S",
@@ -131,9 +384,9 @@ const PROYECTOS = [
     "R36S"
   ],
   "motor": "Unity",
-  "fecha": "2026-12-23",
+  "fecha": "2026-12-28",
   "ejemplo": false,
-  "descripcion": "Probado por Dani en dArkOSRE, dArkOSClone, dArkOSEN y ArkOSClone. Necesitas tu copia original de PC. Guarda los originales en tu PC. Tras verificar la instalación, la consola elimina los archivos usados de gamedata. Conserva wildgunsreload/game/data/ para proteger tus partidas.",
+  "descripcion": "Paquete v4 a pantalla completa. PortCompat contempla DavOS. Respalda tus originales antes de preparar en Windows o consola. Tras verificar la instalación se eliminan los archivos utilizados de gamedata. Conserva game/data/ al actualizar.",
   "detalles": [
     {
       "titulo": "Versión requerida",
@@ -148,7 +401,8 @@ const PROYECTOS = [
         "Extrae wild-guns-reloaded-r36s.zip en ports/ de la microSD. Deja Wild Guns Reloaded.sh junto a wildgunsreload/.",
         "En ports/wildgunsreload/gamedata/ coloca los datos de tu copia original. Copia una sola carpeta WildGunsReloaded_Data o un ZIP, RAR o 7Z que la contenga.",
         "Reserva 1,2 GB adicionales. Conecta la consola a Internet para obtener los módulos oficiales de Unity durante el primer inicio.",
-        "Abre Ports → Wild Guns Reloaded y espera a que termine la preparación. Si la cancelas, abre el port de nuevo para continuar."
+        "Abre Ports → Wild Guns Reloaded y espera a que termine la preparación. Si la cancelas, abre el port de nuevo para continuar.",
+        "En PC puedes usar Preparar en Windows.cmd. Guarda tus originales fuera de gamedata tanto en Windows como en consola."
       ]
     },
     {
@@ -228,11 +482,12 @@ const PROYECTOS = [
     "contexto": "En las pruebas de la revisión v4 previas al ajuste de pantalla completa, Carson City 1-1 registró 55,2 FPS y el primer jefe 56,8 FPS."
   },
   "nota": "El ZIP del adaptador no incluye el juego.",
-  "descarga": "https://github.com/Riosporteador124/wild-guns-reloaded-r36s/releases/download/r36s-2026-12-23/wild-guns-reloaded-r36s.zip",
+  "descarga": "https://github.com/Riosporteador124/wild-guns-reloaded-r36s/releases/download/r36s-2026-12-28/wild-guns-reloaded-r36s.zip",
   "repositorio": "https://github.com/Riosporteador124/wild-guns-reloaded-r36s",
   "tienda": "https://store.steampowered.com/app/585910/Wild_Guns_Reloaded/",
   "nombreTienda": "Steam",
-  "esAdaptador": true
+  "esAdaptador": true,
+  "version": "v4"
 },
 {
   "id": "iron-meat",
@@ -1076,54 +1331,62 @@ const PROYECTOS = [
     "repositorio": ""
   },
   {
-    "id": "fifa-14-android",
-    "titulo": "FIFA 14 Android · FC26 opcional",
-    "color": "cyan",
-    "tipo": "port",
-    "estado": "Jugable",
-    "imagen": "assets/proximamente-fifa-14-android.webp",
-    "creditoImagen": "Captura de FIFA 14 Android · Uptodown",
-    "consolas": [
-      "R36S",
-      "R36 Max"
-    ],
-    "fecha": "2026-11-10",
-    "descripcion": "Port de FIFA 14 Android con imagen 4:3, controles físicos y soporte de mods de datos como FC26. El motor ARM32 requiere ejecución y gráficos armhf en el firmware.",
-    "tituloDetalle": "FIFA 14 Android · FC26 opcional — Port por Dani",
-    "motor": "Otros",
-    "ejemplo": false,
-    "detalles": [
-      {
-        "titulo": "Instalación",
-        "numerado": true,
-        "puntos": [
-          "Extrae FIFA 14.sh y la carpeta fifa14 juntos en ports de la microSD.",
-          "Coloca el APK completo Android FIFA 14 1.3.6 (136), paquete com.ea.game.fifa14_row, en fifa14/gamedata/. Esta edición incluye el OBB base y el motor ARMv7 dentro del APK. Consulta VERSION REQUERIDA.txt para comprobar el archivo compatible.",
-          "Abre FIFA 14 desde Ports. La primera apertura extrae el motor y los datos incluidos en el APK. Las siguientes reutilizan la instalación."
-        ]
-      },
-      {
-        "titulo": "Controles y partidas",
-        "puntos": [
-          "R3 muestra u oculta los FPS. El contador empieza oculto.",
-          "L3 alterna cursor y mando. SELECT + R1 muestra u oculta el cursor SDL opcional.",
-          "SELECT + START cancela la preparación o sale del juego. Vuelve a abrir el port para continuar la preparación.",
-          "Guarda antes de salir y conserva userdata al actualizar."
-        ]
-      },
-      {
-        "titulo": "Mod opcional FC26 u otro mod compatible",
-        "puntos": [
-          "Coloca un OBB main.136.com.ea.game.fifa14_row.obb compatible con el motor 1.3.6 en fifa14/gamedata/mod/. También sirve un APK o ZIP del mod que contenga ese OBB.",
-          "Al abrir desde Ports se instalan los datos del mod. La compatibilidad depende de la edición concreta del mod.",
-          "Para volver a la base, retira el paquete de gamedata/mod/ y conserva el APK base en gamedata/. La siguiente preparación restaura los datos base."
-        ]
-      }
-    ],
-    "nota": "El ZIP incluye el port. Aporta los archivos originales de la edición compatible.",
-    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-11-10-actualizacion/FIFA14_FC26_ADAPTADOR_DANI.zip",
-    "repositorio": ""
-  },
+  "id": "fifa-14-android",
+  "titulo": "FIFA 14",
+  "color": "cyan",
+  "tipo": "adaptador",
+  "estado": "Disponible",
+  "imagen": "assets/dani-fifa-14.webp",
+  "creditoImagen": "Dani · R36S Port",
+  "consolas": [
+    "R36S",
+    "R36 Max"
+  ],
+  "fecha": "2026-12-27",
+  "descripcion": "Necesitas el APK completo con OBB integrado. Guarda una copia aparte. Tras verificar la instalación se borran los archivos utilizados de gamedata.",
+  "tituloDetalle": "FIFA 14 · Android",
+  "motor": "Otros",
+  "ejemplo": false,
+  "detalles": [
+    {
+      "titulo": "Instalación",
+      "numerado": true,
+      "puntos": [
+        "Extrae FIFA 14.sh y la carpeta fifa14 juntos en ports de la microSD.",
+        "Coloca el APK completo Android FIFA 14 1.3.6 (136), paquete com.ea.game.fifa14_row, en fifa14/gamedata/. Esta edición incluye el OBB base y el motor ARMv7 dentro del APK. Consulta VERSION REQUERIDA.txt para comprobar el archivo compatible.",
+        "Abre FIFA 14 desde Ports. La primera apertura extrae el motor y los datos incluidos en el APK. Las siguientes reutilizan la instalación."
+      ]
+    },
+    {
+      "titulo": "Controles y partidas",
+      "puntos": [
+        "R3 muestra u oculta los FPS. El contador empieza oculto.",
+        "A pasa, B dispara, X o L1 da un pase al hueco, Y o R1 esprinta. En penales y tiros libres mantén B, apunta y suelta B. L3 activa el cursor en los menús.",
+        "SELECT + START cancela la preparación o sale del juego. Vuelve a abrir el port para continuar la preparación.",
+        "Conserva userdata, home y saves si existen."
+      ]
+    },
+    {
+      "titulo": "Mod opcional FC26 u otro mod compatible",
+      "puntos": [
+        "Coloca un OBB main.136.com.ea.game.fifa14_row.obb compatible con el motor 1.3.6 en fifa14/gamedata/mod/. También sirve un APK o ZIP del mod que contenga ese OBB.",
+        "Al abrir desde Ports se instalan los datos del mod. La compatibilidad depende de la edición concreta del mod.",
+        "Para volver a la base, retira el paquete de gamedata/mod/ y conserva el APK base en gamedata/. La siguiente preparación restaura los datos base."
+      ]
+    }
+  ],
+  "nota": "El ZIP incluye el port. Aporta los archivos originales de la edición compatible.",
+  "descarga": "https://github.com/Riosporteador124/fifa-14-r36s/releases/download/r36s-2026-12-27/fifa-14-r36s.zip",
+  "repositorio": "https://github.com/Riosporteador124/fifa-14-r36s",
+  "lanzamiento": true,
+  "esAdaptador": true,
+  "version": "v2.3",
+  "resumen": "Android 1.3.6 · ARMv7 · Mod FC26 opcional",
+  "fps": {
+    "etiqueta": "29–30 FPS",
+    "contexto": "Partido rápido y penales en R36S Max."
+  }
+},
   {
     "id": "inmost",
     "titulo": "INMOST",
@@ -2284,3 +2547,4 @@ const PROYECTOS = [
     descripcion: 'Port anunciado para R36S y R36 Max. La fecha de publicación está por anunciar.'
   }))
 ];
+

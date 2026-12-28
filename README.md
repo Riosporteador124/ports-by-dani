@@ -1,44 +1,50 @@
-# Ports by Dani
+<h1 align="center">Ports by Dani</h1>
 
-Catálogo estático de ports y adaptadores para R36S, R36 Max y Linux ARM. Abre `index.html` en tu navegador para probarlo. El sitio no necesita instalar paquetes.
+<p align="center"><strong>Ports y adaptadores para R36S, R36S Max y otras portátiles Linux ARM</strong></p>
 
-## Publicar en GitHub Pages
+<p align="center">
+  <a href="https://riosporteador124.github.io/ports-by-dani/"><img src="assets/abrir.svg" alt="Abrir el catálogo de Ports by Dani" width="270"></a>
+</p>
 
-1. Crea un repositorio público llamado `ports-by-dani` en tu cuenta de GitHub.
-2. Descomprime el ZIP y sube los archivos a la raíz del repositorio en la rama `main`. Mantén la carpeta `assets/` y el archivo `.nojekyll`.
-3. Abre **Settings → Pages**. En **Source**, elige **Deploy from a branch**. Selecciona **main** y **/(root)** y pulsa **Save**.
-4. Cuando termine el despliegue, encontrarás el enlace en **Settings → Pages**.
+<p align="center">
+  <a href="https://riosporteador124.github.io/ports-by-dani/">Explorar catálogo</a> ·
+  <a href="https://riosporteador124.github.io/ports-by-dani/#lanzamientos">Novedades</a> ·
+  <a href="https://riosporteador124.github.io/ports-by-dani/#tutoriales">Cómo instalar</a> ·
+  <a href="https://github.com/Riosporteador124/ports-by-dani/issues">Soporte</a>
+</p>
 
-Consulta la [guía de publicación de GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
+<p align="center">
+  <a href="https://github.com/Riosporteador124/bzzzt-r36s"><img src="assets/dani-bzzzt.webp" width="48%" alt="Bzzzt R2"></a>
+  <a href="https://github.com/Riosporteador124/maiden-cops-r36s"><img src="assets/dani-maiden-cops.webp" width="48%" alt="Maiden Cops v2.1"></a>
+</p>
 
-## Añadir tus proyectos
+## Novedades
 
-Edita `proyectos.js`. Las siete entradas con `ejemplo: true` sirven para ver el diseño. Reemplázalas por las tuyas o bórralas cuando quieras. Copia una ficha y usa un `id` distinto para cada proyecto.
+| Juego | Versión | Archivos de tu copia |
+|---|---|---|
+| [Bzzzt](https://github.com/Riosporteador124/bzzzt-r36s) | R2 | Windows x64 · Unity 2021.3.34f1 |
+| [Maiden Cops](https://github.com/Riosporteador124/maiden-cops-r36s) | v2.1 | Windows 1.2.2 |
+| [Wild Guns Reloaded](https://github.com/Riosporteador124/wild-guns-reloaded-r36s) | v4 · Pantalla completa | Windows x86 · Unity 5.5.0f3 |
+| [FIFA 14](https://github.com/Riosporteador124/fifa-14-r36s) | v2.3 | APK completo de Android 1.3.6 (136) |
+| [Max Payne 2](https://github.com/Riosporteador124/max-payne-2-r36s) | 5f | Windows x86 · Edición española |
+| [Momodora: Moonlit Farewell](https://github.com/Riosporteador124/momodora-moonlit-farewell-r36s) | R9 | Windows x64 · Compilación 17222096 |
+| [Neon Abyss](https://github.com/Riosporteador124/neon-abyss-r36s) | R7 · En pruebas | Windows x64 · Versión 1.5.3.1 |
 
-```js
-{
-  id: 'mi-port',
-  titulo: 'Mi port',
-  tipo: 'port',
-  imagen: 'assets/mi-port.webp',
-  consolas: ['R36S', 'Linux ARM'],
-  motor: 'Godot',
-  version: '1.0.0',
-  estado: 'Disponible',
-  fecha: '2026-11-07',
-  color: 'cyan',
-  ejemplo: false,
-  descripcion: 'Describe el port, sus requisitos y cómo instalarlo.',
-  descarga: '',
-  repositorio: ''
-},
-```
+## Cómo instalar
 
-- Usa `tipo: 'adaptador'` para mostrarlo en **Adaptadores**.
-- Guarda la portada en `assets/` y pon su ruta en `imagen`. Puedes dejar `imagen` vacía.
-- Pega en `descarga` el enlace directo al archivo en GitHub Releases. También puedes usar una ruta local como `descargas/mi-port.zip` si subes el archivo con el sitio.
-- En `repositorio`, pega la URL del código o de las instrucciones del proyecto. Los campos de enlace vacíos se ocultan.
-- Usa `YYYY-MM-DD` en `fecha` para ordenar el catálogo y mostrar la ficha en **Actualizaciones**.
-- Los estados previstos son `Disponible`, `En pruebas` y `En desarrollo`. Los colores de borde son `cyan`, `pink`, `violet` y `gold`.
+1. [Abre el catálogo](https://riosporteador124.github.io/ports-by-dani/) y busca el juego. Comprueba la edición, el modelo de consola y los requisitos de la ficha.
+2. Descarga el ZIP de la ficha y extrae el lanzador `.sh` y la carpeta del juego juntos en `ports/`.
+3. Si la ficha requiere datos originales, copia los archivos indicados en `gamedata/`. Abre el juego desde Ports.
 
-Cada cambio publicado en `main` actualiza GitHub Pages. El catálogo guarda las fichas en el repositorio.
+> **Conserva tus originales fuera de la tarjeta y respalda las partidas.** Algunos preparadores eliminan las copias que usaron de `gamedata/` al completar la verificación.
+
+## Soporte
+
+Al [informar de un problema](https://github.com/Riosporteador124/ports-by-dani/issues), indica juego, revisión, consola, firmware y pasos para reproducirlo. Adjunta solo el registro relevante y elimina los datos personales.
+
+<details>
+<summary>Mantenimiento del catálogo</summary>
+
+El sitio se publica desde la raíz de `main` con GitHub Pages. Edita [proyectos.js](proyectos.js) y añade la portada en [assets/](assets/). Usa un identificador único, la fecha de publicación y los enlaces a la revisión correspondiente. Marca las novedades con `lanzamiento: true`. Abre [index.html](index.html) localmente para probar los cambios.
+
+</details>
