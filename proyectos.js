@@ -1,5 +1,105 @@
 const PROYECTOS = [
   {
+    "id": "bat-boy",
+    "titulo": "Bat Boy",
+    "color": "gold",
+    "consolas": [
+      "R36S",
+      "R36 Max"
+    ],
+    "imagen": "assets/juegos/bat-boy.jpg",
+    "fuenteImagen": "https://www.nintendo.com/us/store/products/bat-boy-switch/",
+    "creditoImagen": "Arte del juego · Nintendo",
+    "motor": "",
+    "resumen": "Edición base v0",
+    "descripcion": "Port para Linux ARM64 con preparación reanudable desde Ports. Utiliza los controladores gráficos del sistema.",
+    "detalles": [
+      {
+        "titulo": "Instalación",
+        "numerado": true,
+        "puntos": [
+          "Requiere Linux ARM64 con glibc 2.27 o posterior, SDL2, EGL/GLES y ALSA.",
+          "Extrae Bat Boy.sh y la carpeta batboy/ juntos en ports/ de la microSD.",
+          "Copia el NSP base de tu edición de Switch (01008A7018472000) en batboy/gamedata/. Consulta los requisitos del ZIP y mantén en privado los archivos de tu consola.",
+          "Abre Bat Boy desde Ports y espera a que finalice la preparación."
+        ]
+      },
+      {
+        "titulo": "Controles y partidas",
+        "puntos": [
+          "R3 muestra u oculta los FPS. El contador empieza oculto.",
+          "Select + Start sale del juego.",
+          "Conserva batboy/saves/ al actualizar.",
+          "Select + Start también permite cancelar la preparación. Al volver a abrir, se reanuda desde el último bloque completado."
+        ]
+      }
+    ],
+    "nota": "Guarda una copia del juego fuera de la microSD. Tras verificar la instalación, el preparador retira de gamedata los originales utilizados.",
+    "repositorio": "",
+    "fps": {
+      "promedio": 58,
+      "estimado": true
+    },
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/bat-boy-2026-12-28",
+    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/bat-boy-2026-12-28/bat-boy.zip",
+    "fecha": "2026-12-28",
+    "lanzamiento": true,
+    "estado": "Disponible",
+    "tipo": "port",
+    "origen": "Switch",
+    "version": ""
+  },
+  {
+    "id": "blasphemous-2",
+    "titulo": "Blasphemous 2",
+    "color": "gold",
+    "consolas": [
+      "R36S",
+      "R36 Max"
+    ],
+    "imagen": "assets/juegos/blasphemous-2.jpg",
+    "fuenteImagen": "https://www.nintendo.com/us/store/products/blasphemous-2-switch/",
+    "creditoImagen": "Arte del juego · Nintendo",
+    "motor": "Unity",
+    "resumen": "Edición base 1.0.0",
+    "descripcion": "La revisión R15h4 corrige el parpadeo del arranque y la respuesta de los enemigos. El texto y el audio se configuran por separado en Opciones → Juego.",
+    "detalles": [
+      {
+        "titulo": "Instalación",
+        "numerado": true,
+        "puntos": [
+          "Reserva unos 4 GiB libres en la microSD para la primera preparación.",
+          "Extrae Blasphemous 2.sh y la carpeta blasphemous2/ juntos en ports/ de la microSD.",
+          "Copia el NSP base de tu edición de Switch (010040801A4C8000) en blasphemous2/gamedata/. Consulta los requisitos del ZIP y mantén en privado los archivos de tu consola.",
+          "Abre Blasphemous 2 desde Ports y espera a que finalice la preparación."
+        ]
+      },
+      {
+        "titulo": "Controles y partidas",
+        "puntos": [
+          "R3 muestra u oculta los FPS. El contador empieza oculto.",
+          "Select + Start sale del juego.",
+          "Conserva blasphemous2/saves/ al actualizar.",
+          "Si el arranque falla, revisa blasphemous2/log.txt antes de volver a abrir el port."
+        ]
+      }
+    ],
+    "nota": "Guarda una copia del juego fuera de la microSD. Tras verificar la instalación, el preparador retira de gamedata los originales utilizados.",
+    "repositorio": "",
+    "fps": {
+      "promedio": 36,
+      "estimado": true
+    },
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/blasphemous-2-2026-12-28",
+    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/blasphemous-2-2026-12-28/blasphemous-2.zip",
+    "fecha": "2026-12-28",
+    "lanzamiento": true,
+    "estado": "Disponible",
+    "tipo": "port",
+    "origen": "Switch",
+    "version": "R15h4"
+  },
+  {
     "id": "advent-neon",
     "titulo": "Advent Neon",
     "color": "gold",
