@@ -20,23 +20,12 @@
 
 ## Novedades
 
-[11 adaptadores · 28 de diciembre](https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-12-28) · [Verificar SHA-256](checksums/ports-2026-12-28.txt)
+[Releases de Android · 28 de diciembre](https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-12-28) · [Verificar SHA-256](checksums/ports-2026-12-28.txt)
 
 Sistemas compatibles según Dani · dArkOSClone, ArkOSClone, dArkOSRE, dArkOSEN y DavOS.
 
 | Juego | Versión | Archivos de tu copia |
 |---|---|---|
-| [Oddmar](https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-12-28/ODDMAR_ADAPTADOR_DANI.zip) | 0.111 (265) | Android · APK |
-| [ParahCuy](https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-12-28/PARAHCUY_DANI.zip) | 1.3.2 | Android · APK |
-| [PvZ Fusion](https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-12-28/PVZ_FUSION_ADAPTADOR_DANI.zip) | 4.1 Español v2 | Android · APK |
-| [Runic Curse](https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-12-28/RUNIC_CURSE_DANI.zip) | 1.21 | Android · APK |
-| [Sparklite](https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-12-28/SPARKLITE_ADAPTADOR_DANI.zip) | 1.8.356 | Android · APK |
-| [Super Mario 2D World DX](https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-12-28/SUPER_MARIO_2D_WORLD_DX_ADAPTADOR_DANI.zip) | Hotfix 1.5 · Gama Baja-Media | Android · APK |
-| [Sword of Xolan](https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-12-28/SWORD_OF_XOLAN_ADAPTADOR_DANI.zip) | 1.0.24 | Android · APK |
-| [Teslagrad](https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-12-28/TESLAGRAD_DANI.zip) | 2.2 + OBB main.96 | Android · APK + OBB |
-| [Turnip Boy Commits Tax Evasion](https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-12-28/TURNIP_BOY_ADAPTADOR_DANI.zip) | 1.1.27 (133) | Android · APK |
-| [Vohenn](https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-12-28/VOHENN_ADAPTADOR_DANI.zip) | 1.0.6 | Android · APK |
-| [Wonder Boy: The Dragon’s Trap](https://github.com/Riosporteador124/ports-by-dani/releases/download/ports-2026-12-28/WONDER_BOY_ADAPTADOR_DANI-ACTUALIZADO.zip) | 1.1.0 (105) + OBB main.103 | Android · APK + OBB |
 | [Bzzzt](https://github.com/Riosporteador124/bzzzt-r36s) | R2 | Windows x64 · Unity 2021.3.34f1 |
 | [Maiden Cops](https://github.com/Riosporteador124/maiden-cops-r36s) | v2.1 | Windows 1.2.2 |
 | [Wild Guns Reloaded](https://github.com/Riosporteador124/wild-guns-reloaded-r36s) | v4 · Pantalla completa | Windows x86 · Unity 5.5.0f3 |
@@ -49,7 +38,7 @@ Sistemas compatibles según Dani · dArkOSClone, ArkOSClone, dArkOSRE, dArkOSEN 
 
 1. [Abre el catálogo](https://riosporteador124.github.io/ports-by-dani/) y busca el juego. Comprueba la edición, el modelo de consola y los requisitos de la ficha.
 2. Descarga el ZIP de la ficha y extrae el lanzador `.sh` y la carpeta del juego juntos en `ports/`.
-3. Si la ficha requiere datos originales, copia los archivos indicados en `gamedata/`. Abre el juego desde Ports.
+3. Copia los datos de tu juego en la carpeta indicada en la ficha. Abre el juego desde Ports.
 
 > **Conserva tus originales fuera de la tarjeta y respalda las partidas.** Algunos preparadores eliminan las copias que usaron de `gamedata/` al completar la verificación.
 
