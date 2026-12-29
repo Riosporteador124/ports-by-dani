@@ -47,11 +47,21 @@ const states = {
   'Próximamente': { style: 'upcoming', icon: 'clock' },
   'En desarrollo': { style: 'dev', icon: 'tool' }
 };
+const windowsAnswer = `<p>El preparador de datos de Windows es una herramienta que viene con algunos ports. Comprueba y organiza los archivos de tu copia del juego en tu PC antes de pasarlos a la microSD.</p>
+    <p>Puede detectar archivos que faltan o versiones incorrectas y ahorrar tiempo en el primer arranque de la consola.</p>
+    <p><strong>¿Es obligatorio?</strong> Si el port admite preparación automática en la consola, puedes prescindir del PC y abrir el juego directamente desde Ports.</p>`;
+
 const pages = {
   tutoriales: {
     title: '¿Qué necesitas para instalar un port?',
     html: `<p>Descarga el ZIP del port y reúne los archivos de tu propia copia del juego. Comprueba en la ficha el modelo de consola, la versión del juego y el espacio libre necesario.</p>
-    <a class="how-link" href="#preparador">¿Qué es el preparador de datos de Windows? ${icon('arrow')}</a>
+    <section class="windows-answer">
+      <h3>¿Qué es el preparador de datos de Windows?</h3>
+      ${windowsAnswer}
+      <p>Cuando termine la preparación en Windows, copia la carpeta preparada y el lanzador <code>.sh</code> en <code>ports/</code> de tu microSD.</p>
+      <a class="how-link" href="#preparador">Cómo usarlo paso a paso ${icon('arrow')}</a>
+    </section>
+    <h3>Archivos necesarios por plataforma</h3>
     <div class="requirements-grid">
       <section><h3>Switch</h3><strong>NSP base + prod.keys</strong><p>Coloca el NSP de la edición compatible y el archivo <code>prod.keys</code> de tu propia Switch en la carpeta <code>gamedata/</code> del port. Una actualización o un DLC por sí solos no sirven. Mantén tus claves en privado.</p></section>
       <section><h3>Android</h3><strong>APK de la versión indicada</strong><p>Revisa la arquitectura (ARMv7 o ARM64) y el número de versión. Teslagrad y Wonder Boy requieren también su OBB. Usa un XAPK completo solo si la ficha lo admite.</p></section>
@@ -69,9 +79,7 @@ const pages = {
   },
   preparador: {
     title: '¿Qué es el preparador de datos de Windows?',
-    html: `<p>Es una herramienta incluida en algunos ports que comprueba y organiza los archivos de tu copia del juego en el PC. Así puedes hacer la preparación inicial antes de pasar el port a la microSD. El juego se abre después en la consola.</p>
-    <h3>¿Necesito una PC?</h3>
-    <p>Si la ficha indica preparación automática en la consola, puedes iniciar el juego desde Ports. Usa la opción de Windows cuando el ZIP incluya el preparador y quieras hacer ese trabajo en tu PC.</p>
+    html: `${windowsAnswer}
     <h3>Cómo usarlo</h3>
     <ol><li>Extrae el ZIP del port en una carpeta de Windows. Guarda una copia de tus originales en otro lugar, ya que algunos preparadores eliminan los archivos de entrada tras verificarlos.</li>
     <li>Coloca los datos del juego en la ruta que indica la ficha. El preparador necesita esos archivos para funcionar.</li>
