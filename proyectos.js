@@ -7,7 +7,10 @@ const PROYECTOS = [
     "motor": "",
     "consolas": [
       "R36S",
-      "R36S Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "color": "gold",
     "fecha": "2026-12-29",
@@ -60,7 +63,10 @@ const PROYECTOS = [
     "motor": "",
     "consolas": [
       "R36S",
-      "R36S Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "color": "gold",
     "fecha": "2026-12-29",
@@ -125,7 +131,10 @@ const PROYECTOS = [
     "lanzamiento": true,
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "color": "gold",
     "resumen": "Switch · Base v0 (1.0.0) · Requiere NSP y tu propio prod.keys",
@@ -173,7 +182,10 @@ const PROYECTOS = [
     "lanzamiento": true,
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "imagen": "assets/juegos/the-mummy-demastered.jpg",
     "creditoImagen": "Arte del juego · Nintendo",
@@ -218,7 +230,10 @@ const PROYECTOS = [
     "color": "gold",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "imagen": "assets/juegos/bat-boy.jpg",
     "fuenteImagen": "https://www.nintendo.com/us/store/products/bat-boy-switch/",
@@ -269,7 +284,10 @@ const PROYECTOS = [
     "color": "gold",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "imagen": "assets/juegos/blasphemous-2.jpg",
     "fuenteImagen": "https://www.nintendo.com/us/store/products/blasphemous-2-switch/",
@@ -320,7 +338,10 @@ const PROYECTOS = [
     "color": "gold",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "imagen": "assets/juegos/advent-neon.jpg",
     "fuenteImagen": "https://www.igdb.com/presskit/2zco",
@@ -366,7 +387,10 @@ const PROYECTOS = [
     "color": "gold",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "imagen": "assets/juegos/berserk-boy.jpg",
     "fuenteImagen": "https://www.nintendo.com/us/store/products/berserk-boy-switch/",
@@ -413,7 +437,10 @@ const PROYECTOS = [
     "color": "gold",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "imagen": "assets/juegos/blade-chimera.jpg",
     "fuenteImagen": "https://www.nintendo.com/us/store/products/bladechimera-switch/",
@@ -456,7 +483,10 @@ const PROYECTOS = [
     "color": "gold",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "imagen": "assets/juegos/blazing-chrome.jpg",
     "fuenteImagen": "https://www.nintendo.com/us/store/products/blazing-chrome-switch/",
@@ -499,7 +529,10 @@ const PROYECTOS = [
     "color": "gold",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "imagen": "assets/juegos/mighty-goose.jpg",
     "fuenteImagen": "https://www.nintendo.com/en-ca/store/products/mighty-goose-switch/",
@@ -546,7 +579,10 @@ const PROYECTOS = [
     "color": "gold",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "imagen": "assets/juegos/savage-halloween.jpg",
     "fuenteImagen": "https://store.playstation.com/en-us/category/cf1645a7-a2e6-4151-8638-050cff3b1728/73",
@@ -589,7 +625,10 @@ const PROYECTOS = [
     "color": "gold",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "imagen": "assets/juegos/touhou-luna-nights.jpg",
     "fuenteImagen": "https://store.playstation.com/en-us/product/UP0969-CUSA44456_00-TOUHOULUNANIGHTS",
@@ -632,7 +671,10 @@ const PROYECTOS = [
     "color": "gold",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "imagen": "assets/juegos/moonrider.jpg",
     "fuenteImagen": "https://www.nintendo.com/us/store/products/vengeful-guardian-moonrider-switch/",
@@ -675,7 +717,10 @@ const PROYECTOS = [
     "color": "gold",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "imagen": "assets/juegos/venture-kid.jpg",
     "fuenteImagen": "https://www.nintendo.com/es-mx/store/products/venture-kid-switch/",
@@ -729,7 +774,10 @@ const PROYECTOS = [
     "creditoImagen": "Arte promocional · Batterystaple Games / Steam",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "Otros",
     "fecha": "2026-12-28",
@@ -774,7 +822,10 @@ const PROYECTOS = [
     "creditoImagen": "Carátula · Steam",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "Unity",
     "estado": "Disponible",
@@ -825,7 +876,10 @@ const PROYECTOS = [
     "creditoImagen": "Arte de Apple Knight · Limitless, LLC",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "Unity",
     "estado": "Disponible",
@@ -877,7 +931,10 @@ const PROYECTOS = [
     "creditoImagen": "Carátula · Steam",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "Unity",
     "estado": "Disponible",
@@ -928,7 +985,10 @@ const PROYECTOS = [
     "creditoImagen": "Icono oficial · Google Play",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "GameMaker",
     "estado": "Disponible",
@@ -971,7 +1031,10 @@ const PROYECTOS = [
     "creditoImagen": "Carátula · Steam",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "Unity",
     "estado": "Disponible",
@@ -1022,7 +1085,10 @@ const PROYECTOS = [
     "creditoImagen": "Carátula oficial · Mantra · Sinergia Games · Graffiti Games",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "Unity",
     "estado": "Disponible",
@@ -1084,7 +1150,10 @@ const PROYECTOS = [
     "creditoImagen": "Arte del juego · Nintendo",
     "fuenteImagen": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Iron-Meat-2643788.html",
     "consolas": [
-      "R36S"
+      "R36S",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "Unity",
     "fecha": "2026-12-28",
@@ -1191,7 +1260,10 @@ const PROYECTOS = [
     "creditoImagen": "Arte de Oddmar · Nintendo eShop",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "fecha": "2026-12-28",
     "descripcion": "Port con imagen panorámica centrada, controles físicos y audio Wwise. Las cinemáticas se saltan automáticamente para continuar a la siguiente escena.",
@@ -1235,7 +1307,10 @@ const PROYECTOS = [
     "creditoImagen": "Carátula · IGDB",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "GameMaker",
     "estado": "Disponible",
@@ -1285,7 +1360,10 @@ const PROYECTOS = [
     "creditoImagen": "Captura de PvZ Fusion · Pikiran Rakyat",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "fecha": "2026-12-28",
     "descripcion": "Plants vs. Zombies Fusion en español con interfaz 4:3 y cursor de velocidad ajustable.",
@@ -1333,14 +1411,17 @@ const PROYECTOS = [
     "creditoImagen": "Arte oficial de Runic Curse · Nintendo eShop",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "Unity",
     "estado": "Disponible",
     "fecha": "2026-12-28",
     "color": "violet",
     "ejemplo": false,
-    "descripcion": "Port de Runic Curse para R36S y R36 Max.",
+    "descripcion": "Port de Runic Curse para R36S, R36S Max, R36 Ultra, R36 Ultra X y R36 Max V2.",
     "detalles": [
       {
         "titulo": "Instalación",
@@ -1380,7 +1461,10 @@ const PROYECTOS = [
     "tipo": "port",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "titulo": "Sparklite",
     "imagen": "assets/juegos/sparklite.jpg",
@@ -1430,7 +1514,10 @@ const PROYECTOS = [
     "creditoImagen": "Carátula del fangame · Kotaku",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "GameMaker",
     "estado": "Disponible",
@@ -1481,7 +1568,10 @@ const PROYECTOS = [
     "creditoImagen": "Arte oficial · Alper Sarıkaya",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "fecha": "2026-12-28",
     "descripcion": "Port para pantalla 4:3 con preparación automática. Conserva las carpetas home y userdata al actualizar.",
@@ -1522,7 +1612,10 @@ const PROYECTOS = [
     "creditoImagen": "Carátula · Steam",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "Unity",
     "estado": "Disponible",
@@ -1571,7 +1664,10 @@ const PROYECTOS = [
     "creditoImagen": "Carátula · Steam",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "fecha": "2026-12-28",
     "descripcion": "Preparación automática con barra de progreso. Si interrumpes la instalación, vuelve a abrir el port para continuar.",
@@ -1609,7 +1705,10 @@ const PROYECTOS = [
     "tipo": "port",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "titulo": "Vohenn",
     "imagen": "assets/juegos/vohenn.jpg",
@@ -1659,7 +1758,10 @@ const PROYECTOS = [
     "creditoImagen": "Carátula · Steam",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "Otros",
     "estado": "Disponible",
@@ -1708,7 +1810,10 @@ const PROYECTOS = [
     "fuenteImagen": "https://www.nintendo.com/en-ca/store/products/bzzzt-switch/",
     "consolas": [
       "R36S",
-      "R36S Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "Unity",
     "repositorio": "https://github.com/Riosporteador124/bzzzt-r36s",
@@ -1754,7 +1859,10 @@ const PROYECTOS = [
     "fuenteImagen": "https://ec.nintendo.com/HK/zh/titles/70010000092184",
     "consolas": [
       "R36S",
-      "R36S Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "Unity",
     "repositorio": "https://github.com/Riosporteador124/maiden-cops-r36s",
@@ -1802,7 +1910,10 @@ const PROYECTOS = [
     "creditoImagen": "Arte del juego · Gameplayscassi",
     "fuenteImagen": "https://www.gameplayscassi.com.br/ofertas/produtos/jogos/max-payne-2-the-fall-of-max-payne/",
     "consolas": [
-      "R36S Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "Otros",
     "repositorio": "https://github.com/Riosporteador124/max-payne-2-r36s",
@@ -1850,7 +1961,10 @@ const PROYECTOS = [
     "creditoImagen": "Arte del juego · Nintendo",
     "fuenteImagen": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Momodora-Moonlit-Farewell-2739111.html",
     "consolas": [
-      "R36S Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "Unity",
     "repositorio": "https://github.com/Riosporteador124/momodora-moonlit-farewell-r36s",
@@ -1899,7 +2013,10 @@ const PROYECTOS = [
     "fuenteImagen": "https://www.team17.com/news/introducing-neon-abyss",
     "consolas": [
       "R36S",
-      "R36S Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "Unity",
     "repositorio": "https://github.com/Riosporteador124/neon-abyss-r36s",
@@ -1947,7 +2064,10 @@ const PROYECTOS = [
     "creditoImagen": "Arte del juego · Superjump",
     "fuenteImagen": "https://www.superjumpmagazine.com/interview-creating-beat-em-up-sequel-super-alloy-crush/",
     "consolas": [
-      "R36S"
+      "R36S",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "Unity",
     "fecha": "2026-12-23",
@@ -2056,7 +2176,10 @@ const PROYECTOS = [
     "creditoImagen": "Arte del juego · Nintendo",
     "fuenteImagen": "https://www.nintendo.com/nl-nl/Games/Nintendo-Switch-download-software/Wild-Guns-Reloaded-1364514.html",
     "consolas": [
-      "R36S"
+      "R36S",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "Unity",
     "fecha": "2026-12-28",
@@ -2165,7 +2288,10 @@ const PROYECTOS = [
     "creditoImagen": "Arte del juego · Epic Games Store",
     "fuenteImagen": "https://store.epicgames.com/p/critadel?lang=en-US",
     "consolas": [
-      "R36S"
+      "R36S",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "GameMaker",
     "fecha": "2026-12-23",
@@ -2271,7 +2397,10 @@ const PROYECTOS = [
     "creditoImagen": "Pantalla de título · The Behemoth",
     "fuenteImagen": "https://www.alienhominid.com/game/",
     "consolas": [
-      "R36S"
+      "R36S",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "Otros",
     "fecha": "2026-12-23",
@@ -2330,7 +2459,10 @@ const PROYECTOS = [
     "creditoImagen": "Arte del juego · Fanatical",
     "fuenteImagen": "https://www.fanatical.com/en/game/guilty-gear-x-2-reload",
     "consolas": [
-      "R36S"
+      "R36S",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "Otros",
     "fecha": "2026-12-23",
@@ -2392,7 +2524,10 @@ const PROYECTOS = [
     "creditoImagen": "Pantalla de título del fangame · Glitchworlds",
     "fuenteImagen": "https://glitchworlds.com/jeu/pokemon-anil-248",
     "consolas": [
-      "R36S"
+      "R36S",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "RPG Maker XP",
     "fecha": "2026-12-23",
@@ -2448,7 +2583,10 @@ const PROYECTOS = [
     "creditoImagen": "Promoción original de la versión 1.0 · @PkmnAwakening",
     "fuenteImagen": "https://x.com/PkmnAwakening/status/1912524527017287778",
     "consolas": [
-      "R36S"
+      "R36S",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "RPG Maker XP",
     "fecha": "2026-12-23",
@@ -2504,7 +2642,10 @@ const PROYECTOS = [
     "creditoImagen": "Arte del juego · PJS Games",
     "fuenteImagen": "https://www.pjsgames.com/products/warcraft-iii-reign-of-chaos-battle-net?currency=USD&variant=28165761499222",
     "consolas": [
-      "R36S"
+      "R36S",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "OpenRealm",
     "fecha": "2026-12-23",
@@ -2553,7 +2694,10 @@ const PROYECTOS = [
     "creditoImagen": "Arte del juego · Nintendo",
     "fuenteImagen": "https://www.nintendo.com/en-za/Games/Nintendo-Switch-download-software/Skullgirls-2nd-Encore-1660834.html",
     "consolas": [
-      "R36S"
+      "R36S",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "Otros",
     "fecha": "2026-12-23",
@@ -2602,7 +2746,10 @@ const PROYECTOS = [
     "creditoImagen": "Arte del juego · Cover Century",
     "fuenteImagen": "https://www.covercentury.com/index.php?f=Contra_Shattered_Soldier_PAL%28de%29-Front.jpg&l=c&p=ps2",
     "consolas": [
-      "R36S"
+      "R36S",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "Otros",
     "fecha": "2026-12-23",
@@ -2663,7 +2810,10 @@ const PROYECTOS = [
     "creditoImagen": "Arte del juego · Super Retro",
     "fuenteImagen": "https://superretro.com.au/products/06c2f1bf-e97e-11e9-efcf-965103cf37c9",
     "consolas": [
-      "R36S"
+      "R36S",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "Otros",
     "fecha": "2026-12-24",
@@ -2741,7 +2891,10 @@ const PROYECTOS = [
     "creditoImagen": "Arte promocional · Batterystaple Games / Steam",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "Otros",
     "fecha": "2026-11-17",
@@ -2788,7 +2941,10 @@ const PROYECTOS = [
     "fuenteImagen": "https://www.techtudo.com.br/noticias/2013/09/fifa-14-mantem-hegemonia-da-franquia-para-ios-e-android.ghtml",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "fecha": "2026-12-27",
     "descripcion": "Necesitas el APK completo con OBB integrado. Guarda una copia aparte. Tras verificar la instalación se borran los archivos utilizados de gamedata.",
@@ -2849,7 +3005,10 @@ const PROYECTOS = [
     "creditoImagen": "Carátula · Whack a Hack",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "RPG Maker XP",
     "estado": "Jugable",
@@ -2895,7 +3054,10 @@ const PROYECTOS = [
     "creditoImagen": "Carátula · Whack a Hack",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "RPG Maker XP",
     "estado": "Jugable",
@@ -2941,7 +3103,10 @@ const PROYECTOS = [
     "creditoImagen": "Carátula · Whack a Hack",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "RPG Maker XP",
     "estado": "Jugable",
@@ -2987,7 +3152,10 @@ const PROYECTOS = [
     "creditoImagen": "Carátula · Whack a Hack",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "RPG Maker XP",
     "estado": "Jugable",
@@ -3033,7 +3201,10 @@ const PROYECTOS = [
     "creditoImagen": "Carátula · Whack a Hack",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "RPG Maker XP",
     "estado": "Jugable",
@@ -3079,7 +3250,10 @@ const PROYECTOS = [
     "creditoImagen": "Logo · Sitio oficial de Pokémon Tectonic",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "RPG Maker XP",
     "estado": "Jugable",
@@ -3125,7 +3299,10 @@ const PROYECTOS = [
     "creditoImagen": "Carátula · Whack a Hack",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "RPG Maker XP",
     "estado": "Jugable",
@@ -3171,7 +3348,10 @@ const PROYECTOS = [
     "creditoImagen": "Carátula · Whack a Hack",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "RPG Maker XP",
     "estado": "Jugable",
@@ -3217,7 +3397,10 @@ const PROYECTOS = [
     "creditoImagen": "Pantalla de título de Pokémon Iberia · EricLostie",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "RPG Maker XP",
     "estado": "Jugable",
@@ -3270,7 +3453,10 @@ const PROYECTOS = [
     "creditoImagen": "Carátula oficial · Studio MDHR",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "Unity",
     "estado": "Jugable",
@@ -3331,7 +3517,10 @@ const PROYECTOS = [
     "creditoImagen": "Carátula oficial · The Game Kitchen · Team17",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "motor": "Unity",
     "estado": "Jugable",
@@ -3387,11 +3576,14 @@ const PROYECTOS = [
     "motor": "",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "color": "gold",
     "fecha": "",
-    "descripcion": "Port de la versión original de Xbox para R36S y R36 Max. La fecha y los requisitos de instalación se anunciarán con la descarga.",
+    "descripcion": "Port de la versión original de Xbox para R36S, R36S Max, R36 Ultra, R36 Ultra X y R36 Max V2. La fecha y los requisitos de instalación se anunciarán con la descarga.",
     "imagen": "assets/juegos/el-padrino.jpg",
     "fuenteImagen": "https://gamesdb.launchbox-app.com/games/images/5111-the-godfather-the-game",
     "creditoImagen": "Imagen de referencia · Carátula de PS2",
@@ -3405,11 +3597,14 @@ const PROYECTOS = [
     "motor": "",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "color": "gold",
     "fecha": "",
-    "descripcion": "Port de la versión original de Xbox para R36S y R36 Max. La fecha y los requisitos de instalación se anunciarán con la descarga.",
+    "descripcion": "Port de la versión original de Xbox para R36S, R36S Max, R36 Ultra, R36 Ultra X y R36 Max V2. La fecha y los requisitos de instalación se anunciarán con la descarga.",
     "imagen": "assets/juegos/total-overdose.jpg",
     "fuenteImagen": "https://gamestationx.online/product/total-overdose-ps2/",
     "creditoImagen": "Imagen de referencia · Carátula de PS2",
@@ -3423,11 +3618,14 @@ const PROYECTOS = [
     "motor": "",
     "consolas": [
       "R36S",
-      "R36 Max"
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
     ],
     "color": "gold",
     "fecha": "",
-    "descripcion": "Port de la versión original de Xbox para R36S y R36 Max. La fecha y los requisitos de instalación se anunciarán con la descarga.",
+    "descripcion": "Port de la versión original de Xbox para R36S, R36S Max, R36 Ultra, R36 Ultra X y R36 Max V2. La fecha y los requisitos de instalación se anunciarán con la descarga.",
     "imagen": "assets/juegos/scarface.png",
     "fuenteImagen": "https://www.walmart.com/ip/Scarface-The-World-Is-Yours-PS2-PlayStation-2/5255663930",
     "creditoImagen": "Imagen de referencia · Carátula de PS2",

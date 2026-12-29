@@ -36,7 +36,7 @@ for (const project of PROYECTOS) {
 const groups = [
   { key: 'generos', title: 'Por género', icon: 'game', defaults: [] },
   { key: 'origen', title: 'Plataforma de origen', icon: 'layers', defaults: ['Android', 'Switch', 'PC', 'PS2', 'Xbox'] },
-  { key: 'consolas', title: 'Por consola', icon: 'console', defaults: ['R36S', 'R36 Max'] },
+  { key: 'consolas', title: 'Por consola', icon: 'console', defaults: ["R36S","R36S Max","R36 Ultra","R36 Ultra X","R36 Max V2"] },
   { key: 'motor', title: 'Por motor', icon: 'engine', defaults: ['Unity', 'GameMaker', 'Godot', 'Otros'] },
   { key: 'estado', title: 'Estado', icon: 'layers', defaults: ['Jugable', 'Disponible', 'En pruebas', 'En desarrollo'] }
 ];
@@ -108,7 +108,7 @@ function tags(project) {
   const tiles = systems.map(([name,edition]) => '<span class="system-tile" title="' + name + edition + '"><b>' + name + '</b>' + (edition ? '<span>' + edition + '</span>' : '') + '</span>').join('');
   return {
     origin: '<span class="origin origin-' + escape(project.origen.toLowerCase()) + '" title="Plataforma de origen"><span class="sr">Origen · </span>' + escape(project.origen) + '</span>',
-    console: project.consolas.length ? '<span class="tag">' + icon('console') + escape(project.consolas.join(' / ')) + '</span>' : '',
+    console: project.consolas.length ? '<span class="tag models" aria-label="' + label.replace('Sistemas','Consolas') + '">' + icon('console') + project.consolas.map(name => '<span>' + escape(name) + '</span>').join('') + '</span>' : '',
     systems: '<div class="systems" role="group" aria-label="' + label + '">' + tiles + '</div>',
     engine: project.motor ? '<span class="tag engine">' + icon('engine') + escape(project.motor) + '</span>' : '',
     fps: !fps ? '' : '<span class="tag fps" title="' + escape(fpsContext) + '">' +
@@ -154,13 +154,24 @@ function makeFilters() {
 
 function renderCatalog() {
   const selections = new FormData(el('filters'));
-  const query = normalized(el('search').value).trim().split(/\s+/).filter(Boolean);
+  const search = normalized(el('search').value).trim();
+  const aliases = {
+    r36s: 'R36S', r36max: 'R36S Max', r36smax: 'R36S Max',
+    r36ultra: 'R36 Ultra', r36ultrax: 'R36 Ultra X', ultrax: 'R36 Ultra X',
+    r36maxv2: 'R36 Max V2', r36smaxv2: 'R36 Max V2', maxv2: 'R36 Max V2'
+  };
+  const requestedModels = [];
+  const query = search.replace(/\b(?:r36s?\s*max\s*v2|r36s?\s*max|r36\s*ultra(?:\s*x)?|ultra\s*x|max\s*v2|r36s)\b/g, match => {
+    requestedModels.push(aliases[match.replace(/\s+/g, '')]);
+    return ' ';
+  }).split(/\s+/).filter(Boolean);
   const upcoming = section === 'proximamente';
   const categoryProjects = PROYECTOS.filter(project =>
     (project.estado === 'Próximamente') === upcoming &&
     (section !== 'lanzamientos' || project.lanzamiento)
   );
   const results = categoryProjects.filter(project => {
+    if (requestedModels.some(name => !project.consolas.includes(name))) return false;
     const haystack = normalized([project.titulo, ...project.generos, project.origen, project.resumen, project.descripcion, project.motor, project.estado, ...project.consolas].join(' '));
     return query.every(word => haystack.includes(word)) && groups.every(group => {
       const selected = selections.getAll(group.key);
@@ -184,7 +195,7 @@ function renderCatalog() {
   el('catalog-title').textContent = section === 'inicio' ? 'Catálogo' : section === 'lanzamientos' ? 'Novedades' : upcoming ? 'Próximamente' : 'Todos los ports';
   el('catalog-intro').hidden = false;
   el('catalog-intro').textContent = upcoming ? 'Ports de Xbox · Los recuadros indican los sistemas previstos.' : 'Según Dani, en la mayoría de los juegos con cifras de FPS el rendimiento se mantuvo estable de principio a fin. El símbolo ≈ indica un promedio estimado.';
-  el('catalog-intro').textContent += ' Las capturas son de referencia y pueden variar en la consola.';
+  el('catalog-intro').textContent += ' Las capturas son de referencia. El rendimiento puede variar según la consola.';
   el('result-count').textContent = results.length + (results.length === 1 ? ' port' : ' ports') +
     (results.length && results.every(project => project.ejemplo) ? ' · Muestra' : '');
   el('cards').innerHTML = results.map(card).join('');
@@ -304,7 +315,7 @@ function detail(project) {
     if (link) source.href = link;
     else source.removeAttribute('href');
     source.textContent = cover ? 'Fuente de la portada ↗' : 'Fuente de la captura ↗';
-    el('shot-note').textContent = cover ? 'Portada' : 'Gameplay de referencia · Puede variar en R36S y Max';
+    el('shot-note').textContent = cover ? 'Portada' : 'Gameplay de referencia · Puede variar según la consola';
     [...controls.children].forEach((btn,i) => btn.setAttribute('aria-pressed', String(i === index)));
     img.onerror = () => {
       if (!img.isConnected) return;

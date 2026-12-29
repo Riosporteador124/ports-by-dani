@@ -66,3 +66,8 @@ dialog{position:fixed;padding:0;width:min(92%,720px);max-height:89dvh;border:1px
 .content-page code{color:#ffbdc4;overflow-wrap:anywhere}
 .content-page ol{padding-left:23px}
 .hero-links{flex-wrap:wrap}
+
+.tag.models{flex-wrap:wrap;gap:4px 8px;line-height:1.45;max-width:100%}
+.models span{white-space:nowrap}
+.models span+span:before{content:'·';margin-right:8px;color:#ff7785}
+.footer span{line-height:1.6}
