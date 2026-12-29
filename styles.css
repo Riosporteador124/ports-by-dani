@@ -76,3 +76,7 @@ dialog{position:fixed;padding:0;width:min(92%,720px);max-height:89dvh;border:1px
 .windows-answer h3{color:#ff929b;font-size:1.22rem;line-height:1.3}
 .windows-answer p{color:#e2dfe4}
 .windows-answer strong{color:white}
+
+.status.pending,.nav a[data-nav="pendientes"]:not([aria-current]){color:#ffc572}
+.pending-note{background:#372819;color:#ffda9e;border-left:3px solid #ffb34c;padding:10px 13px;border-radius:6px;margin:10px 0 14px;font-size:14px;line-height:1.5}
+@media(min-width:851px) and (max-width:1150px){.nav{gap:13px;font-size:13px}}

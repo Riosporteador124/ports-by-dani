@@ -44,6 +44,7 @@ const states = {
   'Jugable': { style: 'available', icon: 'check' },
   'Disponible': { style: 'available', icon: 'check' },
   'En pruebas': { style: 'testing', icon: 'flask' },
+  'Pendiente': { style: 'pending', icon: 'tool' },
   'Próximamente': { style: 'upcoming', icon: 'clock' },
   'En desarrollo': { style: 'dev', icon: 'tool' }
 };
@@ -135,23 +136,30 @@ function card(project, index) {
   const image = project.capturas[0]?.[0] || coverUrl(project);
   const open = ' data-project="' + escape(project.id) + '"';
   const sample = project.ejemplo ? '<span class="sample">EJEMPLO</span>' : project.lanzamiento ? '<span class="sample release-badge">NUEVO</span>' : '';
+  const notice = project.pendiente ? '<p class="pending-note">' + escape(project.pendiente) + '</p>' : '';
   const summary = project.resumen ? '<p class="card-summary">' + escape(project.resumen) + '</p>' : '';
   return '<article class="card" data-index="' + index + '" data-color="' + escape(project.color) + '">' +
     '<div class="cover' + (project.estado === 'Próximamente' ? ' upcoming' : '') + '">' +
       sample + (image ? '<img loading="lazy" decoding="async" referrerpolicy="no-referrer" src="' + escape(image) + '" alt="">' : icon(project.estado === 'Próximamente' ? 'clock' : 'game')) + '</div>' +
     '<div class="card-body"><h3><button type="button"' + open + '>' + escape(project.titulo) + '</button></h3>' +
-    '<p class="genres">' + escape(project.generos.join(' · ')) + '</p>' + summary + '<div class="tags">' + badges.origin + badges.console + badges.engine + badges.fps + badges.systems + '</div>' +
+    '<p class="genres">' + escape(project.generos.join(' · ')) + '</p>' + notice + summary + '<div class="tags">' + badges.origin + badges.console + badges.engine + badges.fps + badges.systems + '</div>' +
     '<div class="card-meta">' + badges.version + badges.status +
     '<button type="button" class="card-cta" aria-label="Ver ficha de ' + escape(project.titulo) + '"' + open + '>' + icon('arrow') + '</button></div></div></article>';
 }
 
+function inSection(project) {
+  if (project.estado === 'Pendiente') return section === 'pendientes';
+  if (project.estado === 'Próximamente') return section === 'proximamente';
+  if (section === 'pendientes' || section === 'proximamente') return false;
+  return section !== 'lanzamientos' || project.lanzamiento;
+}
+
 function makeFilters() {
-  const upcoming = section === 'proximamente';
-  const filterProjects = PROYECTOS.filter(project => (project.estado === 'Próximamente') === upcoming);
+  const filterProjects = PROYECTOS.filter(inSection);
   el('filters').innerHTML = groups.map(group => {
     const defaults = group.defaults.filter(v => filterProjects.some(p => [p[group.key]].flat().includes(v)));
     const values = new Set([...defaults, ...filterProjects.flatMap(project => project[group.key] || [])]);
-    if (upcoming && group.key === 'motor' && !filterProjects.some(project => project.motor)) return '';
+    if (!values.size) return '';
     return '<details open class="filter-group"><summary><span data-icon="' + group.icon + '"></span>' +
       group.title + '<span class="chevron" data-icon="chevron"></span></summary><div class="filter-options">' +
       [...values].sort(group.key === 'generos' ? (a,b) => a.localeCompare(b,'es') : () => 0).map(value => '<label><input type="checkbox" name="' + group.key + '" value="' +
@@ -174,13 +182,10 @@ function renderCatalog() {
     return ' ';
   }).split(/\s+/).filter(Boolean);
   const upcoming = section === 'proximamente';
-  const categoryProjects = PROYECTOS.filter(project =>
-    (project.estado === 'Próximamente') === upcoming &&
-    (section !== 'lanzamientos' || project.lanzamiento)
-  );
+  const categoryProjects = PROYECTOS.filter(inSection);
   const results = categoryProjects.filter(project => {
     if (requestedModels.some(name => !project.consolas.includes(name))) return false;
-    const haystack = normalized([project.titulo, ...project.generos, project.origen, project.resumen, project.descripcion, project.motor, project.estado, ...project.consolas].join(' '));
+    const haystack = normalized([project.titulo, project.pendiente, ...project.generos, project.origen, project.resumen, project.descripcion, project.motor, project.estado, ...project.consolas].join(' '));
     return query.every(word => haystack.includes(word)) && groups.every(group => {
       const selected = selections.getAll(group.key);
       const values = [project[group.key]].flat();
@@ -200,9 +205,9 @@ function renderCatalog() {
     }
   });
 
-  el('catalog-title').textContent = section === 'inicio' ? 'Catálogo' : section === 'lanzamientos' ? 'Novedades' : upcoming ? 'Próximamente' : 'Todos los ports';
+  el('catalog-title').textContent = section === 'inicio' ? 'Catálogo' : section === 'lanzamientos' ? 'Novedades' : section === 'pendientes' ? 'Ports pendientes' : upcoming ? 'Próximamente' : 'Todos los ports';
   el('catalog-intro').hidden = false;
-  el('catalog-intro').textContent = upcoming ? 'Ports de Xbox · Los recuadros indican los sistemas previstos.' : 'Según Dani, en la mayoría de los juegos con cifras de FPS el rendimiento se mantuvo estable de principio a fin. El símbolo ≈ indica un promedio estimado.';
+  el('catalog-intro').textContent = section === 'pendientes' ? 'Estos ports ya se publicaron y necesitan una corrección. Revisa el aviso de cada juego antes de instalarlo.' : upcoming ? 'Ports de Xbox · Los recuadros indican los sistemas previstos.' : 'Según Dani, en la mayoría de los juegos con cifras de FPS el rendimiento se mantuvo estable de principio a fin. El símbolo ≈ indica un promedio estimado.';
   el('catalog-intro').textContent += ' Las capturas son de referencia. El rendimiento puede variar según la consola.';
   el('result-count').textContent = results.length + (results.length === 1 ? ' port' : ' ports') +
     (results.length && results.every(project => project.ejemplo) ? ' · Muestra' : '');
@@ -238,7 +243,7 @@ function renderCatalog() {
 function renderPage() {
   section = location.hash.slice(1);
   if (section === 'adaptadores') section = 'ports';
-  if (!['inicio', 'ports', 'lanzamientos', 'proximamente', 'tutoriales', 'preparador', 'actualizaciones', 'info'].includes(section)) section = 'inicio';
+  if (!['inicio', 'ports', 'lanzamientos', 'pendientes', 'proximamente', 'tutoriales', 'preparador', 'actualizaciones', 'info'].includes(section)) section = 'inicio';
   document.querySelector('.hero').hidden=section!=='inicio';
   window.scrollTo(0,0);
   makeFilters();
@@ -348,6 +353,8 @@ function detail(project) {
   el('detail-title').textContent = project.tituloDetalle || project.titulo;
   el('detail-type').textContent = (project.generos.join(' · ') || 'PORT') + (project.ejemplo ? ' / FICHA DE EJEMPLO' : '');
   el('detail-tags').innerHTML = Object.values(tags(project)).join('');
+  el('detail-pending').hidden = !project.pendiente;
+  el('detail-pending').textContent = project.pendiente || '';
   el('detail-description').textContent = project.descripcion;
   el('required-files').textContent = requirement(project);
   el('windows-help').hidden = !project.detalles?.some(group => group.puntos.some(line => /Windows\.cmd/i.test(line)));
@@ -375,7 +382,7 @@ function detail(project) {
   const repo = projectUrl(project.repositorio);
   const storeUrl = switchPort ? '' : projectUrl(project.tienda);
   el('detail-actions').innerHTML =
-    (download ? '<a class="button" href="' + escape(download) + '">' + icon('download') + 'Descargar port' + '</a>' : '') +
+    (download ? '<a class="button" href="' + escape(download) + '">' + icon('download') + (project.pendiente ? 'Descargar versión pendiente de corrección' : 'Descargar port') + '</a>' : '') +
     (release ? '<a class="button secondary" href="' + escape(release) + '">Ver release ' + icon('arrow') + '</a>' : '') +
     (repo ? '<a class="button secondary" href="' + escape(repo) + '">Ver repositorio ' + icon('arrow') + '</a>' : '') +
     (storeUrl ? '<a class="button secondary" href="' + escape(storeUrl) + '">' + (project.fangame ? 'Descargar fangame' : 'Tienda · ' + escape(project.nombreTienda)) + '</a>' : '') +

@@ -116,7 +116,7 @@ const PROYECTOS = [
     "titulo": "Astalon: Tears of the Earth",
     "tipo": "port",
     "origen": "Switch",
-    "estado": "Disponible",
+    "estado": "Pendiente",
     "version": "Ola 13",
     "motor": "",
     "fps": {
@@ -128,7 +128,7 @@ const PROYECTOS = [
     "creditoImagen": "Arte promocional · Steam",
     "fuenteImagen": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/256833618/movie_full.jpg?t=1620320399",
     "fecha": "2026-12-28",
-    "lanzamiento": true,
+    "lanzamiento": false,
     "consolas": [
       "R36S",
       "R36S Max",
@@ -162,7 +162,8 @@ const PROYECTOS = [
     ],
     "repositorio": "",
     "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/astalon-2026-12-28",
-    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/astalon-2026-12-28/astalon.zip"
+    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/astalon-2026-12-28/astalon.zip",
+    "pendiente": "Falta corregir el preparador de datos. La instalación puede fallar con la versión actual."
   },
   {
     "id": "the-mummy-demastered",
