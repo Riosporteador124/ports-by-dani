@@ -813,12 +813,12 @@ window.GAMEPLAY = {
     ],
     "capturas": [
       [
-        "https://images.igdb.com/igdb/image/upload/t_720p/sctpqd.jpg",
-        "https://kotaku.com/games/pokemon-consonancia"
+        "https://cdn.pokeliberty.net/libertyweb/resource_description_images/72eeb64d-cdb4-49f5-b5a5-8cc99c195ab7",
+        "https://pokeliberty.net/fangames/pokemon-consonancia-78"
       ],
       [
-        "https://pbs.twimg.com/media/HBcLmZkWkAASTc8.jpg",
-        "https://x.com/pkmnconsonancia"
+        "https://cdn.pokeliberty.net/libertyweb/resource_description_images/65bd7d21-0cbd-48f7-892f-9586767196fb",
+        "https://pokeliberty.net/fangames/pokemon-consonancia-78"
       ]
     ]
   },
