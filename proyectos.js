@@ -1,5 +1,55 @@
 const PROYECTOS = [
   {
+    "titulo": "Virtua Fighter 4 Evolution",
+    "id": "virtua-fighter-4-evolution",
+    "estado": "En pruebas",
+    "tipo": "port",
+    "motor": "",
+    "consolas": [
+      "R36S",
+      "R36S Max"
+    ],
+    "color": "gold",
+    "fecha": "2026-12-29",
+    "descripcion": "Port experimental de PS2 para Linux ARM64 con SDL2 y OpenGL ES. R8.4 añade un segundo intento de arranque con gráficos de compatibilidad si falla el compilador de Mali.",
+    "imagen": "assets/juegos/virtua-fighter-4-evolution.jpg",
+    "fuenteImagen": "https://retrospillkongen.no/products/virtua-fighter-4-evolution-ps2-spill",
+    "creditoImagen": "Carátula PAL de PlayStation 2",
+    "origen": "PS2",
+    "version": "R8.4",
+    "lanzamiento": true,
+    "fps": null,
+    "resumen": "PS2 PAL Europa 1.00 · SLES-51616",
+    "nota": "Falta confirmar el arranque y el combate en DavOS. El modo de vídeo de 60 Hz no garantiza 60 FPS. Guarda dentro del juego antes de salir y respalda vf4e/state/vf4e.ps2.",
+    "detalles": [
+      {
+        "titulo": "Instalación",
+        "numerado": true,
+        "puntos": [
+          "Extrae Virtua Fighter 4 Evolution.sh y la carpeta vf4e juntos en ports/.",
+          "Coloca una sola ISO propia de Evolution europea PAL 1.00 (SLES-51616, 1.851.654.144 bytes) en vf4e/gamedata/. El disco de Virtua Fighter 4 original es incompatible.",
+          "Abre el juego desde Ports, espera la verificación y selecciona 60 Hz en Frecuencia de vídeo."
+        ]
+      },
+      {
+        "titulo": "Controles",
+        "puntos": [
+          "Cruceta o stick izquierdo para moverte. Los botones superior, inferior, izquierdo y derecho corresponden a Triángulo, Cruz, Cuadrado y Círculo.",
+          "Start inicia o salta la introducción. R3 alterna el contador de FPS. Select + Start vuelve a Ports."
+        ]
+      },
+      {
+        "titulo": "Ayuda",
+        "puntos": [
+          "Si se cierra antes del menú, prueba con un archivo vacío llamado graficos_seguros.txt dentro de vf4e/. Conserva vf4e/logs/ports.log para informar del fallo."
+        ]
+      }
+    ],
+    "repositorio": "https://github.com/Riosporteador124/virtua-fighter-4-evolution-r36s",
+    "release": "https://github.com/Riosporteador124/virtua-fighter-4-evolution-r36s/releases/tag/r8.4",
+    "descarga": "https://github.com/Riosporteador124/virtua-fighter-4-evolution-r36s/releases/download/r8.4/virtua-fighter-4-evolution-r36s.zip"
+  },
+  {
     "id": "astalon",
     "titulo": "Astalon: Tears of the Earth",
     "tipo": "port",
@@ -3310,24 +3360,6 @@ const PROYECTOS = [
     "descripcion": "Port previsto de la edición de PlayStation 2. La fecha y los requisitos de instalación se anunciarán con la descarga.",
     "imagen": "assets/juegos/scarface.png",
     "fuenteImagen": "https://www.walmart.com/ip/Scarface-The-World-Is-Yours-PS2-PlayStation-2/5255663930",
-    "creditoImagen": "Carátula de PlayStation 2",
-    "origen": "PS2"
-  },
-  {
-    "titulo": "Virtua Fighter 4",
-    "id": "virtua-fighter-4",
-    "estado": "Próximamente",
-    "tipo": "port",
-    "motor": "",
-    "consolas": [
-      "R36S",
-      "R36 Max"
-    ],
-    "color": "gold",
-    "fecha": "",
-    "descripcion": "Port previsto de la edición de PlayStation 2. La fecha y los requisitos de instalación se anunciarán con la descarga.",
-    "imagen": "assets/juegos/virtua-fighter-4.jpg",
-    "fuenteImagen": "https://www.powerupgaming.ca/products/ps2-virtua-fighter-4",
     "creditoImagen": "Carátula de PlayStation 2",
     "origen": "PS2"
   }
