@@ -67,8 +67,9 @@ function projectUrl(value) {
 function tags(project) {
   const state = states[project.estado] || {style: 'dev', icon: 'info'};
   const fps = project.fps;
-  const fpsLabel = fps ? (fps.estimado ? '≈ ' : '') + fps.promedio.toLocaleString('es-PE') + ' FPS' : '';
-  const fpsContext = fps && fps.estimado ? 'Promedio estimado' : 'FPS reportados';
+  const hasRange = fps && Number.isFinite(fps.min) && Number.isFinite(fps.max);
+  const fpsLabel = hasRange ? fps.min + '–' + fps.max + ' FPS' : fps ? (fps.estimado ? '≈ ' : '') + fps.promedio.toLocaleString('es-PE') + ' FPS' : '';
+  const fpsContext = hasRange ? 'Rango según la zona del juego' : fps && fps.estimado ? 'Promedio estimado' : 'FPS reportados';
   const systems = [['dArkOS','Clone'],['ArkOS','Clone'],['dArkOS','RE'],['dArkOS','EN'],['DavOS','']];
   const label = project.estado === 'Próximamente' ? 'Sistemas previstos' : 'Sistemas compatibles';
   const tiles = systems.map(([name,edition]) => '<span class="system-tile" title="' + name + edition + '"><b>' + name + '</b>' + (edition ? '<span>' + edition + '</span>' : '') + '</span>').join('');

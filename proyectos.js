@@ -2,7 +2,7 @@ const PROYECTOS = [
   {
     "titulo": "Virtua Fighter 4 Evolution",
     "id": "virtua-fighter-4-evolution",
-    "estado": "En pruebas",
+    "estado": "Disponible",
     "tipo": "port",
     "motor": "",
     "consolas": [
@@ -11,16 +11,19 @@ const PROYECTOS = [
     ],
     "color": "gold",
     "fecha": "2026-12-29",
-    "descripcion": "Port experimental de PS2 para Linux ARM64 con SDL2 y OpenGL ES. R8.4 añade un segundo intento de arranque con gráficos de compatibilidad si falla el compilador de Mali.",
+    "descripcion": "Port de PS2 para Linux ARM64 con SDL2 y OpenGL ES. Dani confirma que R8.4 funciona en DavOS y alcanza entre 32 y 59 FPS según la zona.",
     "imagen": "assets/juegos/virtua-fighter-4-evolution.jpg",
     "fuenteImagen": "https://retrospillkongen.no/products/virtua-fighter-4-evolution-ps2-spill",
     "creditoImagen": "Carátula PAL de PlayStation 2",
     "origen": "PS2",
     "version": "R8.4",
     "lanzamiento": true,
-    "fps": null,
+    "fps": {
+      "min": 32,
+      "max": 59
+    },
     "resumen": "PS2 PAL Europa 1.00 · SLES-51616",
-    "nota": "Falta confirmar el arranque y el combate en DavOS. El modo de vídeo de 60 Hz no garantiza 60 FPS. Guarda dentro del juego antes de salir y respalda vf4e/state/vf4e.ps2.",
+    "nota": "Selecciona 60 Hz en Frecuencia de vídeo. Guarda dentro del juego antes de salir y respalda vf4e/state/vf4e.ps2.",
     "detalles": [
       {
         "titulo": "Instalación",

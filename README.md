@@ -29,7 +29,7 @@ Sistemas compatibles según Dani · dArkOSClone, ArkOSClone, dArkOSRE, dArkOSEN 
 
 | Juego | Versión | Archivos de tu copia |
 |---|---|---|
-| [Virtua Fighter 4 Evolution](https://github.com/Riosporteador124/virtua-fighter-4-evolution-r36s) | R8.4 · En pruebas | PS2 PAL Europa · SLES-51616 |
+| [Virtua Fighter 4 Evolution](https://github.com/Riosporteador124/virtua-fighter-4-evolution-r36s) | R8.4 · Disponible · 32–59 FPS | PS2 PAL Europa · SLES-51616 |
 | [Astalon: Tears of the Earth](https://github.com/Riosporteador124/ports-by-dani/releases/tag/astalon-2026-12-28) | Switch · Ola 13 | Base v0 (1.0.0) · Archivos extraídos |
 | [Teslagrad](https://github.com/Riosporteador124/teslagrad-r36s) | Android 2.2 ARM64 | APK + OBB main.96 o XAPK completo |
 | [The Mummy Demastered](https://github.com/Riosporteador124/the-mummy-demastered-r36s) | R3 · Cámara 4:3 · En pruebas | Windows x86 · Unity 5.5.3p4 Mono |
@@ -127,7 +127,7 @@ Elige el juego para abrir su guía o su publicación en GitHub. La plataforma in
 
 - [Bloody Roar 3](https://github.com/Riosporteador124/bloody-roar-3-r36s) · R36S · En pruebas
 - [Contra Shattered Soldier](https://github.com/Riosporteador124/contra-shattered-soldier-r36s) · R36S
-- [Virtua Fighter 4 Evolution](https://github.com/Riosporteador124/virtua-fighter-4-evolution-r36s) · R36S / R36S Max · En pruebas
+- [Virtua Fighter 4 Evolution](https://github.com/Riosporteador124/virtua-fighter-4-evolution-r36s) · R36S / R36S Max · Disponible · 32–59 FPS
 
 </details>
 
