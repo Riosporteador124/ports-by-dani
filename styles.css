@@ -40,3 +40,5 @@ dialog{position:fixed;padding:0;width:min(92%,720px);max-height:89dvh;border:1px
 .origin-switch{--tint:#431920;--ink:#ff98a4}
 .origin-pc{--tint:#172e48;--ink:#8bceff}
 .origin-ps2{--tint:#282343;--ink:#c5b5ff}
+
+.origin-xbox{--tint:#163710;--ink:#a5f478}

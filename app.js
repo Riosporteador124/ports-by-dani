@@ -31,7 +31,7 @@ const escape = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&
 const normalized = value => String(value).toLocaleLowerCase('es').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 const el = id => document.getElementById(id);
 const groups = [
-  { key: 'origen', title: 'Plataforma de origen', icon: 'layers', defaults: ['Android', 'Switch', 'PC', 'PS2'] },
+  { key: 'origen', title: 'Plataforma de origen', icon: 'layers', defaults: ['Android', 'Switch', 'PC', 'PS2', 'Xbox'] },
   { key: 'consolas', title: 'Por consola', icon: 'console', defaults: ['R36S', 'R36 Max'] },
   { key: 'motor', title: 'Por motor', icon: 'engine', defaults: ['Unity', 'GameMaker', 'Godot', 'Otros'] },
   { key: 'estado', title: 'Estado', icon: 'layers', defaults: ['Jugable', 'Disponible', 'En pruebas', 'En desarrollo'] }
@@ -150,7 +150,7 @@ function renderCatalog() {
 
   el('catalog-title').textContent = section === 'inicio' ? 'Catálogo' : section === 'lanzamientos' ? 'Novedades' : upcoming ? 'Próximamente' : 'Todos los ports';
   el('catalog-intro').hidden = false;
-  el('catalog-intro').textContent = upcoming ? 'Juegos de PS2 · Los recuadros indican los sistemas previstos.' : 'Según Dani, en la mayoría de los juegos con cifras de FPS el rendimiento se mantuvo estable de principio a fin. El símbolo ≈ indica un promedio estimado.';
+  el('catalog-intro').textContent = upcoming ? 'Ports de Xbox · Los recuadros indican los sistemas previstos.' : 'Según Dani, en la mayoría de los juegos con cifras de FPS el rendimiento se mantuvo estable de principio a fin. El símbolo ≈ indica un promedio estimado.';
   el('result-count').textContent = results.length + (results.length === 1 ? ' port' : ' ports') +
     (results.length && results.every(project => project.ejemplo) ? ' · Muestra' : '');
   el('cards').innerHTML = results.map(card).join('');

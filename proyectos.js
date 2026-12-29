@@ -3332,11 +3332,11 @@ const PROYECTOS = [
     ],
     "color": "gold",
     "fecha": "",
-    "descripcion": "Port previsto de la edición de PlayStation 2. La fecha y los requisitos de instalación se anunciarán con la descarga.",
+    "descripcion": "Port de la versión original de Xbox para R36S y R36 Max. La fecha y los requisitos de instalación se anunciarán con la descarga.",
     "imagen": "assets/juegos/el-padrino.jpg",
     "fuenteImagen": "https://gamesdb.launchbox-app.com/games/images/5111-the-godfather-the-game",
-    "creditoImagen": "Carátula de PlayStation 2",
-    "origen": "PS2"
+    "creditoImagen": "Imagen de referencia · Carátula de PS2",
+    "origen": "Xbox"
   },
   {
     "titulo": "Total Overdose",
@@ -3350,11 +3350,11 @@ const PROYECTOS = [
     ],
     "color": "gold",
     "fecha": "",
-    "descripcion": "Port previsto de la edición de PlayStation 2. La fecha y los requisitos de instalación se anunciarán con la descarga.",
+    "descripcion": "Port de la versión original de Xbox para R36S y R36 Max. La fecha y los requisitos de instalación se anunciarán con la descarga.",
     "imagen": "assets/juegos/total-overdose.jpg",
     "fuenteImagen": "https://gamestationx.online/product/total-overdose-ps2/",
-    "creditoImagen": "Carátula de PlayStation 2",
-    "origen": "PS2"
+    "creditoImagen": "Imagen de referencia · Carátula de PS2",
+    "origen": "Xbox"
   },
   {
     "titulo": "Scarface: The World Is Yours",
@@ -3368,10 +3368,10 @@ const PROYECTOS = [
     ],
     "color": "gold",
     "fecha": "",
-    "descripcion": "Port previsto de la edición de PlayStation 2. La fecha y los requisitos de instalación se anunciarán con la descarga.",
+    "descripcion": "Port de la versión original de Xbox para R36S y R36 Max. La fecha y los requisitos de instalación se anunciarán con la descarga.",
     "imagen": "assets/juegos/scarface.png",
     "fuenteImagen": "https://www.walmart.com/ip/Scarface-The-World-Is-Yours-PS2-PlayStation-2/5255663930",
-    "creditoImagen": "Carátula de PlayStation 2",
-    "origen": "PS2"
+    "creditoImagen": "Imagen de referencia · Carátula de PS2",
+    "origen": "Xbox"
   }
 ];
