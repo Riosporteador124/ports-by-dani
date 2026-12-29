@@ -1,5 +1,58 @@
 const PROYECTOS = [
   {
+    "titulo": "Hokuto no Ken",
+    "id": "hokuto-no-ken",
+    "estado": "Disponible",
+    "tipo": "port",
+    "motor": "",
+    "consolas": [
+      "R36S",
+      "R36S Max"
+    ],
+    "color": "gold",
+    "fecha": "2026-12-29",
+    "descripcion": "Shinpan no Sōsōsei Kengō Retsuden es un juego de lucha en 2D de PlayStation 2. El port para Linux ARM64 conserva la imagen 4:3 a 640 × 480. PortsDani registró 59,75 FPS de media en combate en R36S Max.",
+    "imagen": "assets/juegos/hokuto-no-ken.jpg",
+    "fuenteImagen": "https://www.japanzon.com/en/game/34314-sega-hokuto-no-ken-fist-of-the-north-star-for-playstation-2-4974365831882.html",
+    "creditoImagen": "Carátula japonesa de PS2 · JapanZon",
+    "origen": "PS2",
+    "version": "NTSC-J",
+    "lanzamiento": true,
+    "fps": {
+      "promedio": 59.75,
+      "estimado": false
+    },
+    "resumen": "PS2 Japón · SLPM-66660 · Versión 1.00",
+    "nota": "El ZIP de 10,57 MiB requiere tu propia ISO japonesa. Puedes jugar directamente desde la ISO o preparar una copia compacta de 520,23 MiB en Windows.",
+    "detalles": [
+      {
+        "titulo": "Instalación",
+        "numerado": true,
+        "puntos": [
+          "Extrae Hokuto no Ken.sh y la carpeta hokutonoken en ports/.",
+          "Coloca una sola ISO SLPM-66660 en ports/hokutonoken/gamedata/.",
+          "Abre Hokuto no Ken desde Ports. Si usas la ISO directa, déjala en la tarjeta."
+        ]
+      },
+      {
+        "titulo": "Controles",
+        "puntos": [
+          "Usa la cruceta o el stick izquierdo para moverte. Los botones superior, derecho, inferior e izquierdo corresponden a Triángulo, Círculo, Cruz y Cuadrado.",
+          "Start inicia o pausa. R3 muestra u oculta los FPS. Select + Start vuelve a Ports."
+        ]
+      },
+      {
+        "titulo": "Guardado y ayuda",
+        "puntos": [
+          "Respalda hokutonoken/state/hokuto.ps2 para conservar tu partida. Si el juego se cierra, revisa hokutonoken/logs/ports.log."
+        ]
+      }
+    ],
+    "repositorio": "https://github.com/Riosporteador124/hokuto-no-ken-r36s",
+    "release": "https://github.com/Riosporteador124/hokuto-no-ken-r36s/releases/tag/2026-12-29",
+    "descarga": "https://github.com/Riosporteador124/hokuto-no-ken-r36s/releases/download/2026-12-29/hokuto-no-ken-r36s.zip"
+  },
+  {
     "titulo": "Virtua Fighter 4 Evolution",
     "id": "virtua-fighter-4-evolution",
     "estado": "Disponible",

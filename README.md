@@ -29,6 +29,7 @@ Sistemas compatibles según Dani · dArkOSClone, ArkOSClone, dArkOSRE, dArkOSEN 
 
 | Juego | Versión | Archivos de tu copia |
 |---|---|---|
+| [Hokuto no Ken](https://github.com/Riosporteador124/hokuto-no-ken-r36s) | Disponible · 59,75 FPS de media en combate | PS2 Japón · SLPM-66660 |
 | [Virtua Fighter 4 Evolution](https://github.com/Riosporteador124/virtua-fighter-4-evolution-r36s) | R8.4 · Disponible · 32–59 FPS | PS2 PAL Europa · SLES-51616 |
 | [Astalon: Tears of the Earth](https://github.com/Riosporteador124/ports-by-dani/releases/tag/astalon-2026-12-28) | Switch · Ola 13 · Disponible · 40 FPS estables | Base v0 (1.0.0) · Archivos extraídos |
 | [Teslagrad](https://github.com/Riosporteador124/teslagrad-r36s) | Android 2.2 ARM64 | APK + OBB main.96 o XAPK completo |
@@ -123,10 +124,11 @@ Elige el juego para abrir su guía o su publicación en GitHub. La plataforma in
 </details>
 
 <details>
-<summary><strong>PS2 · 3 ports</strong></summary>
+<summary><strong>PS2 · 4 ports</strong></summary>
 
 - [Bloody Roar 3](https://github.com/Riosporteador124/bloody-roar-3-r36s) · R36S · En pruebas
 - [Contra Shattered Soldier](https://github.com/Riosporteador124/contra-shattered-soldier-r36s) · R36S
+- [Hokuto no Ken](https://github.com/Riosporteador124/hokuto-no-ken-r36s) · R36S / R36S Max · Disponible · 59,75 FPS de media en combate
 - [Virtua Fighter 4 Evolution](https://github.com/Riosporteador124/virtua-fighter-4-evolution-r36s) · R36S / R36S Max · Disponible · 32–59 FPS
 
 </details>
