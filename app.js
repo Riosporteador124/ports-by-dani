@@ -30,7 +30,11 @@ const icon = name => '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="
 const escape = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'}[char]));
 const normalized = value => String(value).toLocaleLowerCase('es').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 const el = id => document.getElementById(id);
+for (const project of PROYECTOS) {
+  Object.assign(project, window.GAMEPLAY?.[project.id] || {generos: [], capturas: []});
+}
 const groups = [
+  { key: 'generos', title: 'Por género', icon: 'game', defaults: [] },
   { key: 'origen', title: 'Plataforma de origen', icon: 'layers', defaults: ['Android', 'Switch', 'PC', 'PS2', 'Xbox'] },
   { key: 'consolas', title: 'Por consola', icon: 'console', defaults: ['R36S', 'R36 Max'] },
   { key: 'motor', title: 'Por motor', icon: 'engine', defaults: ['Unity', 'GameMaker', 'Godot', 'Otros'] },
@@ -89,17 +93,17 @@ function coverUrl(project) {
   return projectUrl(project.imagen);
 }
 
-function card(project) {
+function card(project, index) {
   const badges = tags(project);
-  const image = coverUrl(project);
+  const image = project.capturas[0]?.[0] || coverUrl(project);
   const open = ' data-project="' + escape(project.id) + '"';
   const sample = project.ejemplo ? '<span class="sample">EJEMPLO</span>' : project.lanzamiento ? '<span class="sample release-badge">NUEVO</span>' : '';
   const summary = project.resumen ? '<p class="card-summary">' + escape(project.resumen) + '</p>' : '';
-  return '<article class="card" data-color="' + escape(project.color) + '">' +
+  return '<article class="card" data-index="' + index + '" data-color="' + escape(project.color) + '">' +
     '<div class="cover' + (project.estado === 'Próximamente' ? ' upcoming' : '') + '">' +
-      sample + (image ? '<img loading="lazy" src="' + escape(image) + '" alt="">' : icon(project.estado === 'Próximamente' ? 'clock' : 'game')) + '</div>' +
+      sample + (image ? '<img loading="lazy" decoding="async" referrerpolicy="no-referrer" src="' + escape(image) + '" alt="">' : icon(project.estado === 'Próximamente' ? 'clock' : 'game')) + '</div>' +
     '<div class="card-body"><h3><button type="button"' + open + '>' + escape(project.titulo) + '</button></h3>' +
-    summary + '<div class="tags">' + badges.origin + badges.console + badges.engine + badges.fps + badges.systems + '</div>' +
+    '<p class="genres">' + escape(project.generos.join(' · ')) + '</p>' + summary + '<div class="tags">' + badges.origin + badges.console + badges.engine + badges.fps + badges.systems + '</div>' +
     '<div class="card-meta">' + badges.version + badges.status +
     '<button type="button" class="card-cta" aria-label="Ver ficha de ' + escape(project.titulo) + '"' + open + '>' + icon('arrow') + '</button></div></div></article>';
 }
@@ -113,7 +117,7 @@ function makeFilters() {
     if (upcoming && group.key === 'motor' && !filterProjects.some(project => project.motor)) return '';
     return '<details open class="filter-group"><summary><span data-icon="' + group.icon + '"></span>' +
       group.title + '<span class="chevron" data-icon="chevron"></span></summary><div class="filter-options">' +
-      [...values].map(value => '<label><input type="checkbox" name="' + group.key + '" value="' +
+      [...values].sort(group.key === 'generos' ? (a,b) => a.localeCompare(b,'es') : () => 0).map(value => '<label><input type="checkbox" name="' + group.key + '" value="' +
         escape(value) + '">' + escape(value) + '</label>').join('') + '</div></details>';
   }).join('');
   el('filters').querySelectorAll('[data-icon]').forEach(node => node.innerHTML = icon(node.dataset.icon));
@@ -128,7 +132,7 @@ function renderCatalog() {
     (section !== 'lanzamientos' || project.lanzamiento)
   );
   const results = categoryProjects.filter(project => {
-    const haystack = normalized([project.titulo, project.origen, project.resumen, project.descripcion, project.motor, project.estado, ...project.consolas].join(' '));
+    const haystack = normalized([project.titulo, ...project.generos, project.origen, project.resumen, project.descripcion, project.motor, project.estado, ...project.consolas].join(' '));
     return query.every(word => haystack.includes(word)) && groups.every(group => {
       const selected = selections.getAll(group.key);
       const values = [project[group.key]].flat();
@@ -151,10 +155,19 @@ function renderCatalog() {
   el('catalog-title').textContent = section === 'inicio' ? 'Catálogo' : section === 'lanzamientos' ? 'Novedades' : upcoming ? 'Próximamente' : 'Todos los ports';
   el('catalog-intro').hidden = false;
   el('catalog-intro').textContent = upcoming ? 'Ports de Xbox · Los recuadros indican los sistemas previstos.' : 'Según Dani, en la mayoría de los juegos con cifras de FPS el rendimiento se mantuvo estable de principio a fin. El símbolo ≈ indica un promedio estimado.';
+  el('catalog-intro').textContent += ' Las capturas son de referencia y pueden variar en la consola.';
   el('result-count').textContent = results.length + (results.length === 1 ? ' port' : ' ports') +
     (results.length && results.every(project => project.ejemplo) ? ' · Muestra' : '');
   el('cards').innerHTML = results.map(card).join('');
   for (const image of el('cards').querySelectorAll('.cover img')) {
+    const project = results[image.closest('.card').dataset.index];
+    const sources = [...project.capturas.slice(1).map(pair => pair[0]), coverUrl(project)];
+    const retry = () => {
+      const next = sources.shift();
+      if (next && next !== image.src) image.src = next;
+      else image.remove();
+    };
+    image.addEventListener('error', retry);
     const fitCover = () => {
       const ratio = image.naturalWidth / image.naturalHeight;
       if (ratio > 1.92 || ratio < 1.55) {
@@ -163,7 +176,8 @@ function renderCatalog() {
         frame.style.setProperty('--art', 'url("' + image.src + '")');
       }
     };
-    if (image.complete) fitCover();
+    if (image.complete && image.naturalWidth) fitCover();
+    else if (image.complete) { retry(); image.addEventListener("load", fitCover, {once:true}); }
     else image.addEventListener('load', fitCover, {once:true});
   }
   el('empty').hidden = results.length !== 0;
@@ -212,11 +226,46 @@ function resetFilters() {
 }
 
 function detail(project) {
-  const image = coverUrl(project);
-  el('detail-image').hidden = !image;
-  if (image) el('detail-image').src = image;
+  const gallery = el('gallery');
+  const controls = el('gallery-controls');
+  const source = el('shot-source');
+  const shots = [...project.capturas, [coverUrl(project), project.fuenteImagen]];
+  const failed = new Set();
+  function show(index) {
+    const [url, origin] = shots[index];
+    const cover = index === project.capturas.length;
+    const img = new Image();
+    img.id = 'detail-image';
+    img.referrerPolicy = 'no-referrer';
+    img.alt = (cover ? 'Portada de ' : 'Gameplay de ') + project.titulo;
+    el('detail-image').replaceWith(img);
+    source.hidden = !projectUrl(origin);
+    source.href = projectUrl(origin);
+    source.textContent = cover ? 'Fuente de la portada ↗' : 'Fuente de la captura ↗';
+    el('shot-note').textContent = cover ? 'Portada' : 'Gameplay de referencia · Puede variar en R36S y Max';
+    [...controls.children].forEach((btn,i) => btn.setAttribute('aria-pressed', String(i === index)));
+    img.onerror = () => {
+      if (!img.isConnected) return;
+      failed.add(index);
+      controls.children[index].disabled = true;
+      const next = shots.findIndex((_,i) => !failed.has(i));
+      if (next >= 0) show(next);
+      else gallery.hidden = true;
+    };
+    img.src = url;
+  }
+  controls.replaceChildren();
+  shots.forEach((_,i) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = i === project.capturas.length ? 'Portada' : 'Captura ' + (i+1);
+    button.onclick = () => show(i);
+    controls.append(button);
+  });
+  gallery.hidden = false;
+  show(0);
   el('detail-title').textContent = project.tituloDetalle || project.titulo;
-  el('detail-type').textContent = 'PORT' + (project.ejemplo ? ' / FICHA DE EJEMPLO' : '');
+  el('detail-type').textContent = (project.generos.join(' · ') || 'PORT') + (project.ejemplo ? ' / FICHA DE EJEMPLO' : '');
   el('detail-tags').innerHTML = Object.values(tags(project)).join('');
   el('detail-description').textContent = project.descripcion;
   const guide = el('detail-guide');
@@ -229,7 +278,7 @@ function detail(project) {
   }).join('') + (project.nota ? '<p class="detail-note">' + escape(project.nota) + '</p>' : '');
   const credit = el('detail-credit');
   credit.hidden = !project.creditoImagen;
-  credit.textContent = project.creditoImagen || '';
+  credit.textContent = project.creditoImagen ? 'Portada · ' + project.creditoImagen : '';
   if (project.fuenteImagen && /^https:\/\//.test(project.fuenteImagen)) {
     const source = document.createElement('a');
     source.href = project.fuenteImagen;
