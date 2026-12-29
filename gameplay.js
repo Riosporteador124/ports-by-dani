@@ -435,8 +435,12 @@ window.GAMEPLAY = {
     ],
     "capturas": [
       [
-        "https://kotaku.com/igdb/image/upload/t_original/scfvby.jpg",
+        "https://images.igdb.com/igdb/image/upload/t_720p/scfvby.jpg",
         "https://kotaku.com/games/super-mario-2d-world-deluxe/gallery/1"
+      ],
+      [
+        "https://images.igdb.com/igdb/image/upload/t_original/scfvby.jpg",
+        "https://www.igdb.com/games/super-mario-2d-world-deluxe/presskit"
       ]
     ]
   },
@@ -737,12 +741,12 @@ window.GAMEPLAY = {
     ],
     "capturas": [
       [
-        "https://the-nextlevel.com/reviews/ps2/contra_shattered_soldier/contra_shattered_1.jpg",
-        "https://the-nextlevel.com/reviews/ps2/contra_shattered_soldier/"
+        "https://www.oldgamehermit.com/wp-content/uploads/2023/03/contrass1.png",
+        "https://www.oldgamehermit.com/2023/04/review-contra-shattered-soldier/"
       ],
       [
-        "https://www.the-nextlevel.com/reviews/ps2/contra_shattered_soldier/contra_shattered_4.jpg",
-        "https://www.the-nextlevel.com/reviews/ps2/contra_shattered_soldier/"
+        "https://www.gamezone.de/screenshots/1280x/2003/02/contra30.jpg",
+        "https://www.gamezone.de/Contra-Shattered-Soldier-Spiel-20384/Tests/Contra-Shattered-Soldier-im-Gamezone-Test-988912/"
       ]
     ]
   },
@@ -809,12 +813,12 @@ window.GAMEPLAY = {
     ],
     "capturas": [
       [
-        "https://cdn.pokeliberty.net/resource_description_images/bc16f48b-f1a1-4ad4-b35d-7b0b9e4a2dbd",
-        "https://eeveeexpo.com/threads/8972/"
+        "https://images.igdb.com/igdb/image/upload/t_720p/sctpqd.jpg",
+        "https://kotaku.com/games/pokemon-consonancia"
       ],
       [
-        "https://kotaku.com/igdb/image/upload/t_720p/sctpqd.jpg",
-        "https://kotaku.com/games/pokemon-consonancia"
+        "https://pbs.twimg.com/media/HBcLmZkWkAASTc8.jpg",
+        "https://x.com/pkmnconsonancia"
       ]
     ]
   },
@@ -988,12 +992,12 @@ window.GAMEPLAY = {
     ],
     "capturas": [
       [
-        "https://gamewatcher-images.s3.amazonaws.com/image/file/3/2f/59873/00181450.jpg",
-        "https://www.gamewatcher.com/reviews/scarface-the-world-is-yours-review/10116"
+        "https://images.stopgame.ru/uploads/images/575098/form/2025/10/22/3c29fd4202ed116c369c40822d013d02.jpg",
+        "https://stopgame.ru/newsdata/69244/pereizdanie_ekshena_scarface_the_world_is_yours_sluchayno_vykatili_na_pk_ranshe_vremeni"
       ],
       [
-        "https://cdn.gamekult.com/images/news/30/3050866367/scarface-the-world-is-yours-ressuscite-sur-pc-avec-de-l-ia-generative-ac959a96.jpg",
-        "https://www.gamekult.com/actualite/scarface-the-world-is-yours-ressuscite-sur-pc-avec-de-l-ia-generative-3050866367.html"
+        "https://cdn.mobygames.com/screenshots/11198312-scarface-the-world-is-yours-windows-in-front-of-your-mansion.jpg",
+        "https://www.mobygames.com/game/25362/scarface-the-world-is-yours/screenshots/windows/352137/"
       ]
     ]
   }
