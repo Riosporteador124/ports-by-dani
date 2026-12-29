@@ -49,8 +49,37 @@ const states = {
 };
 const pages = {
   tutoriales: {
-    title: 'Tutoriales',
-    html: '<p>Antes de instalar un port, abre su ficha y revisa las consolas compatibles.</p><ol><li>Descarga el archivo desde la ficha y lee las instrucciones del proyecto.</li><li>Comprueba si requiere archivos de una copia del juego o una versión concreta del sistema.</li><li>Copia tus originales y partidas fuera de la microSD. Algunos preparadores eliminan las copias utilizadas de gamedata al validar la instalación.</li><li>Extrae el ZIP en ports/ y deja el lanzador .sh junto a la carpeta del juego. Sigue las instrucciones de la ficha para preparar los datos y abre el juego desde Ports.</li></ol><a class="button" href="#ports">Ver catálogo ' + icon('arrow') + '</a>'
+    title: '¿Qué necesitas para instalar un port?',
+    html: `<p>Descarga el ZIP del port y reúne los archivos de tu propia copia del juego. Comprueba en la ficha el modelo de consola, la versión del juego y el espacio libre necesario.</p>
+    <a class="how-link" href="#preparador">¿Qué es el preparador de datos de Windows? ${icon('arrow')}</a>
+    <div class="requirements-grid">
+      <section><h3>Switch</h3><strong>NSP base + prod.keys</strong><p>Coloca el NSP de la edición compatible y el archivo <code>prod.keys</code> de tu propia Switch en la carpeta <code>gamedata/</code> del port. Una actualización o un DLC por sí solos no sirven. Mantén tus claves en privado.</p></section>
+      <section><h3>Android</h3><strong>APK de la versión indicada</strong><p>Revisa la arquitectura (ARMv7 o ARM64) y el número de versión. Teslagrad y Wonder Boy requieren también su OBB. Usa un XAPK completo solo si la ficha lo admite.</p></section>
+      <section><h3>PC · Windows</h3><strong>Archivos del juego instalado</strong><p>Respeta los nombres y las subcarpetas. Algunos ports de Unity piden <code>_Data</code> y <code>MonoBleedingEdge</code>. Otros, como Warcraft III, usan archivos <code>.mpq</code>. Revisa la lista de tu juego.</p></section>
+      <section><h3>PC · Fangames de Pokémon</h3><strong>Carpeta o archivo del fangame</strong><p>Copia la versión de Windows del fangame en <code>gamedata/</code>. La mayoría admite carpetas, ZIP, RAR o 7z. Para Pokémon Iberia copia Game.rgssad, Game.ini, Audio y Fonts. El ZIP del port se extrae por separado.</p></section>
+      <section><h3>PlayStation 2</h3><strong>Una ISO de tu disco</strong><p>Comprueba la región, el código de disco y la revisión. Coloca la ISO en <code>gamedata/</code>. Para Contra Shattered Soldier, ten en cuenta que la ISO supera el límite de tamaño de FAT32.</p></section>
+      <section><h3>Xbox original</h3><strong>Próximamente</strong><p>Los requisitos de cada juego se publicarán con su descarga. Consulta la sección <a href="#proximamente">Próximamente</a>.</p></section>
+    </div>
+    <h3>Cómo instalarlo en tu consola</h3>
+    <ol><li>Guarda una copia del juego y de tus partidas fuera de la microSD. Algunos preparadores borran los archivos de entrada al terminar.</li>
+    <li>Extrae el ZIP del port en <code>ports/</code>. Deja el lanzador <code>.sh</code> junto a la carpeta del juego.</li>
+    <li>Copia los datos en la ruta de la ficha. Suele ser <code>gamedata/</code>, aunque Sword of Xolan usa <code>entrada/</code>.</li>
+    <li>Abre el juego desde Ports y espera a que termine la preparación inicial. Si la ficha ofrece la opción de Windows, también puedes preparar los datos en tu PC antes de copiarlos a la microSD.</li></ol>
+    <a class="button" href="#ports">Ver catálogo ${icon('arrow')}</a>`
+  },
+  preparador: {
+    title: '¿Qué es el preparador de datos de Windows?',
+    html: `<p>Es una herramienta incluida en algunos ports que comprueba y organiza los archivos de tu copia del juego en el PC. Así puedes hacer la preparación inicial antes de pasar el port a la microSD. El juego se abre después en la consola.</p>
+    <h3>¿Necesito una PC?</h3>
+    <p>Si la ficha indica preparación automática en la consola, puedes iniciar el juego desde Ports. Usa la opción de Windows cuando el ZIP incluya el preparador y quieras hacer ese trabajo en tu PC.</p>
+    <h3>Cómo usarlo</h3>
+    <ol><li>Extrae el ZIP del port en una carpeta de Windows. Guarda una copia de tus originales en otro lugar, ya que algunos preparadores eliminan los archivos de entrada tras verificarlos.</li>
+    <li>Coloca los datos del juego en la ruta que indica la ficha. El preparador necesita esos archivos para funcionar.</li>
+    <li>Abre el archivo <code>.cmd</code> indicado en la guía. Por ejemplo, The Mummy Demastered incluye <code>Preparar en Windows.cmd</code> y Astalon usa <code>Preparar carpeta en Windows.cmd</code>.</li>
+    <li>Espera a que termine sin errores. Copia el lanzador <code>.sh</code> y la carpeta completa ya preparada en <code>ports/</code> de la microSD.</li>
+    <li>Inserta la tarjeta en la consola y abre el juego desde Ports.</li></ol>
+    <h3>¿Y si faltan archivos?</h3><p>Revisa la versión, la ruta y los nombres que indica la ficha. Si el ZIP incluye <code>VERSION REQUERIDA.txt</code>, compara los datos con ese archivo. Si no encuentras el preparador, sigue la instalación específica del port.</p>
+    <a class="button" href="#tutoriales">Ver requisitos por plataforma ${icon('arrow')}</a>`
   },
   info: {
     title: 'Acerca de Ports by Dani',
@@ -190,13 +219,13 @@ function renderCatalog() {
 function renderPage() {
   section = location.hash.slice(1);
   if (section === 'adaptadores') section = 'ports';
-  if (!['inicio', 'ports', 'lanzamientos', 'proximamente', 'tutoriales', 'actualizaciones', 'info'].includes(section)) section = 'inicio';
+  if (!['inicio', 'ports', 'lanzamientos', 'proximamente', 'tutoriales', 'preparador', 'actualizaciones', 'info'].includes(section)) section = 'inicio';
   document.querySelector('.hero').hidden=section!=='inicio';
   window.scrollTo(0,0);
   makeFilters();
   el('search').value = '';
   for (const link of document.querySelectorAll('[data-nav]')) {
-    if (link.dataset.nav === section) link.setAttribute('aria-current', 'page');
+    if (link.dataset.nav === (section === 'preparador' ? 'tutoriales' : section)) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
   }
   const showUpdates = section === 'actualizaciones';
@@ -223,6 +252,35 @@ function resetFilters() {
   el('filters').reset();
   el('search').value = '';
   renderCatalog();
+}
+
+function requirement(project) {
+  const specific = {
+    'teslagrad': 'APK 2.2 + OBB main.96, o XAPK completo de esa versión.',
+    'wonder-boy': 'APK 1.1.0 + OBB main.103, o XAPK completo de esa versión.',
+    'fifa-14-android': 'APK completo 1.3.6 con el OBB base incluido. El mod es opcional.',
+    'sword-of-xolan': 'APK 1.0.24 ARM64 en swordofxolan/entrada/.',
+    'pokemon-iberia': 'Versión 2.03 con Game.rgssad, Game.ini y las carpetas Audio y Fonts.',
+    'the-mummy-demastered': 'Carpeta completa del juego de Windows x86 en gamedata/Mummy_Data/.',
+    'max-payne-2': 'Instalación española con el ejecutable, DLL, e2driver, movies y los ocho archivos MP2_*.ras.',
+    'wild-guns-reloaded': 'Carpeta WildGunsReloaded_Data de tu instalación de Windows o el archivo comprimido compatible.',
+    'critadel': 'data.win, options.ini, text_test_0.txt y los 47 archivos audiogroup*.dat.',
+    'alien-hominid-hd': 'Carpeta data completa de PC, incluido data/game/alien.pak.',
+    'guilty-gear-x2-reload': 'Instalación de PC con ggx2.exe, los archivos cddata y el resto de datos de la guía.',
+    'warcraft-iii-r36s': 'war3.mpq y War3Patch.mpq. Para The Frozen Throne añade War3x.mpq y War3xlocal.mpq.',
+    'skullgirls-r36s': 'SkullGirls.exe, LOCALE.txt, ProgressionInit.txt, data01/ y Salmon/. Se necesita Python 3.'
+  };
+  if (project.estado === 'Próximamente') return 'Los requisitos se anunciarán con la descarga.';
+  if (specific[project.id]) return specific[project.id];
+  if (project.origen === 'Switch') return 'NSP base del juego y prod.keys de tu propia Switch, juntos en gamedata/.';
+  if (project.origen === 'PS2') return 'Una ISO de tu disco en gamedata/. Comprueba la región y la edición indicadas en esta ficha.';
+  if (project.origen === 'Android') {
+    const xapk = project.detalles?.some(group => group.puntos.some(line => line.includes('XAPK completo')));
+    return 'APK de la versión y arquitectura indicadas en la instalación.' + (xapk ? ' También se admite el XAPK completo de esa versión.' : '');
+  }
+  if (project.motor === 'RPG Maker XP') return 'Fangame de Windows en carpeta, ZIP, RAR o 7z dentro de gamedata/.';
+  if (project.motor === 'Unity' && project.origen === 'PC') return 'Datos de la versión de Windows indicada. Conserva la estructura de _Data y MonoBleedingEdge que se detalla abajo.';
+  return 'Consulta la edición y los archivos indicados en la guía del juego.';
 }
 
 function detail(project) {
@@ -272,6 +330,8 @@ function detail(project) {
   el('detail-type').textContent = (project.generos.join(' · ') || 'PORT') + (project.ejemplo ? ' / FICHA DE EJEMPLO' : '');
   el('detail-tags').innerHTML = Object.values(tags(project)).join('');
   el('detail-description').textContent = project.descripcion;
+  el('required-files').textContent = requirement(project);
+  el('windows-help').hidden = !project.detalles?.some(group => group.puntos.some(line => /Windows\.cmd/i.test(line)));
   const guide = el('detail-guide');
   guide.hidden = !project.detalles?.length && !project.nota;
   guide.innerHTML = (project.detalles ?? []).map(({titulo, puntos, numerado}) => {
@@ -322,7 +382,7 @@ el('cards').addEventListener('click', event => {
   if (button) detail(PROYECTOS.find(project => project.id === button.dataset.project));
 });
 el('details').addEventListener('click', event => {
-  if (event.target === el('details')) el('details').close();
+  if (event.target === el('details') || event.target.closest('.requirements a')) el('details').close();
 });
 for (const button of document.querySelectorAll('[data-view]')) {
   button.addEventListener('click', () => {
