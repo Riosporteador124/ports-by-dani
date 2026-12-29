@@ -30,9 +30,9 @@ Sistemas compatibles según Dani · dArkOSClone, ArkOSClone, dArkOSRE, dArkOSEN 
 | Juego | Versión | Archivos de tu copia |
 |---|---|---|
 | [Virtua Fighter 4 Evolution](https://github.com/Riosporteador124/virtua-fighter-4-evolution-r36s) | R8.4 · Disponible · 32–59 FPS | PS2 PAL Europa · SLES-51616 |
-| [Astalon: Tears of the Earth](https://github.com/Riosporteador124/ports-by-dani/releases/tag/astalon-2026-12-28) | Switch · Ola 13 | Base v0 (1.0.0) · Archivos extraídos |
+| [Astalon: Tears of the Earth](https://github.com/Riosporteador124/ports-by-dani/releases/tag/astalon-2026-12-28) | Switch · Ola 13 · Disponible · 40 FPS estables | Base v0 (1.0.0) · Archivos extraídos |
 | [Teslagrad](https://github.com/Riosporteador124/teslagrad-r36s) | Android 2.2 ARM64 | APK + OBB main.96 o XAPK completo |
-| [The Mummy Demastered](https://github.com/Riosporteador124/the-mummy-demastered-r36s) | R3 · Cámara 4:3 · En pruebas | Windows x86 · Unity 5.5.3p4 Mono |
+| [The Mummy Demastered](https://github.com/Riosporteador124/the-mummy-demastered-r36s) | R3 · Cámara 4:3 · Disponible · 45 FPS estables | Windows x86 · Unity 5.5.3p4 Mono |
 | [Bzzzt](https://github.com/Riosporteador124/bzzzt-r36s) | R2 | Windows x64 · Unity 2021.3.34f1 |
 | [Maiden Cops](https://github.com/Riosporteador124/maiden-cops-r36s) | v2.1 | Windows 1.2.2 |
 | [Wild Guns Reloaded](https://github.com/Riosporteador124/wild-guns-reloaded-r36s) | v4 · Pantalla completa | Windows x86 · Unity 5.5.0f3 |
@@ -70,7 +70,7 @@ Elige el juego para abrir su guía o su publicación en GitHub. La plataforma in
 - [Pokémon Z](https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-07) · R36S / R36 Max
 - [Skullgirls](https://github.com/Riosporteador124/skullgirls-r36s) · R36S
 - [Super Alloy Crush](https://github.com/Riosporteador124/super-alloy-crush-r36s) · R36S
-- [The Mummy Demastered](https://github.com/Riosporteador124/the-mummy-demastered-r36s) · R36S / R36 Max · En pruebas
+- [The Mummy Demastered](https://github.com/Riosporteador124/the-mummy-demastered-r36s) · R36S / R36 Max · Disponible · 45 FPS estables
 - [Warcraft III](https://github.com/Riosporteador124/warcraft-iii-r36s) · R36S
 - [Wild Guns Reloaded](https://github.com/Riosporteador124/wild-guns-reloaded-r36s) · R36S
 
@@ -108,7 +108,7 @@ Elige el juego para abrir su guía o su publicación en GitHub. La plataforma in
 
 - [20XX](https://github.com/Riosporteador124/ports-by-dani/releases/tag/ports-2026-11-17-20xx-30xx) · R36S / R36 Max
 - [30XX](https://github.com/Riosporteador124/ports-by-dani/releases/tag/30xx-2026-12-28) · R36S / R36 Max · En pruebas
-- [Astalon: Tears of the Earth](https://github.com/Riosporteador124/ports-by-dani/releases/tag/astalon-2026-12-28) · R36S / R36 Max · En pruebas
+- [Astalon: Tears of the Earth](https://github.com/Riosporteador124/ports-by-dani/releases/tag/astalon-2026-12-28) · R36S / R36 Max · Disponible · 40 FPS estables
 - [Bat Boy](https://github.com/Riosporteador124/ports-by-dani/releases/tag/bat-boy-2026-12-28) · R36S / R36 Max
 - [Berserk Boy](https://github.com/Riosporteador124/ports-by-dani/releases/tag/berserk-boy-2026-12-28) · R36S / R36 Max
 - [Blade Chimera](https://github.com/Riosporteador124/ports-by-dani/releases/tag/blade-chimera-2026-12-28) · R36S / R36 Max

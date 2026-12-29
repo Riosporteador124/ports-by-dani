@@ -57,10 +57,14 @@ const PROYECTOS = [
     "titulo": "Astalon: Tears of the Earth",
     "tipo": "port",
     "origen": "Switch",
-    "estado": "En pruebas",
+    "estado": "Disponible",
     "version": "Ola 13",
     "motor": "",
-    "fps": null,
+    "fps": {
+      "promedio": 40,
+      "estimado": false,
+      "estable": true
+    },
     "imagen": "assets/juegos/astalon.jpg",
     "creditoImagen": "Arte promocional · Steam",
     "fuenteImagen": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/256833618/movie_full.jpg?t=1620320399",
@@ -72,7 +76,7 @@ const PROYECTOS = [
     ],
     "color": "gold",
     "resumen": "Switch · Base v0 (1.0.0)",
-    "descripcion": "Alterna entre tres héroes para explorar la torre y superar sus trampas. El port requiere Linux ARM64 y OpenGL ES 3.2. Falta validar el funcionamiento en cada consola y sistema.",
+    "descripcion": "Alterna entre tres héroes para explorar la torre y superar sus trampas. El port requiere Linux ARM64 y OpenGL ES 3.2.",
     "nota": "Guarda los originales fuera de la tarjeta. Tras verificar los 13 archivos generados, el preparador retira las seis copias de entrada. Conserva guest/ y saves/ para mantener la instalación y las partidas.",
     "detalles": [
       {
@@ -105,10 +109,14 @@ const PROYECTOS = [
     "titulo": "The Mummy Demastered",
     "origen": "PC",
     "version": "R3 · Cámara 4:3",
-    "estado": "En pruebas",
+    "estado": "Disponible",
     "tipo": "port",
     "motor": "Unity",
-    "fps": null,
+    "fps": {
+      "promedio": 45,
+      "estimado": false,
+      "estable": true
+    },
     "color": "gold",
     "fecha": "2026-12-28",
     "lanzamiento": true,
@@ -126,7 +134,7 @@ const PROYECTOS = [
     "nombreTienda": "Steam",
     "resumen": "Windows de 32 bits · Unity 5.5.3p4 Mono",
     "descripcion": "Prueba la última versión de The Mummy Demastered, R3 · Cámara 4:3, con una instalación desde cero. En 640 × 480, la cámara recupera el ancho de referencia en zonas verticales y mantiene el encuadre en la R36S Max. Esta revisión amplía la detección gráfica de dArkOS RE.",
-    "nota": "El encuadre se comprobó en PC. Quedan pendientes las pruebas en consola y la conversión completa. Respalda los originales fuera de la tarjeta. Tras verificar la instalación, el preparador elimina las copias utilizadas de gamedata.",
+    "nota": "Respalda los originales fuera de la tarjeta. Tras verificar la instalación, el preparador elimina las copias utilizadas de gamedata.",
     "detalles": [
       {
         "titulo": "Instalación",
