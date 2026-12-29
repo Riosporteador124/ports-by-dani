@@ -128,7 +128,7 @@ const PROYECTOS = [
       "R36 Max"
     ],
     "color": "gold",
-    "resumen": "Switch · Base v0 (1.0.0)",
+    "resumen": "Switch · Base v0 (1.0.0) · Archivos ya extraídos",
     "descripcion": "Alterna entre tres héroes para explorar la torre y superar sus trampas. El port requiere Linux ARM64 y OpenGL ES 3.2.",
     "nota": "Guarda los originales fuera de la tarjeta. Tras verificar los 13 archivos generados, el preparador retira las seis copias de entrada. Conserva guest/ y saves/ para mantener la instalación y las partidas.",
     "detalles": [
@@ -136,7 +136,7 @@ const PROYECTOS = [
         "titulo": "Instalación",
         "numerado": true,
         "puntos": [
-          "Usa tu copia de Switch v0 (1.0.0), ID 01004A2013ACE000, con los archivos ya extraídos y sin cifrar. Reserva 400 MiB libres adicionales.",
+          "Usa tu copia de Switch v0 (1.0.0), ID 01004A2013ACE000, con los archivos ya extraídos y sin cifrar. Reserva 400 MiB libres adicionales. El port trabaja con esos archivos y no requiere que copies prod.keys a la consola portátil.",
           "Extrae Astalon - Tears of the Earth.sh y la carpeta astalon-switch/ juntos en ports/.",
           "Copia romfs.section (232 783 872 bytes) a astalon-switch/gamedata/. Dentro de gamedata/exefs/ coloca main, main.npdm, rtld, sdk y subsdk0. El preparador no admite NSP, XCI, RAR ni actualizaciones.",
           "Abre Astalon desde Ports o ejecuta Preparar carpeta en Windows.cmd en Windows x64 antes de copiar el port a la microSD."
@@ -226,7 +226,7 @@ const PROYECTOS = [
     "fuenteImagen": "https://www.nintendo.com/us/store/products/bat-boy-switch/",
     "creditoImagen": "Arte del juego · Nintendo",
     "motor": "",
-    "resumen": "Edición base v0",
+    "resumen": "Edición base v0 · El NSP requiere tu propio prod.keys",
     "descripcion": "Port para Linux ARM64 con preparación reanudable desde Ports. Utiliza los controladores gráficos del sistema.",
     "detalles": [
       {
@@ -236,6 +236,7 @@ const PROYECTOS = [
           "Requiere Linux ARM64 con glibc 2.27 o posterior, SDL2, EGL/GLES y ALSA.",
           "Extrae Bat Boy.sh y la carpeta batboy/ juntos en ports/ de la microSD.",
           "Copia el NSP base de tu edición de Switch (01008A7018472000) en batboy/gamedata/. Consulta los requisitos del ZIP y mantén en privado los archivos de tu consola.",
+          "Para usar el NSP, debes aportar el archivo prod.keys de tu propia Nintendo Switch. Sigue las indicaciones del ZIP y mantén tus claves en privado.",
           "Abre Bat Boy desde Ports y espera a que finalice la preparación."
         ]
       },
@@ -276,7 +277,7 @@ const PROYECTOS = [
     "fuenteImagen": "https://www.nintendo.com/us/store/products/blasphemous-2-switch/",
     "creditoImagen": "Arte del juego · Nintendo",
     "motor": "Unity",
-    "resumen": "Edición base 1.0.0",
+    "resumen": "Edición base 1.0.0 · El NSP requiere tu propio prod.keys",
     "descripcion": "La revisión R15h4 corrige el parpadeo del arranque y la respuesta de los enemigos. El texto y el audio se configuran por separado en Opciones → Juego.",
     "detalles": [
       {
@@ -286,6 +287,7 @@ const PROYECTOS = [
           "Reserva unos 4 GiB libres en la microSD para la primera preparación.",
           "Extrae Blasphemous 2.sh y la carpeta blasphemous2/ juntos en ports/ de la microSD.",
           "Copia el NSP base de tu edición de Switch (010040801A4C8000) en blasphemous2/gamedata/. Consulta los requisitos del ZIP y mantén en privado los archivos de tu consola.",
+          "Para usar el NSP, debes aportar el archivo prod.keys de tu propia Nintendo Switch. Sigue las indicaciones del ZIP y mantén tus claves en privado.",
           "Abre Blasphemous 2 desde Ports y espera a que finalice la preparación."
         ]
       },
@@ -372,7 +374,7 @@ const PROYECTOS = [
     "fuenteImagen": "https://www.nintendo.com/us/store/products/berserk-boy-switch/",
     "creditoImagen": "Arte del juego · Nintendo",
     "motor": "",
-    "resumen": "Edición base",
+    "resumen": "Edición base · El NSP requiere tu propio prod.keys",
     "descripcion": "Imagen a pantalla completa y controles físicos.",
     "detalles": [
       {
@@ -381,6 +383,7 @@ const PROYECTOS = [
         "puntos": [
           "Extrae el lanzador .sh y la carpeta berserkboy/ juntos en ports/ de la microSD.",
           "Copia el NSP base de tu juego en berserkboy/gamedata/. Usa los archivos de tu propia consola que indica el ZIP. Conserva las claves en privado y deja fuera los DLC y las actualizaciones.",
+          "Para usar el NSP, debes aportar el archivo prod.keys de tu propia Nintendo Switch. Sigue las indicaciones del ZIP y mantén tus claves en privado.",
           "Abre el juego desde Ports y espera a que termine la preparación inicial."
         ]
       },
@@ -418,7 +421,7 @@ const PROYECTOS = [
     "fuenteImagen": "https://www.nintendo.com/us/store/products/bladechimera-switch/",
     "creditoImagen": "Arte del juego · Nintendo",
     "motor": "",
-    "resumen": "Edición base",
+    "resumen": "Edición base · El NSP requiere tu propio prod.keys",
     "descripcion": "Pantalla completa adaptada al panel. Requiere Linux ARM64 y glibc 2.27 o posterior.",
     "detalles": [
       {
@@ -427,6 +430,7 @@ const PROYECTOS = [
         "puntos": [
           "Extrae el lanzador .sh y la carpeta bladechimera/ juntos en ports/ de la microSD.",
           "Copia el NSP base de tu juego (01007FC01CF4E000) en bladechimera/gamedata/. Usa los archivos de tu propia consola que indica el ZIP. Conserva las claves en privado y deja fuera los DLC y las actualizaciones.",
+          "Para usar el NSP, debes aportar el archivo prod.keys de tu propia Nintendo Switch. Sigue las indicaciones del ZIP y mantén tus claves en privado.",
           "Abre el juego desde Ports y espera a que termine la preparación inicial."
         ]
       },
@@ -460,7 +464,7 @@ const PROYECTOS = [
     "fuenteImagen": "https://www.nintendo.com/us/store/products/blazing-chrome-switch/",
     "creditoImagen": "Arte del juego · Nintendo",
     "motor": "",
-    "resumen": "Edición base v0 · Preparación en consola ARM64",
+    "resumen": "Edición base v0 · Preparación en consola ARM64 · El NSP requiere tu propio prod.keys",
     "descripcion": "La consola prepara las texturas al abrir el juego por primera vez. En Windows solo puedes verificar el paquete. Esta versión no incluye el preparador de Windows.",
     "detalles": [
       {
@@ -469,6 +473,7 @@ const PROYECTOS = [
         "puntos": [
           "Extrae Blazing-Chrome-ARM64.zip en una carpeta nueva. Copia Blazing Chrome.sh y la carpeta blazingchrome/ juntos en ports/ de la microSD.",
           "Copia el NSP base de tu juego en blazingchrome/gamedata/. Usa los archivos de tu propia consola que indica el ZIP. Conserva las claves en privado y deja fuera los DLC y las actualizaciones.",
+          "Para usar el NSP, debes aportar el archivo prod.keys de tu propia Nintendo Switch. Sigue las indicaciones del ZIP y mantén tus claves en privado.",
           "Abre Blazing Chrome desde Ports. La caché de texturas se genera en la consola y se reutiliza en los siguientes arranques."
         ]
       },
@@ -502,7 +507,7 @@ const PROYECTOS = [
     "fuenteImagen": "https://www.nintendo.com/en-ca/store/products/mighty-goose-switch/",
     "creditoImagen": "Arte del juego · Nintendo",
     "motor": "",
-    "resumen": "Edición base",
+    "resumen": "Edición base · El NSP requiere tu propio prod.keys",
     "descripcion": "Prepara los datos de tu copia de Switch desde la consola. Conserva tus partidas al instalar una nueva versión.",
     "detalles": [
       {
@@ -511,6 +516,7 @@ const PROYECTOS = [
         "puntos": [
           "Extrae el lanzador .sh y la carpeta mightygoose/ juntos en ports/ de la microSD.",
           "Copia el NSP base de tu juego en mightygoose/gamedata/. Usa los archivos de tu propia consola que indica el ZIP. Conserva las claves en privado y deja fuera los DLC y las actualizaciones.",
+          "Para usar el NSP, debes aportar el archivo prod.keys de tu propia Nintendo Switch. Sigue las indicaciones del ZIP y mantén tus claves en privado.",
           "Abre el juego desde Ports y espera a que termine la preparación inicial."
         ]
       },
@@ -548,7 +554,7 @@ const PROYECTOS = [
     "fuenteImagen": "https://store.playstation.com/en-us/category/cf1645a7-a2e6-4151-8638-050cff3b1728/73",
     "creditoImagen": "Arte del juego · PlayStation Store",
     "motor": "",
-    "resumen": "Edición base",
+    "resumen": "Edición base · El NSP requiere tu propio prod.keys",
     "descripcion": "Preparación con barra de progreso y reanudación. La imagen se ajusta al tamaño del panel.",
     "detalles": [
       {
@@ -557,6 +563,7 @@ const PROYECTOS = [
         "puntos": [
           "Extrae el lanzador .sh y la carpeta savagehalloween/ juntos en ports/ de la microSD.",
           "Copia el NSP base de tu juego en savagehalloween/gamedata/. Usa los archivos de tu propia consola que indica el ZIP. Conserva las claves en privado y deja fuera los DLC y las actualizaciones.",
+          "Para usar el NSP, debes aportar el archivo prod.keys de tu propia Nintendo Switch. Sigue las indicaciones del ZIP y mantén tus claves en privado.",
           "Abre el juego desde Ports y espera a que termine la preparación inicial."
         ]
       },
@@ -590,7 +597,7 @@ const PROYECTOS = [
     "fuenteImagen": "https://store.playstation.com/en-us/product/UP0969-CUSA44456_00-TOUHOULUNANIGHTS",
     "creditoImagen": "Arte del juego · PlayStation Store",
     "motor": "",
-    "resumen": "Edición base",
+    "resumen": "Edición base · El NSP requiere tu propio prod.keys",
     "descripcion": "Imagen a pantalla completa. Requiere Linux ARM64 y glibc 2.27 o posterior.",
     "detalles": [
       {
@@ -599,6 +606,7 @@ const PROYECTOS = [
         "puntos": [
           "Extrae el lanzador .sh y la carpeta touhoulunanights/ juntos en ports/ de la microSD.",
           "Copia el NSP base de tu juego (0100D850131B0000) en touhoulunanights/gamedata/. Usa los archivos de tu propia consola que indica el ZIP. Conserva las claves en privado y deja fuera los DLC y las actualizaciones.",
+          "Para usar el NSP, debes aportar el archivo prod.keys de tu propia Nintendo Switch. Sigue las indicaciones del ZIP y mantén tus claves en privado.",
           "Abre el juego desde Ports y espera a que termine la preparación inicial."
         ]
       },
@@ -632,7 +640,7 @@ const PROYECTOS = [
     "fuenteImagen": "https://www.nintendo.com/us/store/products/vengeful-guardian-moonrider-switch/",
     "creditoImagen": "Arte del juego · Nintendo",
     "motor": "",
-    "resumen": "Edición base",
+    "resumen": "Edición base · El NSP requiere tu propio prod.keys",
     "descripcion": "Requiere PortMaster y OpenGL ES 3.0. Conserva moonrider/saves/ y consulta moonrider/logs/ports.log si falla el arranque.",
     "detalles": [
       {
@@ -641,6 +649,7 @@ const PROYECTOS = [
         "puntos": [
           "Extrae el lanzador .sh y la carpeta moonrider/ juntos en ports/ de la microSD.",
           "Copia el NSP base de tu juego (01003A8018E60000) en moonrider/gamedata/. Usa los archivos de tu propia consola que indica el ZIP. Conserva las claves en privado y deja fuera los DLC y las actualizaciones.",
+          "Para usar el NSP, debes aportar el archivo prod.keys de tu propia Nintendo Switch. Sigue las indicaciones del ZIP y mantén tus claves en privado.",
           "Abre el juego desde Ports y espera a que termine la preparación inicial."
         ]
       },
@@ -674,7 +683,7 @@ const PROYECTOS = [
     "fuenteImagen": "https://www.nintendo.com/es-mx/store/products/venture-kid-switch/",
     "creditoImagen": "Arte del juego · Nintendo",
     "motor": "",
-    "resumen": "Edición base",
+    "resumen": "Edición base · El NSP requiere tu propio prod.keys",
     "descripcion": "El primer arranque usa Python 3 de la consola para preparar los recursos del juego.",
     "detalles": [
       {
@@ -683,6 +692,7 @@ const PROYECTOS = [
         "puntos": [
           "Extrae el lanzador .sh y la carpeta venturekid/ juntos en ports/ de la microSD.",
           "Copia el NSP base de tu juego (010095B00DBC8000) en venturekid/gamedata/. Usa los archivos de tu propia consola que indica el ZIP. Conserva las claves en privado y deja fuera los DLC y las actualizaciones.",
+          "Para usar el NSP, debes aportar el archivo prod.keys de tu propia Nintendo Switch. Sigue las indicaciones del ZIP y mantén tus claves en privado.",
           "Abre el juego desde Ports y espera a que termine la preparación inicial."
         ]
       },
@@ -715,7 +725,7 @@ const PROYECTOS = [
     "tipo": "port",
     "estado": "En pruebas",
     "lanzamiento": true,
-    "resumen": "Edición base",
+    "resumen": "Edición base · El NSP requiere tu propio prod.keys",
     "color": "violet",
     "imagen": "assets/30xx.webp",
     "creditoImagen": "Arte promocional · Batterystaple Games / Steam",
@@ -2728,7 +2738,7 @@ const PROYECTOS = [
     "tipo": "port",
     "estado": "Jugable",
     "lanzamiento": true,
-    "resumen": "Corre muy bien · 100 % jugable",
+    "resumen": "Corre muy bien · 100 % jugable · El NSP requiere tu propio prod.keys",
     "color": "cyan",
     "imagen": "assets/20xx.webp",
     "creditoImagen": "Arte promocional · Batterystaple Games / Steam",
