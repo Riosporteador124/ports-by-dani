@@ -229,6 +229,8 @@ function detail(project) {
   const gallery = el('gallery');
   const controls = el('gallery-controls');
   const source = el('shot-source');
+  const switchPort = project.origen === 'Switch';
+  const isNintendoStore = url => switchPort && /^https?:\/\/(?:[\w-]+\.)*nintendo\.com\//i.test(url);
   const shots = [...project.capturas, [coverUrl(project), project.fuenteImagen]];
   const failed = new Set();
   function show(index) {
@@ -239,8 +241,10 @@ function detail(project) {
     img.referrerPolicy = 'no-referrer';
     img.alt = (cover ? 'Portada de ' : 'Gameplay de ') + project.titulo;
     el('detail-image').replaceWith(img);
-    source.hidden = !projectUrl(origin);
-    source.href = projectUrl(origin);
+    const link = isNintendoStore(origin) ? '' : projectUrl(origin);
+    source.hidden = !link;
+    if (link) source.href = link;
+    else source.removeAttribute('href');
     source.textContent = cover ? 'Fuente de la portada ↗' : 'Fuente de la captura ↗';
     el('shot-note').textContent = cover ? 'Portada' : 'Gameplay de referencia · Puede variar en R36S y Max';
     [...controls.children].forEach((btn,i) => btn.setAttribute('aria-pressed', String(i === index)));
@@ -279,7 +283,7 @@ function detail(project) {
   const credit = el('detail-credit');
   credit.hidden = !project.creditoImagen;
   credit.textContent = project.creditoImagen ? 'Portada · ' + project.creditoImagen : '';
-  if (project.fuenteImagen && /^https:\/\//.test(project.fuenteImagen)) {
+  if (!isNintendoStore(project.fuenteImagen) && project.fuenteImagen && /^https:\/\//.test(project.fuenteImagen)) {
     const source = document.createElement('a');
     source.href = project.fuenteImagen;
     source.target = '_blank';
@@ -290,7 +294,7 @@ function detail(project) {
   const download = projectUrl(project.descarga);
   const release = projectUrl(project.release);
   const repo = projectUrl(project.repositorio);
-  const storeUrl = projectUrl(project.tienda);
+  const storeUrl = switchPort ? '' : projectUrl(project.tienda);
   el('detail-actions').innerHTML =
     (download ? '<a class="button" href="' + escape(download) + '">' + icon('download') + 'Descargar port' + '</a>' : '') +
     (release ? '<a class="button secondary" href="' + escape(release) + '">Ver release ' + icon('arrow') + '</a>' : '') +

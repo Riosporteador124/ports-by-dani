@@ -128,17 +128,17 @@ const PROYECTOS = [
       "R36 Max"
     ],
     "color": "gold",
-    "resumen": "Switch · Base v0 (1.0.0) · Archivos ya extraídos",
+    "resumen": "Switch · Base v0 (1.0.0) · Requiere NSP y tu propio prod.keys",
     "descripcion": "Alterna entre tres héroes para explorar la torre y superar sus trampas. El port requiere Linux ARM64 y OpenGL ES 3.2.",
-    "nota": "Guarda los originales fuera de la tarjeta. Tras verificar los 13 archivos generados, el preparador retira las seis copias de entrada. Conserva guest/ y saves/ para mantener la instalación y las partidas.",
+    "nota": "Guarda una copia de tus archivos originales fuera de la microSD. Conserva guest/ y saves/ para mantener la instalación y las partidas.",
     "detalles": [
       {
         "titulo": "Instalación",
         "numerado": true,
         "puntos": [
-          "Usa tu copia de Switch v0 (1.0.0), ID 01004A2013ACE000, con los archivos ya extraídos y sin cifrar. Reserva 400 MiB libres adicionales. El port trabaja con esos archivos y no requiere que copies prod.keys a la consola portátil.",
+          "Necesitas el NSP base de tu copia de Astalon para Switch v0 (1.0.0), ID 01004A2013ACE000, y el archivo prod.keys de tu propia consola.",
           "Extrae Astalon - Tears of the Earth.sh y la carpeta astalon-switch/ juntos en ports/.",
-          "Copia romfs.section (232 783 872 bytes) a astalon-switch/gamedata/. Dentro de gamedata/exefs/ coloca main, main.npdm, rtld, sdk y subsdk0. El preparador no admite NSP, XCI, RAR ni actualizaciones.",
+          "Coloca el NSP base y tu archivo prod.keys en astalon-switch/gamedata/. Mantén tus claves en privado.",
           "Abre Astalon desde Ports o ejecuta Preparar carpeta en Windows.cmd en Windows x64 antes de copiar el port a la microSD."
         ]
       },
@@ -153,9 +153,7 @@ const PROYECTOS = [
     ],
     "repositorio": "",
     "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/astalon-2026-12-28",
-    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/astalon-2026-12-28/astalon.zip",
-    "tienda": "https://www.nintendo.com/us/store/products/astalon-tears-of-the-earth-switch/",
-    "nombreTienda": "Nintendo Switch"
+    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/astalon-2026-12-28/astalon.zip"
   },
   {
     "id": "the-mummy-demastered",
