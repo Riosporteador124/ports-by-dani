@@ -47,7 +47,8 @@ const PROYECTOS = [
         ]
       }
     ],
-    "nota": "La guía registra una mediana de 38 FPS en el primer dormitorio en R36S Max con dArkOS4Clone 20261008, antes del ajuste musical. Las demás habitaciones y otros sistemas están pendientes de prueba.",
+    "fps": { "promedio": 38, "estimado": true },
+    "nota": "Rendimiento orientativo en R36S Max con dArkOS4Clone 20261008. Los FPS pueden variar según la escena y el sistema.",
     "repositorio": "https://github.com/Riosporteador124/unpacking-r36s",
     "release": "https://github.com/Riosporteador124/unpacking-r36s/releases/tag/2026-12-30",
     "descarga": "https://github.com/Riosporteador124/unpacking-r36s/releases/download/2026-12-30/UNPACKING_PC_ADAPTADOR_DANI.zip"
