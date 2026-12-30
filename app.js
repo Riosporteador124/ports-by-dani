@@ -58,7 +58,7 @@ Object.assign(astalon, {
 });
 PROYECTOS.push(...[
   {
-    id: 'infernax', titulo: 'Infernax', generos: ['Metroidvania', 'Acción'],
+    id: 'infernax', release: 'https://github.com/Riosporteador124/ports-by-dani/releases/tag/infernax-ficha-2026-12-30', titulo: 'Infernax', generos: ['Metroidvania', 'Acción'],
     resumen: 'Regresa a una tierra maldita y decide a quién salvar.',
     descripcion: 'Alcedor vuelve de la guerra y encuentra su hogar invadido por demonios. Con una maza y un escudo, explora castillos, aprende hechizos y enfréntate a jefes. Tus decisiones cambian las misiones y el desenlace.',
     capturas: [
@@ -466,7 +466,9 @@ function detail(project) {
   const release = projectUrl(project.release);
   const repo = projectUrl(project.repositorio);
   const storeUrl = switchPort ? '' : projectUrl(project.tienda);
-  el('detail-actions').innerHTML = project.informativa ? '<p>Ficha informativa · Sin descarga</p>' :
+  el('detail-actions').innerHTML = project.informativa ?
+    (release ? '<a class="button secondary" href="' + escape(release) + '">Ver publicación en GitHub ' + icon('arrow') + '</a>' : '') +
+    '<p>Ficha informativa · Sin descarga</p>' :
     (download ? '<a class="button" href="' + escape(download) + '">' + icon('download') + (project.pendiente ? 'Descargar versión pendiente de corrección' : 'Descargar port') + '</a>' : '') +
     (release ? '<a class="button secondary" href="' + escape(release) + '">Ver release ' + icon('arrow') + '</a>' : '') +
     (repo ? '<a class="button secondary" href="' + escape(repo) + '">Ver repositorio ' + icon('arrow') + '</a>' : '') +
