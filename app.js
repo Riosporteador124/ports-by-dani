@@ -33,6 +33,43 @@ const el = id => document.getElementById(id);
 for (const project of PROYECTOS) {
   Object.assign(project, window.GAMEPLAY?.[project.id] || {generos: [], capturas: []});
 }
+// Fichas informativas sin archivos de distribución.
+const astalon = PROYECTOS.find(p => p.id === 'astalon');
+Object.assign(astalon, {
+  informativa: true, descarga: '', release: '', repositorio: '', tienda: '',
+  fuenteImagen: '', creditoImagen: '', detalles: [], nota: '',
+  resumen: 'Tres héroes, una torre llena de trampas y un pacto con la muerte.',
+  descripcion: 'Explora la Torre de la Serpiente con un guerrero, una arquera y un mago. Cambia de héroe para alcanzar nuevos pasadizos y usa los orbes que reúnes para mejorar al grupo después de cada derrota.',
+  pendiente: 'El preparador de datos está pendiente de corrección.'
+});
+PROYECTOS.push(...[
+  {
+    id: 'infernax', titulo: 'Infernax', generos: ['Metroidvania', 'Acción'],
+    resumen: 'Regresa a una tierra maldita y decide a quién salvar.',
+    descripcion: 'Alcedor vuelve de la guerra y encuentra su hogar invadido por demonios. Con una maza y un escudo, explora castillos, aprende hechizos y enfréntate a jefes. Tus decisiones cambian las misiones y el desenlace.',
+    color: 'gold', tinta: '#ffbb64', fondo: '#701e23'
+  },
+  {
+    id: 'cyber-shadow', titulo: 'Cyber Shadow', generos: ['Acción', 'Plataformas'],
+    resumen: 'Cruza una ciudad en ruinas a golpe de katana para rescatar a tu clan.',
+    descripcion: 'En las calles de Mekacity, Shadow combate a un ejército de máquinas. Cada ninja que rescatas te devuelve una técnica del clan. Combina saltos en pared, ataques en picado y carreras para atravesar las defensas de la ciudad.',
+    color: 'blue', tinta: '#69eeff', fondo: '#382475'
+  }
+].map(p => ({
+  ...p, tipo: 'port', origen: 'Switch', estado: 'Pendiente', fecha: '',
+  informativa: true, consolas: [...astalon.consolas], capturas: [], motor: ''
+})));
+
+function titleArt(project) {
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
+    <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#09091a"/><stop offset="1" stop-color="${project.fondo}"/></linearGradient></defs>
+    <rect width="640" height="360" fill="url(#sky)"/>
+    <g fill="${project.tinta}"><path d="M80 115h480v3H80zM80 241h480v3H80z"/>
+    <path d="M320 70l12 12-12 12-12-12zM320 265l12 12-12 12-12-12z"/>
+    <text x="320" y="201" font-family="monospace" font-size="64" font-weight="bold" text-anchor="middle" letter-spacing="3">${project.titulo.toUpperCase()}</text></g></svg>`;
+  return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+}
+
 const groups = [
   { key: 'generos', title: 'Por género', icon: 'game', defaults: [] },
   { key: 'origen', title: 'Plataforma de origen', icon: 'layers', defaults: ['Android', 'Switch', 'PC', 'PS2', 'Xbox'] },
@@ -118,7 +155,7 @@ function tags(project) {
   return {
     origin: '<span class="origin origin-' + escape(project.origen.toLowerCase()) + '" title="Plataforma de origen"><span class="sr">Origen · </span>' + escape(project.origen) + '</span>',
     console: project.consolas.length ? '<span class="tag models" aria-label="' + label.replace('Sistemas','Consolas') + '">' + icon('console') + project.consolas.map(name => '<span>' + escape(name) + '</span>').join('') + '</span>' : '',
-    systems: '<div class="systems" role="group" aria-label="' + label + '">' + tiles + '</div>',
+    systems: project.tinta ? '' : '<div class="systems" role="group" aria-label="' + label + '">' + tiles + '</div>',
     engine: project.motor ? '<span class="tag engine">' + icon('engine') + escape(project.motor) + '</span>' : '',
     fps: !fps ? '' : '<span class="tag fps" title="' + escape(fpsContext) + '">' +
       icon('gauge') + escape(fpsLabel) + '</span>',
@@ -128,7 +165,7 @@ function tags(project) {
 }
 
 function coverUrl(project) {
-  return projectUrl(project.imagen);
+  return project.tinta ? titleArt(project) : projectUrl(project.imagen);
 }
 
 function card(project, index) {
@@ -207,7 +244,7 @@ function renderCatalog() {
 
   el('catalog-title').textContent = section === 'inicio' ? 'Catálogo' : section === 'lanzamientos' ? 'Novedades' : section === 'pendientes' ? 'Ports pendientes' : upcoming ? 'Próximamente' : 'Todos los ports';
   el('catalog-intro').hidden = false;
-  el('catalog-intro').textContent = section === 'pendientes' ? 'Estos ports ya se publicaron y necesitan una corrección. Revisa el aviso de cada juego antes de instalarlo.' : upcoming ? 'Ports de Xbox · Los recuadros indican los sistemas previstos.' : 'Según Dani, en la mayoría de los juegos con cifras de FPS el rendimiento se mantuvo estable de principio a fin. El símbolo ≈ indica un promedio estimado.';
+  el('catalog-intro').textContent = section === 'pendientes' ? 'Consulta las fichas de estos juegos de Switch. Por ahora no hay descargas en esta sección.' : upcoming ? 'Ports de Xbox · Los recuadros indican los sistemas previstos.' : 'Según Dani, en la mayoría de los juegos con cifras de FPS el rendimiento se mantuvo estable de principio a fin. El símbolo ≈ indica un promedio estimado.';
   el('catalog-intro').textContent += ' Las capturas son de referencia. El rendimiento puede variar según la consola.';
   el('result-count').textContent = results.length + (results.length === 1 ? ' port' : ' ports') +
     (results.length && results.every(project => project.ejemplo) ? ' · Muestra' : '');
@@ -241,7 +278,9 @@ function renderCatalog() {
 }
 
 function renderPage() {
-  section = location.hash.slice(1);
+  const [route, id] = location.hash.slice(1).split('/');
+  section = route;
+  if (el('details').open) el('details').close();
   if (section === 'adaptadores') section = 'ports';
   if (!['inicio', 'ports', 'lanzamientos', 'pendientes', 'proximamente', 'tutoriales', 'preparador', 'actualizaciones', 'info'].includes(section)) section = 'inicio';
   document.querySelector('.hero').hidden=section!=='inicio';
@@ -269,6 +308,8 @@ function renderPage() {
     el('page-body').innerHTML = page.html;
   } else {
     renderCatalog();
+    const selected = PROYECTOS.find(p => p.id === id && p.informativa && inSection(p));
+    if (selected) detail(selected);
   }
 }
 
@@ -356,7 +397,8 @@ function detail(project) {
   el('detail-pending').hidden = !project.pendiente;
   el('detail-pending').textContent = project.pendiente || '';
   el('detail-description').textContent = project.descripcion;
-  el('required-files').textContent = requirement(project);
+  el('required-files').closest('aside').hidden = !!project.informativa;
+  el('required-files').textContent = project.informativa ? '' : requirement(project);
   el('windows-help').hidden = !project.detalles?.some(group => group.puntos.some(line => /Windows\.cmd/i.test(line)));
   const guide = el('detail-guide');
   guide.hidden = !project.detalles?.length && !project.nota;
@@ -381,7 +423,7 @@ function detail(project) {
   const release = projectUrl(project.release);
   const repo = projectUrl(project.repositorio);
   const storeUrl = switchPort ? '' : projectUrl(project.tienda);
-  el('detail-actions').innerHTML =
+  el('detail-actions').innerHTML = project.informativa ? '<p>Ficha informativa · Sin descarga</p>' :
     (download ? '<a class="button" href="' + escape(download) + '">' + icon('download') + (project.pendiente ? 'Descargar versión pendiente de corrección' : 'Descargar port') + '</a>' : '') +
     (release ? '<a class="button secondary" href="' + escape(release) + '">Ver release ' + icon('arrow') + '</a>' : '') +
     (repo ? '<a class="button secondary" href="' + escape(repo) + '">Ver repositorio ' + icon('arrow') + '</a>' : '') +
