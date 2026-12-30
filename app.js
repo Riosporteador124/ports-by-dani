@@ -36,6 +36,20 @@ for (const project of PROYECTOS) {
 // Fichas informativas sin archivos de distribución.
 const astalon = PROYECTOS.find(p => p.id === 'astalon');
 Object.assign(astalon, {
+  capturas: [...[
+    [
+        "https://images.nintendolife.com/screenshots/114884/large.jpg",
+        "https://www.nintendolife.com/reviews/switch-eshop/astalon_tears_of_the_earth"
+    ],
+    [
+        "https://www.nintendoworldreport.com/media/50971/1/2.jpg",
+        "https://www.nintendoworldreport.com/review/57340/astalon-tears-of-the-earth-switch-review"
+    ],
+    [
+        "https://img.itch.zone/aW1hZ2UvMTAwNTc0Ny81NzI4MzIyLnBuZw%3D%3D/original/0Eb4Pw.png",
+        "https://dangen-entertainment.itch.io/astalon-tears-of-the-earth"
+    ]
+], ...astalon.capturas],
   informativa: true, descarga: '', release: '', repositorio: '', tienda: '',
   fuenteImagen: '', creditoImagen: '', detalles: [], nota: '',
   resumen: 'Tres héroes, una torre llena de trampas y un pacto con la muerte.',
@@ -47,17 +61,45 @@ PROYECTOS.push(...[
     id: 'infernax', titulo: 'Infernax', generos: ['Metroidvania', 'Acción'],
     resumen: 'Regresa a una tierra maldita y decide a quién salvar.',
     descripcion: 'Alcedor vuelve de la guerra y encuentra su hogar invadido por demonios. Con una maza y un escudo, explora castillos, aprende hechizos y enfréntate a jefes. Tus decisiones cambian las misiones y el desenlace.',
+    capturas: [
+    [
+        "https://www.thearcadecrew.com/PressKit/Games/Infernax/images/Feb%202022%3A%20Alcedor/screenshot4.png",
+        "https://www.thearcadecrew.com/PressKit/project/Games/Infernax"
+    ],
+    [
+        "https://berzerkstudio.com/app/uploads/2023/06/infernax_screenshot_fullres5.png",
+        "https://berzerkstudio.com/presskit/infernaxpresskit/"
+    ],
+    [
+        "https://images.nintendolife.com/411c6515fb3d8/screenshot7.large.jpg",
+        "https://www.nintendolife.com/features/infernax-devs-discuss-gross-out-pixel-gore-and-calling-it-a-zeldavania"
+    ]
+],
     color: 'gold', tinta: '#ffbb64', fondo: '#701e23'
   },
   {
     id: 'cyber-shadow', titulo: 'Cyber Shadow', generos: ['Acción', 'Plataformas'],
     resumen: 'Cruza una ciudad en ruinas a golpe de katana para rescatar a tu clan.',
     descripcion: 'En las calles de Mekacity, Shadow combate a un ejército de máquinas. Cada ninja que rescatas te devuelve una técnica del clan. Combina saltos en pared, ataques en picado y carreras para atravesar las defensas de la ciudad.',
+    capturas: [
+    [
+        "https://www.nme.com/wp-content/uploads/2021/01/Cyber-Shadow-3-Credit-Immersive-VR-Education%402000x1125.jpg",
+        "https://www.nme.com/reviews/game-reviews/cyber-shadow-review-classic-8-bit-ninja-action-platformer-2864882"
+    ],
+    [
+        "https://images.nintendolife.com/screenshots/111922/900x.jpg",
+        "https://www.nintendolife.com/reviews/switch-eshop/cyber_shadow"
+    ],
+    [
+        "https://videochums.com/review/cyber-shadow-3.jpg",
+        "https://videochums.com/review/cyber-shadow"
+    ]
+],
     color: 'blue', tinta: '#69eeff', fondo: '#382475'
   }
 ].map(p => ({
   ...p, tipo: 'port', origen: 'Switch', estado: 'Pendiente', fecha: '',
-  informativa: true, consolas: [...astalon.consolas], capturas: [], motor: ''
+  informativa: true, consolas: [...astalon.consolas], motor: ''
 })));
 
 function titleArt(project) {
