@@ -75,7 +75,8 @@ PROYECTOS.push(...[
         "https://www.nintendolife.com/features/infernax-devs-discuss-gross-out-pixel-gore-and-calling-it-a-zeldavania"
     ]
 ],
-    color: 'gold', tinta: '#ffbb64', fondo: '#701e23'
+    color: 'gold', portadaPrimero: true, imagen: 'assets/juegos/infernax-cover.jpg',
+    creditoImagen: 'The Arcade Crew', fuenteImagen: 'https://www.thearcadecrew.com/PressKit/project/Games/Infernax'
   },
   {
     id: 'cyber-shadow', titulo: 'Cyber Shadow', generos: ['Acción', 'Plataformas'],
@@ -95,22 +96,14 @@ PROYECTOS.push(...[
         "https://videochums.com/review/cyber-shadow"
     ]
 ],
-    color: 'blue', tinta: '#69eeff', fondo: '#382475'
+    color: 'blue', portadaPrimero: true, imagen: 'assets/juegos/cyber-shadow-cover.jpg',
+    creditoImagen: 'Yacht Club Games · Nintendo Switch'
   }
 ].map(p => ({
   ...p, tipo: 'port', origen: 'Switch', estado: 'Sin descarga', fecha: '', fechaFicha: '2026-12-30',
   informativa: true, consolas: [...astalon.consolas], motor: ''
 })));
 
-function titleArt(project) {
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360">
-    <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#09091a"/><stop offset="1" stop-color="${project.fondo}"/></linearGradient></defs>
-    <rect width="640" height="360" fill="url(#sky)"/>
-    <g fill="${project.tinta}"><path d="M80 115h480v3H80zM80 241h480v3H80z"/>
-    <path d="M320 70l12 12-12 12-12-12zM320 265l12 12-12 12-12-12z"/>
-    <text x="320" y="201" font-family="monospace" font-size="64" font-weight="bold" text-anchor="middle" letter-spacing="3">${project.titulo.toUpperCase()}</text></g></svg>`;
-  return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
-}
 
 const groups = [
   { key: 'generos', title: 'Por género', icon: 'game', defaults: [] },
@@ -198,7 +191,7 @@ function tags(project) {
   return {
     origin: '<span class="origin origin-' + escape(project.origen.toLowerCase()) + '" title="Plataforma de origen"><span class="sr">Origen · </span>' + escape(project.origen) + '</span>',
     console: project.consolas.length ? '<span class="tag models" aria-label="' + label.replace('Sistemas','Consolas') + '">' + icon('console') + project.consolas.map(name => '<span>' + escape(name) + '</span>').join('') + '</span>' : '',
-    systems: project.tinta ? '' : '<div class="systems" role="group" aria-label="' + label + '">' + tiles + '</div>',
+    systems: project.portadaPrimero ? '' : '<div class="systems" role="group" aria-label="' + label + '">' + tiles + '</div>',
     engine: project.motor ? '<span class="tag engine">' + icon('engine') + escape(project.motor) + '</span>' : '',
     fps: !fps ? '' : '<span class="tag fps" title="' + escape(fpsContext) + '">' +
       icon('gauge') + escape(fpsLabel) + '</span>',
@@ -208,12 +201,12 @@ function tags(project) {
 }
 
 function coverUrl(project) {
-  return project.tinta ? titleArt(project) : projectUrl(project.imagen);
+  return projectUrl(project.imagen);
 }
 
 function card(project, index) {
   const badges = tags(project);
-  const image = project.capturas[0]?.[0] || coverUrl(project);
+  const image = project.portadaPrimero ? coverUrl(project) : project.capturas[0]?.[0] || coverUrl(project);
   const open = ' data-project="' + escape(project.id) + '"';
   const sample = project.ejemplo ? '<span class="sample">EJEMPLO</span>' : project.lanzamiento ? '<span class="sample release-badge">NUEVO</span>' : '';
   const notice = project.pendiente ? '<p class="pending-note">' + escape(project.pendiente) + '</p>' : '';
@@ -294,7 +287,7 @@ function renderCatalog() {
   el('cards').innerHTML = results.map(card).join('');
   for (const image of el('cards').querySelectorAll('.cover img')) {
     const project = results[image.closest('.card').dataset.index];
-    const sources = [...project.capturas.slice(1).map(pair => pair[0]), coverUrl(project)];
+    const sources = project.portadaPrimero ? project.capturas.map(pair => pair[0]) : [...project.capturas.slice(1).map(pair => pair[0]), coverUrl(project)];
     const retry = () => {
       const next = sources.shift();
       if (next && next !== image.src) image.src = next;
@@ -402,11 +395,13 @@ function detail(project) {
   const source = el('shot-source');
   const switchPort = project.origen === 'Switch';
   const isNintendoStore = url => switchPort && /^https?:\/\/(?:[\w-]+\.)*nintendo\.com\//i.test(url);
-  const shots = [...project.capturas, [coverUrl(project), project.fuenteImagen]];
+  const art = [coverUrl(project), project.fuenteImagen];
+  const shots = project.portadaPrimero ? [art, ...project.capturas] : [...project.capturas, art];
+  const coverIndex = shots.indexOf(art);
   const failed = new Set();
   function show(index) {
     const [url, origin] = shots[index];
-    const cover = index === project.capturas.length;
+    const cover = index === coverIndex;
     const img = new Image();
     img.id = 'detail-image';
     img.referrerPolicy = 'no-referrer';
@@ -433,7 +428,7 @@ function detail(project) {
   shots.forEach((_,i) => {
     const button = document.createElement('button');
     button.type = 'button';
-    button.textContent = i === project.capturas.length ? 'Portada' : 'Captura ' + (i+1);
+    button.textContent = i === coverIndex ? 'Portada' : 'Captura ' + (i < coverIndex ? i + 1 : i);
     button.onclick = () => show(i);
     controls.append(button);
   });
