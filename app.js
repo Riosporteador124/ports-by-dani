@@ -349,7 +349,7 @@ function renderPage() {
     el('page-body').innerHTML = page.html;
   } else {
     renderCatalog();
-    const selected = PROYECTOS.find(p => p.id === id && p.informativa && inSection(p));
+    const selected = PROYECTOS.find(p => p.id === id && inSection(p));
     if (selected) detail(selected);
   }
 }
