@@ -1,5 +1,21 @@
 // Cada captura contiene la URL externa y su página de origen.
 window.GAMEPLAY = {
+  "unpacking": {
+    "generos": [
+      "Puzles",
+      "Decoración"
+    ],
+    "capturas": [
+      [
+        "https://unpackinggame.com/wp-content/uploads/2020/08/doublesize-studioapt_kitchen_partpacked.png",
+        "https://www.unpackinggame.com/"
+      ],
+      [
+        "https://unpackinggame.com/wp-content/uploads/2020/08/Teen-Stuff.png",
+        "https://www.unpackinggame.com/"
+      ]
+    ]
+  },
   "good-pizza-great-pizza": {
     "generos": [
       "Simulación",

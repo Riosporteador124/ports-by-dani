@@ -1,5 +1,58 @@
 const PROYECTOS = [
   {
+    "titulo": "Unpacking",
+    "id": "unpacking",
+    "estado": "Disponible",
+    "tipo": "port",
+    "motor": "Unity",
+    "origen": "PC",
+    "color": "gold",
+    "consolas": [
+      "R36S",
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
+    ],
+    "fecha": "2026-12-30",
+    "lanzamiento": true,
+    "portadaPrimero": true,
+    "imagen": "assets/juegos/unpacking.webp",
+    "creditoImagen": "PortsDani",
+    "fuenteImagen": "https://github.com/Riosporteador124/unpacking-r36s",
+    "resumen": "Windows x64 · Build 20252641",
+    "descripcion": "Abre cajas y decide dónde va cada objeto. A través de ocho mudanzas, los objetos que conservas cuentan la historia de una vida. El port adapta el cursor, el giro y el zoom a los controles físicos de la consola.",
+    "detalles": [
+      {
+        "titulo": "Instalación",
+        "numerado": true,
+        "puntos": [
+          "Extrae Unpacking.sh y la carpeta unpacking en ports/ de tu microSD.",
+          "Copia Unpacking_Data completa y MonoBleedingEdge/etc de tu instalación de Windows x64 (build 20252641) en unpacking/gamedata/. Conserva las subcarpetas.",
+          "Deja 2 GiB libres adicionales y abre el juego en Ports. También puedes preparar los datos con Preparar en Windows.cmd en Windows x64."
+        ]
+      },
+      {
+        "titulo": "Controles",
+        "puntos": [
+          "Mueve el cursor con el stick izquierdo o la cruceta. Mantén L1 para moverlo con precisión.",
+          "El botón inferior o R1 abre cajas y coloca objetos. El botón derecho gira los objetos compatibles.",
+          "L2 y R2 ajustan el zoom. Start abre la pausa. R3 alterna el indicador de FPS."
+        ]
+      },
+      {
+        "titulo": "Partidas",
+        "puntos": [
+          "Conserva toda la carpeta unpacking/saves/ al actualizar. Los álbumes se guardan localmente en saves/albums/."
+        ]
+      }
+    ],
+    "nota": "La guía registra una mediana de 38 FPS en el primer dormitorio en R36S Max con dArkOS4Clone 20261008, antes del ajuste musical. Las demás habitaciones y otros sistemas están pendientes de prueba.",
+    "repositorio": "https://github.com/Riosporteador124/unpacking-r36s",
+    "release": "https://github.com/Riosporteador124/unpacking-r36s/releases/tag/2026-12-30",
+    "descarga": "https://github.com/Riosporteador124/unpacking-r36s/releases/download/2026-12-30/UNPACKING_PC_ADAPTADOR_DANI.zip"
+  },
+  {
     "titulo": "Good Pizza, Great Pizza",
     "id": "good-pizza-great-pizza",
     "estado": "Disponible",
