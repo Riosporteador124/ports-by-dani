@@ -1,5 +1,52 @@
 const PROYECTOS = [
   {
+    "titulo": "Good Pizza, Great Pizza",
+    "id": "good-pizza-great-pizza",
+    "estado": "Disponible",
+    "tipo": "port",
+    "motor": "Cocos2d-x",
+    "consolas": [
+      "R36S",
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
+    ],
+    "color": "gold",
+    "fecha": "2026-12-30",
+    "origen": "Android",
+    "lanzamiento": true,
+    "imagen": "https://www.goodpizzagreatpizza.com/images/gpgp_logo02.png",
+    "portadaPrimero": true,
+    "fuenteImagen": "https://www.goodpizzagreatpizza.com/",
+    "creditoImagen": "TapBlaze",
+    "resumen": "R6 · Android ARM64 5.64.2 · Compatibilidad limitada",
+    "descripcion": "Buena Pizza, Gran Pizza. Atiende pedidos, reparte los ingredientes y corta cada pizza al gusto del cliente. Los modos normal e infinito guardan el progreso por separado. R6 se preparó con un APK modificado de la compilación 2481. La compatibilidad con el APK oficial sigue pendiente.",
+    "detalles": [
+      {
+        "titulo": "Instalación",
+        "numerado": true,
+        "puntos": [
+          "Extrae Good Pizza, Great Pizza.sh y la carpeta goodpizza en ports/ de la microSD.",
+          "Coloca un solo APK compatible de Android ARM64 5.64.2 (2481) en goodpizza/gamedata/. El adaptador comprueba la biblioteca y los recursos. El APK se aporta por separado.",
+          "Deja unos 600 MiB adicionales libres. Abre el juego en Ports o usa Preparar en Windows.cmd en Windows x64. Conserva goodpizza/saves/ al actualizar."
+        ]
+      },
+      {
+        "titulo": "Controles",
+        "puntos": [
+          "Mueve el cursor con el stick izquierdo o la cruceta. Mantén L1 para ganar precisión.",
+          "Pulsa el botón inferior o R1 para tocar. Mantén pulsado para arrastrar la pala al horno o marcar el corte desde la rueda hasta el borde de la pizza.",
+          "R3 muestra los FPS. Select + Start sale del juego."
+        ]
+      }
+    ],
+    "nota": "La guía documenta pruebas del primer pedido en R36S Max con dArkOS4Clone. Los días posteriores y otros sistemas siguen pendientes de prueba.",
+    "repositorio": "",
+    "release": "https://github.com/Riosporteador124/ports-by-dani/releases/tag/good-pizza-r6",
+    "descarga": "https://github.com/Riosporteador124/ports-by-dani/releases/download/good-pizza-r6/GOOD_PIZZA_GREAT_PIZZA_ANDROID_ADAPTADOR_DANI.zip"
+  },
+  {
     "titulo": "Hokuto no Ken",
     "id": "hokuto-no-ken",
     "estado": "Disponible",
