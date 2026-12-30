@@ -1,5 +1,25 @@
 // Cada captura contiene la URL externa y su página de origen.
 window.GAMEPLAY = {
+  "good-pizza-great-pizza": {
+    "generos": [
+      "Simulación",
+      "Cocina"
+    ],
+    "capturas": [
+      [
+        "https://www.goodpizzagreatpizza.com/images/screens/gpgp_screen01.jpg",
+        "https://www.goodpizzagreatpizza.com/"
+      ],
+      [
+        "https://www.goodpizzagreatpizza.com/images/screens/gpgp_screen02.jpg",
+        "https://www.goodpizzagreatpizza.com/"
+      ],
+      [
+        "https://www.goodpizzagreatpizza.com/images/screens/gpgp_screen06.jpg",
+        "https://www.goodpizzagreatpizza.com/"
+      ]
+    ]
+  },
   "hokuto-no-ken": {
     "generos": [
       "Lucha"
