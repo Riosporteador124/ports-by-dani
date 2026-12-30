@@ -54,7 +54,7 @@ Object.assign(astalon, {
   fuenteImagen: '', creditoImagen: '', detalles: [], nota: '',
   resumen: 'Tres héroes, una torre llena de trampas y un pacto con la muerte.',
   descripcion: 'Explora la Torre de la Serpiente con un guerrero, una arquera y un mago. Cambia de héroe para alcanzar nuevos pasadizos y usa los orbes que reúnes para mejorar al grupo después de cada derrota.',
-  pendiente: 'El preparador de datos está pendiente de corrección.'
+  pendiente: '', estado: 'Sin descarga', fechaFicha: '2026-12-30'
 });
 PROYECTOS.push(...[
   {
@@ -98,7 +98,7 @@ PROYECTOS.push(...[
     color: 'blue', tinta: '#69eeff', fondo: '#382475'
   }
 ].map(p => ({
-  ...p, tipo: 'port', origen: 'Switch', estado: 'Pendiente', fecha: '',
+  ...p, tipo: 'port', origen: 'Switch', estado: 'Sin descarga', fecha: '', fechaFicha: '2026-12-30',
   informativa: true, consolas: [...astalon.consolas], motor: ''
 })));
 
@@ -123,6 +123,7 @@ const states = {
   'Jugable': { style: 'available', icon: 'check' },
   'Disponible': { style: 'available', icon: 'check' },
   'En pruebas': { style: 'testing', icon: 'flask' },
+  'Sin descarga': { style: 'testing', icon: 'info' },
   'Pendiente': { style: 'pending', icon: 'tool' },
   'Próximamente': { style: 'upcoming', icon: 'clock' },
   'En desarrollo': { style: 'dev', icon: 'tool' }
@@ -280,13 +281,13 @@ function renderCatalog() {
         const rank = state => order.includes(state) ? order.indexOf(state) : order.length;
         return rank(a.estado) - rank(b.estado) || b.fecha.localeCompare(a.fecha);
       }
-      default: return b.fecha.localeCompare(a.fecha);
+      default: return (b.fechaFicha || b.fecha).localeCompare(a.fechaFicha || a.fecha);
     }
   });
 
   el('catalog-title').textContent = section === 'inicio' ? 'Catálogo' : section === 'lanzamientos' ? 'Novedades' : section === 'pendientes' ? 'Ports pendientes' : upcoming ? 'Próximamente' : 'Todos los ports';
   el('catalog-intro').hidden = false;
-  el('catalog-intro').textContent = section === 'pendientes' ? 'Consulta las fichas de estos juegos de Switch. Por ahora no hay descargas en esta sección.' : upcoming ? 'Ports de Xbox · Los recuadros indican los sistemas previstos.' : 'Según Dani, en la mayoría de los juegos con cifras de FPS el rendimiento se mantuvo estable de principio a fin. El símbolo ≈ indica un promedio estimado.';
+  el('catalog-intro').textContent = section === 'pendientes' ? 'Aquí aparecen los ports que necesitan una corrección.' : upcoming ? 'Ports de Xbox · Los recuadros indican los sistemas previstos.' : 'Según Dani, en la mayoría de los juegos con cifras de FPS el rendimiento se mantuvo estable de principio a fin. El símbolo ≈ indica un promedio estimado.';
   el('catalog-intro').textContent += ' Las capturas son de referencia. El rendimiento puede variar según la consola.';
   el('result-count').textContent = results.length + (results.length === 1 ? ' port' : ' ports') +
     (results.length && results.every(project => project.ejemplo) ? ' · Muestra' : '');
@@ -322,6 +323,11 @@ function renderCatalog() {
 function renderPage() {
   const [route, id] = location.hash.slice(1).split('/');
   section = route;
+  if (route === 'pendientes' && PROYECTOS.some(p => p.informativa && p.id === id)) {
+    section = 'ports';
+    history.replaceState(null, '', '#ports/' + id);
+  }
+  document.querySelector('[data-nav="pendientes"]').hidden = !PROYECTOS.some(p => p.estado === 'Pendiente');
   if (el('details').open) el('details').close();
   if (section === 'adaptadores') section = 'ports';
   if (!['inicio', 'ports', 'lanzamientos', 'pendientes', 'proximamente', 'tutoriales', 'preparador', 'actualizaciones', 'info'].includes(section)) section = 'inicio';
