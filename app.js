@@ -362,6 +362,7 @@ function resetFilters() {
 
 function requirement(project) {
   const specific = {
+    'blasphemous-pc': 'Carpeta Blasphemous_Data completa del primer juego para Windows (Unity 2017.4.40f1 Mono). El archivo data.unity3d de referencia ocupa 182 050 510 bytes.',
     'teslagrad': 'APK 2.2 + OBB main.96, o XAPK completo de esa versión.',
     'wonder-boy': 'APK 1.1.0 + OBB main.103, o XAPK completo de esa versión.',
     'fifa-14-android': 'APK completo 1.3.6 con el OBB base incluido. El mod es opcional.',

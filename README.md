@@ -1,13 +1,13 @@
-<h1 align="center">Ports by Dani</h1>
+<h1 align="center">Portlandia</h1>
 
 <p align="center"><strong>Ports para R36S y R36S Max · Juegos para portátiles Linux ARM</strong></p>
 
 <p align="center">
-  <a href="https://riosporteador124.github.io/ports-by-dani/"><img src="assets/portsdani.png" width="300" alt="PORTSDANI · Abrir el catálogo"></a>
+  <a href="https://riosporteador124.github.io/ports-by-dani/"><img src="assets/portlandia.jpg" width="480" alt="PORTLANDIA · Abrir el catálogo"></a>
 </p>
 <p align="center">
   <a href="https://github.com/Riosporteador124/ports-by-dani/releases"><img src="https://img.shields.io/badge/Ver_descargas-ZIP-c81f35?style=for-the-badge" alt="Ver descargas en Releases"></a>
-  <a href="https://riosporteador124.github.io/ports-by-dani/#ports"><img src="https://img.shields.io/badge/Ports_by_Dani-Catálogo-24292f?style=for-the-badge" alt="Catálogo de Ports by Dani"></a>
+  <a href="https://riosporteador124.github.io/ports-by-dani/#ports"><img src="https://img.shields.io/badge/Portlandia-Catálogo-24292f?style=for-the-badge" alt="Catálogo de Portlandia"></a>
 </p>
 
 <p align="center">
@@ -83,7 +83,8 @@ Elige el juego para abrir su guía o su publicación en GitHub. La plataforma in
 - [🍎 Apple Knight](https://github.com/Riosporteador124/ports-by-dani/releases/tag/apple-knight-2026-12-28) · R36S / R36 Max
 - [Advent Neon](https://github.com/Riosporteador124/ports-by-dani/releases/tag/advent-neon-2026-12-28) · R36S / R36 Max
 - [Afterplace](https://github.com/Riosporteador124/ports-by-dani/releases/tag/afterplace-2026-12-28) · R36S / R36 Max
-- [Blasphemous](https://github.com/Riosporteador124/ports-by-dani/releases/tag/r36max-testing-2026-11-07) · R36S / R36 Max
+- [Blasphemous PC · Wave 4](https://github.com/Riosporteador124/blasphemous-pc-r36s/releases/tag/wave-4) · Port confirmado · [Repositorio](https://github.com/Riosporteador124/blasphemous-pc-r36s)
+- [Blasphemous (Android)](https://github.com/Riosporteador124/ports-by-dani/releases/tag/r36max-testing-2026-11-07) · R36S / R36 Max
 - [Cuphead Android](https://github.com/Riosporteador124/ports-by-dani/releases/tag/r36max-testing-2026-11-07) · R36S / R36 Max
 - [Dandara](https://github.com/Riosporteador124/ports-by-dani/releases/tag/dandara-2026-12-28) · R36S / R36 Max
 - [Dead Station 2](https://github.com/Riosporteador124/ports-by-dani/releases/tag/dead-station-2-2026-12-28) · R36S / R36 Max
