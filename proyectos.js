@@ -1,5 +1,51 @@
 const PROYECTOS = [
   {
+    "titulo": "Blasphemous PC",
+    "id": "blasphemous-pc",
+    "origen": "PC",
+    "tipo": "port",
+    "motor": "Unity",
+    "estado": "Disponible",
+    "color": "pink",
+    "consolas": [
+      "R36S",
+      "R36S Max",
+      "R36 Ultra",
+      "R36 Ultra X",
+      "R36 Max V2"
+    ],
+    "fecha": "2026-12-31",
+    "lanzamiento": true,
+    "portadaPrimero": true,
+    "imagen": "assets/blasphemous-oficial.webp",
+    "creditoImagen": "Carátula oficial · The Game Kitchen · Team17",
+    "resumen": "Wave 4 · Port confirmado · Vulkan",
+    "descripcion": "Encarna al Penitente y recorre Cvstodia en la primera entrega de Blasphemous. Esta adaptación de Dani utiliza los datos de Windows y guarda las partidas por separado de la edición de Android.",
+    "detalles": [
+      {
+        "titulo": "Instalación",
+        "numerado": true,
+        "puntos": [
+          "Extrae el ZIP. Conserva juntos Blasphemous PC.sh y la carpeta blasphemouspc. Reserva 4 GB adicionales.",
+          "Copia Blasphemous_Data de Windows (Unity 2017.4.40f1 Mono) en blasphemouspc/gamedata/. Conserva el original fuera de esa carpeta. El preparador retira de la copia los archivos usados y verificados.",
+          "En Windows x64 ejecuta Preparar en Windows.cmd y copia el lanzador y la carpeta a ports/. También puedes preparar directamente desde Ports en consola AArch64 con FFmpeg."
+        ]
+      },
+      {
+        "titulo": "Controles",
+        "puntos": [
+          "Muévete con la cruceta o el stick izquierdo. R2 esquiva en el suelo y R1 bloquea.",
+          "R3 alterna el contador de FPS. Si falta, usa L3 o SELECT + R1 si ningún stick es pulsable.",
+          "Guarda en un altar antes de salir con SELECT + START. Al actualizar conserva blasphemouspc/saves/."
+        ]
+      }
+    ],
+    "nota": "Requiere Vulkan ARMhf con ASTC y soporte KMSDRM o Wayland. Comprueba la revisión de Windows en VERSION REQUERIDA.txt.",
+    "repositorio": "https://github.com/Riosporteador124/blasphemous-pc-r36s",
+    "release": "https://github.com/Riosporteador124/blasphemous-pc-r36s/releases/tag/wave-4",
+    "descarga": "https://github.com/Riosporteador124/blasphemous-pc-r36s/releases/download/wave-4/BLASPHEMOUS_PC_ADAPTADOR_DANI.zip"
+  },
+  {
     "titulo": "Unpacking",
     "id": "unpacking",
     "tienda": "https://store.steampowered.com/app/1135690/Unpacking/?l=spanish",
@@ -49,7 +95,10 @@ const PROYECTOS = [
         ]
       }
     ],
-    "fps": { "promedio": 38, "estimado": true },
+    "fps": {
+      "promedio": 38,
+      "estimado": true
+    },
     "nota": "Rendimiento orientativo en R36S Max con dArkOS4Clone 20261008. Los FPS pueden variar según la escena y el sistema.",
     "repositorio": "https://github.com/Riosporteador124/unpacking-r36s",
     "release": "https://github.com/Riosporteador124/unpacking-r36s/releases/tag/2026-12-30",
@@ -3614,7 +3663,7 @@ const PROYECTOS = [
       "promedio": 29.5,
       "estimado": true
     },
-    "titulo": "Blasphemous",
+    "titulo": "Blasphemous (Android)",
     "tituloDetalle": "Blasphemous — Port por Dani",
     "tipo": "port",
     "imagen": "assets/blasphemous-oficial.webp",

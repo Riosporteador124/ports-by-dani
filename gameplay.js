@@ -1038,3 +1038,5 @@ window.GAMEPLAY = {
     ]
   }
 };
+
+window.GAMEPLAY['blasphemous-pc'] = {generos: ['Metroidvania', 'Acción'], capturas: window.GAMEPLAY.blasphemous.capturas.slice(1)};

@@ -164,8 +164,8 @@ const pages = {
     <a class="button" href="#tutoriales">Ver requisitos por plataforma ${icon('arrow')}</a>`
   },
   info: {
-    title: 'Acerca de Ports by Dani',
-    html: '<p>Catálogo de Dani para portátiles Linux ARM. La compatibilidad con DavOS, dArkOS y ArkOSClone depende del modelo, el kernel y el controlador gráfico.</p><p>Consulta cada ficha para conocer los requisitos, los controles y el rendimiento del port.</p><a class="button" href="#inicio">Volver al inicio ' + icon('arrow') + '</a>'
+    title: 'Acerca de Portlandia',
+    html: '<p>Catálogo de Portlandia para portátiles Linux ARM. La compatibilidad con DavOS, dArkOS y ArkOSClone depende del modelo, el kernel y el controlador gráfico.</p><p>Consulta cada ficha para conocer los requisitos, los controles y el rendimiento del port.</p><a class="button" href="#inicio">Volver al inicio ' + icon('arrow') + '</a>'
   }
 };
 
