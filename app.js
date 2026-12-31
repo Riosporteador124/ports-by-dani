@@ -473,6 +473,7 @@ function detail(project) {
     (download ? '<a class="button" href="' + escape(download) + '">' + icon('download') + (project.pendiente ? 'Descargar versión pendiente de corrección' : 'Descargar port') + '</a>' : '') +
     (release ? '<a class="button secondary" href="' + escape(release) + '">Ver release ' + icon('arrow') + '</a>' : '') +
     (repo ? '<a class="button secondary" href="' + escape(repo) + '">Ver repositorio ' + icon('arrow') + '</a>' : '') +
+    (projectUrl(project.gog) ? '<a class="button secondary" href="' + escape(projectUrl(project.gog)) + '">Tienda · GOG ' + icon('arrow') + '</a>' : '') +
     (storeUrl ? '<a class="button secondary" href="' + escape(storeUrl) + '">' + (project.fangame ? 'Descargar fangame' : 'Tienda · ' + escape(project.nombreTienda)) + '</a>' : '') +
     (!download && !repo ? '<p>' + (project.ejemplo ? 'Esta ficha de ejemplo no tiene descarga.' : 'Los enlaces de este proyecto aún están pendientes.') + '</p>' : '');
   el('details').showModal();

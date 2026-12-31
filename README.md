@@ -83,7 +83,7 @@ Elige el juego para abrir su guía o su publicación en GitHub. La plataforma in
 - [🍎 Apple Knight](https://github.com/Riosporteador124/ports-by-dani/releases/tag/apple-knight-2026-12-28) · R36S / R36 Max
 - [Advent Neon](https://github.com/Riosporteador124/ports-by-dani/releases/tag/advent-neon-2026-12-28) · R36S / R36 Max
 - [Afterplace](https://github.com/Riosporteador124/ports-by-dani/releases/tag/afterplace-2026-12-28) · R36S / R36 Max
-- [Blasphemous PC · Wave 4](https://github.com/Riosporteador124/blasphemous-pc-r36s/releases/tag/wave-4) · Port confirmado · [Repositorio](https://github.com/Riosporteador124/blasphemous-pc-r36s)
+- [Blasphemous PC](https://github.com/Riosporteador124/blasphemous-pc-r36s/releases/latest) · Port confirmado · [Repositorio](https://github.com/Riosporteador124/blasphemous-pc-r36s)
 - [Blasphemous (Android)](https://github.com/Riosporteador124/ports-by-dani/releases/tag/r36max-testing-2026-11-07) · R36S / R36 Max
 - [Cuphead Android](https://github.com/Riosporteador124/ports-by-dani/releases/tag/r36max-testing-2026-11-07) · R36S / R36 Max
 - [Dandara](https://github.com/Riosporteador124/ports-by-dani/releases/tag/dandara-2026-12-28) · R36S / R36 Max

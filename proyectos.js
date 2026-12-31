@@ -2,6 +2,9 @@ const PROYECTOS = [
   {
     "titulo": "Blasphemous PC",
     "id": "blasphemous-pc",
+    "tienda": "https://store.steampowered.com/app/774361/Blasphemous/?l=spanish",
+    "nombreTienda": "Steam",
+    "gog": "https://www.gog.com/en/game/blasphemous",
     "origen": "PC",
     "tipo": "port",
     "motor": "Unity",
@@ -19,7 +22,7 @@ const PROYECTOS = [
     "portadaPrimero": true,
     "imagen": "assets/blasphemous-oficial.webp",
     "creditoImagen": "Carátula oficial · The Game Kitchen · Team17",
-    "resumen": "Wave 4 · Port confirmado · Vulkan",
+    "resumen": "Port confirmado · Vulkan",
     "descripcion": "Encarna al Penitente y recorre Cvstodia en la primera entrega de Blasphemous. Esta adaptación de Dani utiliza los datos de Windows y guarda las partidas por separado de la edición de Android.",
     "detalles": [
       {
@@ -42,8 +45,8 @@ const PROYECTOS = [
     ],
     "nota": "Requiere Vulkan ARMhf con ASTC y soporte KMSDRM o Wayland. Comprueba la revisión de Windows en VERSION REQUERIDA.txt.",
     "repositorio": "https://github.com/Riosporteador124/blasphemous-pc-r36s",
-    "release": "https://github.com/Riosporteador124/blasphemous-pc-r36s/releases/tag/wave-4",
-    "descarga": "https://github.com/Riosporteador124/blasphemous-pc-r36s/releases/download/wave-4/BLASPHEMOUS_PC_ADAPTADOR_DANI.zip"
+    "release": "https://github.com/Riosporteador124/blasphemous-pc-r36s/releases/latest",
+    "descarga": "https://github.com/Riosporteador124/blasphemous-pc-r36s/releases/latest/download/BLASPHEMOUS_PC_ADAPTADOR_DANI.zip"
   },
   {
     "titulo": "Unpacking",
